@@ -14,6 +14,8 @@
       t.addEventListener('keydown',function(e){if(e.key==='Enter'&&t.dataset.href)location.href=t.dataset.href});
     });
   });
+  var sel=document.querySelector('#contact-form select[name=topic]');
+  if(sel){var tp=new URLSearchParams(location.search).get('topic');if(tp&&[].some.call(sel.options,function(o){return o.value===tp}))sel.value=tp;}
   var f=document.querySelector('#contact-form');
   if(f)f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
     var body='Name: '+d.get('name')+'\nCompany: '+d.get('company')+'\nRole: '+d.get('role')+'\nTopic: '+d.get('topic')+'\n\n'+d.get('message');

@@ -15,6 +15,17 @@ Bouwen: `python3 tools/build.py` → statische site in `public/`. Zie `CLAUDE.md
 - [ ] **Merkrecht**: ™ gebruikt; ® pas na registratie.
 - [ ] Juridisch: privacy statement en cookiebeleid (VS).
 
+## Online tools (`tools.html`)
+Drie tools die volledig in de browser draaien; er wordt niets verstuurd of opgeslagen buiten de browser van de bezoeker.
+- **Growth Scan**: 18 stellingen (2 per bouwsteen, schaal 1-5). Score per blok 0-100. Het laagste blok is het focusblok.
+  De groeipijn volgt uit het model: de sterkste lens valt af, de twee zwakste lenzen bepalen het resultaatgebied
+  (Strategy+People = Fierce competition → Distinctiveness; People+Organization = Diluted identity → Stronger identity;
+  Strategy+Organization = Chaos → Sharp focus). Indicatief, geen diagnose.
+- **Project Map Builder**: projectkaart met groeipijn, focusblok, max. 3 blokkers en 3 versnellers, groeiwinst en doorlooptijd.
+- **Engagement Configurator**: vier trajectvormen met indicatieve fases en weken, zonder prijzen.
+Vragen, trajectvormen en weken staan in `QUESTIONS`, `PAINS` en `ENGAGEMENTS` in `tools/build.py`; de logica in `public/assets/tools.js`.
+**Laat de vragen en doorlooptijden nog checken door Ewout/Teus/Dick** — ze zijn door mij opgesteld op basis van het model.
+
 ## Foto's
 Alle foto's komen van Unsplash (Unsplash-licentie: gratis te gebruiken, ook commercieel, naamsvermelding niet verplicht).
 Ze staan lokaal in `public/assets/img/` (1600 px breed). Bron per bestand:
@@ -31,5 +42,7 @@ Ze staan lokaal in `public/assets/img/` (1600 px breed). Bron per bestand:
 | writing.jpg | photo-1434030216411-0b793f4b4173 |
 | team.jpg | photo-1521737604893-d14cc237f11d |
 | together.jpg | photo-1529156069898-49953e39b3ac |
+| skyline.jpg | photo-1477959858617-67f85cf4f1df |
+| apex.jpg | photo-1496307653780-42ee777d4833 |
 
 URL: `https://images.unsplash.com/<id>`. Vervang ze later bij voorkeur door eigen beeld (Ewout, echte sessies).

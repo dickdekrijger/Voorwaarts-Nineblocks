@@ -4,6 +4,7 @@
 Gebruik:  python3 tools/build.py
 Alle teksten staan in dit bestand; pas ze hier aan en draai het script opnieuw.
 """
+import json
 import math
 import pathlib
 
@@ -70,6 +71,62 @@ BLOCKS = {
          "Inspiration Canvas, Enneagram, The Ideal Team Player, Personal Mission, Personal Strategy & Planning"),
     ],
 }
+
+# ---------------------------------------------------------------- data voor de online tools
+QUESTIONS = {
+    "Business Strategy": ["We have a clear, shared view of where we compete &mdash; and where we don&rsquo;t.",
+                          "Our business model is still the right one for the next three years."],
+    "Brand Strategy": ["Customers can say in one sentence what makes us different.",
+                       "What our brand promises and how we actually behave are the same thing."],
+    "Innovation": ["We test new ideas with customers before we scale them.",
+                   "We have a clear way to start, fund and stop new initiatives."],
+    "Management": ["Our meetings lead to decisions, and decisions lead to follow-through.",
+                   "Our managers have the skills and the room to lead execution."],
+    "Processes": ["Work flows from sale to delivery without constant firefighting.",
+                  "Our structure on paper matches how work really gets done."],
+    "Resources": ["Talent, time and money go where they create the most value.",
+                  "We steer on a small set of KPIs that everyone understands."],
+    "Leadership": ["Our leaders take ownership of their own actions and impact.",
+                   "Our leaders grow as fast as the company does."],
+    "Collaboration": ["Teams work across boundaries without politics getting in the way.",
+                      "Tension is addressed openly and constructively."],
+    "Inspiration": ["People here know why their work matters.",
+                    "We make time to step back, reflect and recharge."],
+}
+
+# Groeipijn/groeifijn per resultaatgebied; 'lenses' = de twee lenzen die dat resultaat raken.
+PAINS = [
+    {"pain": "Fierce competition", "painText": "You blend in; standing out the unhealthy way.",
+     "gain": "Distinctiveness", "gainText": "Stand out, in a healthy way.", "lenses": ["strategy", "people"]},
+    {"pain": "Diluted identity", "painText": "Who are we, really? An unhealthy culture.",
+     "gain": "Stronger identity", "gainText": "A healthy culture people want to belong to.", "lenses": ["people", "org"]},
+    {"pain": "Chaos", "painText": "Busy everywhere, results nowhere.",
+     "gain": "Sharp focus", "gainText": "Healthy, sustainable performance.", "lenses": ["strategy", "org"]},
+]
+
+# Indicatieve trajectvormen voor de configurator (geen prijzen).
+ENGAGEMENTS = {
+    "scan": {"title": "Growth scan", "desc": "Map the real growing pain and the block with the biggest potential gain.",
+             "phases": [{"name": "Intake & interviews", "weeks": 2, "d": "Conversations with leadership and key people; first data."},
+                        {"name": "Analysis", "weeks": 1, "d": "We score all nine blocks and connect symptoms to causes."},
+                        {"name": "Results session & Project Map", "weeks": 1, "d": "Shared conclusions, focus block and a first Project Map."}]},
+    "block": {"title": "One-block program", "desc": "Go deep on the one building block that matters most right now.",
+              "phases": [{"name": "Growth scan", "weeks": 3, "d": "Confirm the growing pain and the focus block."},
+                         {"name": "Zoom in", "weeks": 6, "d": "What is it? Analyse how the block works today."},
+                         {"name": "Zoom out", "weeks": 6, "d": "Opportunities: trends, options and first quick wins."},
+                         {"name": "Forward", "weeks": 9, "d": "Targeted action: choose, plan and start executing."}]},
+    "two": {"title": "Two-block program", "desc": "Work two connected blocks, for example strategy plus management rhythm.",
+            "phases": [{"name": "Growth scan", "weeks": 3, "d": "Confirm the growing pain and both focus blocks."},
+                       {"name": "Block A: zoom in & out", "weeks": 10, "d": "Analysis and opportunities for the first block."},
+                       {"name": "Block B: zoom in & out", "weeks": 10, "d": "Analysis and opportunities for the second block."},
+                       {"name": "Forward: one integrated plan", "weeks": 10, "d": "One plan, clear owners, first results secured."}]},
+    "team": {"title": "Leadership team program", "desc": "Take your leadership team to the next level across the People blocks.",
+             "phases": [{"name": "Growth scan", "weeks": 3, "d": "Team scan: leadership, collaboration and inspiration."},
+                        {"name": "Leadership & collaboration modules", "weeks": 12, "d": "Monthly sessions with practice in between."},
+                        {"name": "Management rhythm", "weeks": 8, "d": "Meetings, decisions and follow-through that work."},
+                        {"name": "Embed", "weeks": 4, "d": "Make it stick: rituals, ownership and a look back."}]},
+}
+
 
 # ---------------------------------------------------------------- iconen (eigen lijn-iconen, 24x24)
 ICONS = {
@@ -203,8 +260,8 @@ def mini_tri(fill="currentColor"):
 # ---------------------------------------------------------------- layout
 NAV = [("nineblocks.html", "The Model"), ("strategy.html", "Strategy"),
        ("organization.html", "Organization"), ("people.html", "People"),
-       ("methodology.html", "Methodology"), ("experiences.html", "Experiences"),
-       ("about.html", "About")]
+       ("methodology.html", "Methodology"), ("tools.html", "Tools"),
+       ("experiences.html", "Experiences"), ("about.html", "About")]
 
 
 def page(fname, title, desc, body):
@@ -248,7 +305,7 @@ def page(fname, title, desc, body):
         <p style="margin-top:22px;max-width:34ch">Strategy &amp; organizational development for ambitious, mid-sized companies that want to grow in a healthy way.</p>
       </div>
       <div><h5>The model</h5><ul><li><a href="nineblocks.html">NineBlocks{TM}</a></li><li><a href="strategy.html">Strategy</a></li><li><a href="organization.html">Organization</a></li><li><a href="people.html">People</a></li></ul></div>
-      <div><h5>Company</h5><ul><li><a href="methodology.html">Methodology</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="about.html">About &amp; leadership</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="methodology.html">Methodology</a></li><li><a href="tools.html">Online tools</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="about.html">About &amp; leadership</a></li></ul></div>
       <div><h5>Contact</h5><ul><li><a href="contact.html">Book a growth scan</a></li><li><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></li></ul></div>
     </div>
     <div class="legal">
@@ -325,14 +382,15 @@ def blocks_section(lens):
 # ---------------------------------------------------------------- pagina's
 def home():
     body = f"""
-<section class="hero lattice"><div class="wrap hero-grid">
+<section class="hero photo-hero"><img src="assets/img/skyline.jpg" alt="City skyline at sunset along the lake" decoding="async" fetchpriority="high"><div class="wrap hero-grid">
   <div>
     <span class="eyebrow rv">Strategy &amp; organizational development</span>
     <h1 class="rv d1" style="margin-top:26px">Healthy growth,<br><em class="s">block by block.</em></h1>
     <p class="lead rv d2">NineBlock Consulting{TM} helps ambitious companies grow in a structured, well-founded way &mdash; with NineBlocks{TM}, a proven model that looks at every growth challenge through strategy, organization and people.</p>
-    <div class="row-btns rv d3"><a class="btn solid" href="contact.html">Book a growth scan <span class="arr">&rarr;</span></a><a class="btn ghost" href="nineblocks.html">Explore the model</a></div>
+    <div class="row-btns rv d3"><a class="btn solid" href="contact.html">Book a growth scan <span class="arr">&rarr;</span></a><a class="btn ghost" href="tools.html#scan">Take the free scan</a></div>
+    <div class="hero-chips rv d3"><a href="tools.html#scan">{icon("search")}Growth Scan</a><a href="tools.html#map">{icon("map")}Project Map Builder</a><a href="tools.html#configure">{icon("layers")}Configurator</a></div>
   </div>
-  <div class="pyr-wrap rv d2"><div class="float">{pyramid_svg()}</div>
+  <div class="pyr-wrap glass rv d2"><div class="float">{pyramid_svg()}</div>
     <div class="pyr-tip"><b>Nine building blocks</b><span>Hover or tap a block to see what it covers.</span></div></div>
 </div></section>
 {ticker()}
@@ -371,7 +429,13 @@ def home():
   {PILLARS}
 </div></section>
 
-<section class="paper"><div class="wrap grid2">
+<section class="paper"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Online tools</span><h2>Try the model <em class="s">yourself.</em></h2></div>
+  <p class="lead">Three free tools to put NineBlocks{TM} to work today: find your focus block, sketch a Project Map, and configure the engagement that fits.</p></div>
+  {tools_teaser()}
+</div></section>
+
+<section><div class="wrap grid2">
   <div class="rv"><span class="eyebrow">Leadership</span><h2 style="margin-top:18px">Led in the US by Ewout van Oosten.</h2>
     <p class="lead" style="margin-top:24px">NineBlock Consulting{TM} brings a methodology refined over more than fifteen years of strategy and organizational development work in Europe to American companies. Ewout van Oosten leads the US practice.</p>
     <div class="row-btns"><a class="btn ghost" href="about.html">Meet the team <span class="arr">&rarr;</span></a></div></div>
@@ -466,7 +530,7 @@ def lens_page(lens, fname, h1, lead, why_h, why, extra=""):
     body = f"""
 <section class="phero lattice {L['cls']}"><div class="wrap grid2" style="align-items:center">
   <div><div class="bar"></div><span class="eyebrow">Lens &middot; {L['name']}</span><h1 style="margin-top:22px">{h1}</h1><p class="lead">{lead}</p>
-  <div class="row-btns"><a class="btn solid" href="contact.html">Plan a kick-off or scan <span class="arr">&rarr;</span></a></div></div>
+  <div class="row-btns"><a class="btn solid" href="contact.html">Plan a kick-off <span class="arr">&rarr;</span></a><a class="btn ghost" href="tools.html#scan">Take the scan</a></div></div>
   <div class="pyr-wrap">{pyramid_svg(highlight=lens)}<div class="pyr-tip"><b>{L['name']}</b><span>{L['q']}</span></div></div>
 </div></section>
 <section style="padding-bottom:0"><div class="wrap">{photo(LENS_PHOTO[lens][0], LENS_PHOTO[lens][1], "wide", lens, LENS_PHOTO[lens][2])}</div></section>
@@ -644,13 +708,100 @@ def contact():
   <form id="contact-form" class="form rv" data-to="{CONTACT_EMAIL}">
     <div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Company<input name="company" required autocomplete="organization"></label></div>
     <div class="two"><label>Role<input name="role" autocomplete="organization-title"></label>
-    <label>I&rsquo;m interested in<select name="topic"><option>A growth scan</option><option>Strategy</option><option>Organization</option><option>People</option><option>Experiences</option><option>Advisor certification</option></select></label></div>
+    <label>I&rsquo;m interested in<select name="topic"><option value="scan">A growth scan</option><option value="configuration">A proposal for an engagement</option><option>Strategy</option><option>Organization</option><option>People</option><option value="experience">Experiences</option><option value="advisor">Advisor certification</option></select></label></div>
     <label>What growing pain are you facing?<textarea name="message" rows="6" placeholder="Tell us briefly what you&rsquo;re seeing in your business."></textarea></label>
     <button class="btn solid" type="submit" style="justify-self:start">Send <span class="arr">&rarr;</span></button>
   </form>
 </div></section>
 """
     return page("contact.html", f"Contact — {SITE_NAME}", "Book a growth scan with NineBlock Consulting.", body)
+
+
+def tools_teaser():
+    items = [("tools.html#scan", "search", "Growth Scan", "18 statements, 5 minutes. See which of the nine blocks needs attention first &mdash; and your likely growing pain."),
+             ("tools.html#map", "map", "Project Map Builder", "Sketch your own Project Map: pain, focus block, blockers, accelerators and gain. Copy or print it."),
+             ("tools.html#configure", "layers", "Engagement Configurator", "Choose your starting point, size and add-ons. Get an indicative path with phases and timeline.")]
+    return '<div class="tteaser">' + "".join(
+        f'<a href="{h}" class="rv d{i+1}">{ibox(ic)}<h3>{t}</h3><p>{d}</p><span class="go">Open tool &rarr;</span></a>'
+        for i, (h, ic, t, d) in enumerate(items)) + "</div>"
+
+
+def tools():
+    nb = {
+        "lenses": [{"key": k, "name": LENSES[k]["name"], "cls": LENSES[k]["cls"], "q": LENSES[k]["q"],
+                    "blocks": [{"name": n, "desc": d, "subs": s, "questions": QUESTIONS[n]} for n, d, s, _ in BLOCKS[k]]}
+                   for k in ["people", "strategy", "org"]],
+        "pains": PAINS, "engagements": ENGAGEMENTS,
+        "icons": {k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg>' for k in ["people", "strategy", "org"]},
+    }
+    data = json.dumps(nb).replace("</", "<\\/")
+    starts = "".join(
+        f'<label class="opt"><input type="radio" name="start" value="{k}"><span><b>{v["title"]}</b><small>{v["desc"]}</small></span></label>'
+        for k, v in ENGAGEMENTS.items())
+    body = f"""
+<section class="phero lattice"><div class="wrap split">
+  <div><div class="bar"></div><span class="eyebrow">Online tools</span><h1 style="margin-top:22px">Put the model <em class="s">to work.</em></h1>
+  <p class="lead">Three free tools built on NineBlocks{TM}. Find your focus, map your project and configure an engagement &mdash; in minutes, right here in your browser. Nothing is sent anywhere unless you choose to.</p></div>
+  {photo("apex", "A glass tower narrowing to a single point against a white sky", "std")}
+</div></section>
+
+<section class="tools-shell"><div class="wrap">
+  <div class="tool-tabs" role="tablist">
+    <button class="tool-tab" role="tab" data-for="scan" type="button">{ibox("search")}<span><b>Growth Scan</b><small>Find your focus block</small></span></button>
+    <button class="tool-tab" role="tab" data-for="map" type="button">{ibox("map")}<span><b>Project Map Builder</b><small>Sketch your engagement</small></span></button>
+    <button class="tool-tab" role="tab" data-for="configure" type="button">{ibox("layers")}<span><b>Configurator</b><small>Shape your program</small></span></button>
+  </div>
+
+  <div class="tool-pane" id="scan" role="tabpanel">
+    <div class="pane-head"><div><span class="eyebrow">Tool 1 &middot; Growth Scan</span><h2 style="margin-top:14px">Where does it hurt?</h2></div>
+    <p class="lead" style="font-size:18px">Rate 18 statements about your company. Be honest: the scan is only as good as your answers. Your answers stay in this browser.</p></div>
+    <ol class="scan-steps"><li>People</li><li>Strategy</li><li>Organization</li><li>Results</li></ol>
+    <div class="scan-progress"><i></i></div>
+    <div class="scan-body"></div>
+  </div>
+
+  <div class="tool-pane" id="map" role="tabpanel" hidden>
+    <div class="pane-head"><div><span class="eyebrow">Tool 2 &middot; Project Map Builder</span><h2 style="margin-top:14px">Your engagement on one page.</h2></div>
+    <p class="lead" style="font-size:18px">Choose a growing pain and one focus block. Add up to three blockers and three accelerators from the other blocks. The map updates as you go.</p></div>
+    <div class="builder">
+      <form id="map-form" class="form" onsubmit="return false">
+        <label>Project or company name<input name="name" placeholder="e.g. Acme Inc. &mdash; strategy 2027" autocomplete="off"></label>
+        <div class="two"><label>Growing pain<select name="pain"></select></label><label>Focus block<select name="focus"></select></label></div>
+        <label>Blockers <span class="hint">&mdash; what holds the project back? (max 3)</span></label><div class="chips-sel" data-chips="blockers"></div>
+        <label>Accelerators <span class="hint">&mdash; what can speed it up? (max 3)</span></label><div class="chips-sel" data-chips="accelerators"></div>
+        <label>Growth gain <span class="hint">&mdash; leave empty to use the standard gain</span><input name="gain" placeholder="e.g. A clear three-year course everyone can explain" autocomplete="off"></label>
+        <label>Timeline: <span class="weeks-out"></span><input type="range" name="weeks" min="8" max="52" step="2"></label>
+        <div class="row-btns" style="margin-top:6px"><button class="btn ghost" type="button" data-act="map-copy">Copy as text</button><button class="btn ghost" type="button" data-act="map-print">Print</button><button class="btn ghost" type="button" data-act="map-reset">Reset</button></div>
+      </form>
+      <div id="map-out" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="tool-pane" id="configure" role="tabpanel" hidden>
+    <div class="pane-head"><div><span class="eyebrow">Tool 3 &middot; Engagement Configurator</span><h2 style="margin-top:14px">Shape your program.</h2></div>
+    <p class="lead" style="font-size:18px">Pick a starting point and your organization&rsquo;s size, then add what you need. You&rsquo;ll see an indicative path with phases and timeline.</p></div>
+    <div class="builder">
+      <form id="cfg-form" class="form" onsubmit="return false">
+        <fieldset><legend>Where do you want to start?</legend><div class="optgrid">{starts}</div></fieldset>
+        <fieldset><legend>Size of your organization</legend><div class="optgrid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+          <label class="opt"><input type="radio" name="size" value="small"><span><b>&lt; 50</b><small>people</small></span></label>
+          <label class="opt"><input type="radio" name="size" value="mid"><span><b>50&ndash;250</b><small>people</small></span></label>
+          <label class="opt"><input type="radio" name="size" value="large"><span><b>250+</b><small>people</small></span></label></div></fieldset>
+        <fieldset><legend>Add-ons</legend><div class="optgrid">
+          <label class="opt"><input type="checkbox" name="lead"><span><b>Leadership team sessions</b><small>Monthly steering with the executive team</small></span></label>
+          <label class="opt"><input type="checkbox" name="exp"><span><b>Executive Experience</b><small>Off-site kick-off or accelerator</small></span></label>
+          <label class="opt"><input type="checkbox" name="academy"><span><b>Academy track</b><small>Master classes for managers</small></span></label></div></fieldset>
+      </form>
+      <div id="cfg-out" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<template id="pyr-template">{pyramid_svg()}</template>
+<script>window.NB = {data};</script>
+<script src="assets/tools.js" defer></script>
+"""
+    return page("tools.html", f"Online tools — {SITE_NAME}",
+                "Free NineBlocks tools: a Growth Scan self-assessment, a Project Map Builder and an Engagement Configurator.", body)
 
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26"><polygon points="15,1 22,13 8,13" fill="#9A5CA0"/><polygon points="8,13 15,25 1,25" fill="#2F6FD6"/><polygon points="22,13 29,25 15,25" fill="#E08A2C"/><polygon points="15,1 29,25 1,25" fill="none" stroke="#10251F" stroke-width="2"/></svg>"""
@@ -661,7 +812,7 @@ def main():
         "index.html": home(), "nineblocks.html": model(), "strategy.html": strategy(),
         "organization.html": organization(), "people.html": people(),
         "methodology.html": methodology(), "experiences.html": experiences(),
-        "about.html": about(), "contact.html": contact(),
+        "about.html": about(), "contact.html": contact(), "tools.html": tools(),
     }
     for name, html in pages.items():
         (OUT / name).write_text(html, encoding="utf-8")

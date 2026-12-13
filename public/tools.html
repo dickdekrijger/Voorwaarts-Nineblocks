@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online tools — NineBlock Consulting</title>
+<meta name="claude:search" content="Marketing website for NineBlock Consulting, a strategy and organizational development consultancy. Visitors explore the NineBlocks model, a triangle of nine colored building blocks across strategy, organization and people, and can request a growth scan. Light cream, high-end editorial design with bold sans headlines.">
+<meta name="description" content="Free NineBlocks tools: a Growth Scan self-assessment, a Project Map Builder and an Engagement Configurator.">
+<meta property="og:title" content="Online tools — NineBlock Consulting">
+<meta property="og:description" content="Free NineBlocks tools: a Growth Scan self-assessment, a Project Map Builder and an Engagement Configurator.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F7F3EC">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="NineBlock Consulting home"><svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><polygon points="15,1 29,25 1,25" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="15,1 22,13 8,13" fill="#9A5CA0"/><polygon points="8,13 15,25 1,25" fill="#2F6FD6"/><polygon points="22,13 29,25 15,25" fill="#E08A2C"/></svg><span>NineBlock<sup>TM</sup><small>Consulting</small></span></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu"><li><a href="nineblocks.html">The Model</a></li><li><a href="strategy.html">Strategy</a></li><li><a href="organization.html">Organization</a></li><li><a href="people.html">People</a></li><li><a href="methodology.html">Methodology</a></li><li><a href="tools.html" aria-current="page">Tools</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="about.html">About</a></li><li><a class="btn ghost" href="contact.html">Book a scan</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="phero lattice"><div class="wrap split">
+  <div><div class="bar"></div><span class="eyebrow">Online tools</span><h1 style="margin-top:22px">Put the model <em class="s">to work.</em></h1>
+  <p class="lead">Three free tools built on NineBlocks&trade;. Find your focus, map your project and configure an engagement &mdash; in minutes, right here in your browser. Nothing is sent anywhere unless you choose to.</p></div>
+  <figure class="photo std rv"><img src="assets/img/apex.jpg" alt="A glass tower narrowing to a single point against a white sky" loading="lazy" decoding="async" width="1600" height="1067"></figure>
+</div></section>
+
+<section class="tools-shell"><div class="wrap">
+  <div class="tool-tabs" role="tablist">
+    <button class="tool-tab" role="tab" data-for="scan" type="button"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></div><span><b>Growth Scan</b><small>Find your focus block</small></span></button>
+    <button class="tool-tab" role="tab" data-for="map" type="button"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></div><span><b>Project Map Builder</b><small>Sketch your engagement</small></span></button>
+    <button class="tool-tab" role="tab" data-for="configure" type="button"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><span><b>Configurator</b><small>Shape your program</small></span></button>
+  </div>
+
+  <div class="tool-pane" id="scan" role="tabpanel">
+    <div class="pane-head"><div><span class="eyebrow">Tool 1 &middot; Growth Scan</span><h2 style="margin-top:14px">Where does it hurt?</h2></div>
+    <p class="lead" style="font-size:18px">Rate 18 statements about your company. Be honest: the scan is only as good as your answers. Your answers stay in this browser.</p></div>
+    <ol class="scan-steps"><li>People</li><li>Strategy</li><li>Organization</li><li>Results</li></ol>
+    <div class="scan-progress"><i></i></div>
+    <div class="scan-body"></div>
+  </div>
+
+  <div class="tool-pane" id="map" role="tabpanel" hidden>
+    <div class="pane-head"><div><span class="eyebrow">Tool 2 &middot; Project Map Builder</span><h2 style="margin-top:14px">Your engagement on one page.</h2></div>
+    <p class="lead" style="font-size:18px">Choose a growing pain and one focus block. Add up to three blockers and three accelerators from the other blocks. The map updates as you go.</p></div>
+    <div class="builder">
+      <form id="map-form" class="form" onsubmit="return false">
+        <label>Project or company name<input name="name" placeholder="e.g. Acme Inc. &mdash; strategy 2027" autocomplete="off"></label>
+        <div class="two"><label>Growing pain<select name="pain"></select></label><label>Focus block<select name="focus"></select></label></div>
+        <label>Blockers <span class="hint">&mdash; what holds the project back? (max 3)</span></label><div class="chips-sel" data-chips="blockers"></div>
+        <label>Accelerators <span class="hint">&mdash; what can speed it up? (max 3)</span></label><div class="chips-sel" data-chips="accelerators"></div>
+        <label>Growth gain <span class="hint">&mdash; leave empty to use the standard gain</span><input name="gain" placeholder="e.g. A clear three-year course everyone can explain" autocomplete="off"></label>
+        <label>Timeline: <span class="weeks-out"></span><input type="range" name="weeks" min="8" max="52" step="2"></label>
+        <div class="row-btns" style="margin-top:6px"><button class="btn ghost" type="button" data-act="map-copy">Copy as text</button><button class="btn ghost" type="button" data-act="map-print">Print</button><button class="btn ghost" type="button" data-act="map-reset">Reset</button></div>
+      </form>
+      <div id="map-out" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="tool-pane" id="configure" role="tabpanel" hidden>
+    <div class="pane-head"><div><span class="eyebrow">Tool 3 &middot; Engagement Configurator</span><h2 style="margin-top:14px">Shape your program.</h2></div>
+    <p class="lead" style="font-size:18px">Pick a starting point and your organization&rsquo;s size, then add what you need. You&rsquo;ll see an indicative path with phases and timeline.</p></div>
+    <div class="builder">
+      <form id="cfg-form" class="form" onsubmit="return false">
+        <fieldset><legend>Where do you want to start?</legend><div class="optgrid"><label class="opt"><input type="radio" name="start" value="scan"><span><b>Growth scan</b><small>Map the real growing pain and the block with the biggest potential gain.</small></span></label><label class="opt"><input type="radio" name="start" value="block"><span><b>One-block program</b><small>Go deep on the one building block that matters most right now.</small></span></label><label class="opt"><input type="radio" name="start" value="two"><span><b>Two-block program</b><small>Work two connected blocks, for example strategy plus management rhythm.</small></span></label><label class="opt"><input type="radio" name="start" value="team"><span><b>Leadership team program</b><small>Take your leadership team to the next level across the People blocks.</small></span></label></div></fieldset>
+        <fieldset><legend>Size of your organization</legend><div class="optgrid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+          <label class="opt"><input type="radio" name="size" value="small"><span><b>&lt; 50</b><small>people</small></span></label>
+          <label class="opt"><input type="radio" name="size" value="mid"><span><b>50&ndash;250</b><small>people</small></span></label>
+          <label class="opt"><input type="radio" name="size" value="large"><span><b>250+</b><small>people</small></span></label></div></fieldset>
+        <fieldset><legend>Add-ons</legend><div class="optgrid">
+          <label class="opt"><input type="checkbox" name="lead"><span><b>Leadership team sessions</b><small>Monthly steering with the executive team</small></span></label>
+          <label class="opt"><input type="checkbox" name="exp"><span><b>Executive Experience</b><small>Off-site kick-off or accelerator</small></span></label>
+          <label class="opt"><input type="checkbox" name="academy"><span><b>Academy track</b><small>Master classes for managers</small></span></label></div></fieldset>
+      </form>
+      <div id="cfg-out" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<template id="pyr-template"><svg class="pyr" viewBox="0 0 510 480" role="img" aria-label="The NineBlocks model: nine building blocks in three lenses, with principles at the core"><polygon class="t people" points="255.0,40.0 330.0,169.9 180.0,169.9" tabindex="0" data-name="Leadership" data-lens="People" data-desc="Own your actions. Every lasting change starts with self-leadership." data-href="people.html"><title>Leadership</title></polygon><text x="255.0" y="138.6">Leadership</text><polygon class="t people alt" points="180.0,169.9 330.0,169.9 255.0,299.8" tabindex="0" data-name="Collaboration" data-lens="People" data-desc="Shape reality together, in real connection with others." data-href="people.html"><title>Collaboration</title></polygon><text x="255.0" y="213.2">Collaboration</text><polygon class="t people alt2" points="180.0,169.9 255.0,299.8 105.0,299.8" tabindex="0" data-name="Inspiration" data-lens="People" data-desc="Move from an inspired life, and inspire others along the way." data-href="people.html"><title>Inspiration</title></polygon><text x="180.0" y="268.5">Inspiration</text><polygon class="t strategy" points="105.0,299.8 180.0,429.7 30.0,429.7" tabindex="0" data-name="Business Strategy" data-lens="Strategy" data-desc="Set a smart course, then execute with excellence." data-href="strategy.html"><title>Business Strategy</title></polygon><text x="105.0" y="391.4">Business</text><text x="105.0" y="406.4">Strategy</text><polygon class="t strategy alt" points="105.0,299.8 255.0,299.8 180.0,429.7" tabindex="0" data-name="Brand Strategy" data-lens="Strategy" data-desc="Stand apart from the inside out: distinction rooted in identity." data-href="strategy.html"><title>Brand Strategy</title></polygon><text x="180.0" y="336.1">Brand</text><text x="180.0" y="351.1">Strategy</text><polygon class="t strategy alt2" points="255.0,299.8 330.0,429.7 180.0,429.7" tabindex="0" data-name="Innovation" data-lens="Strategy" data-desc="Create new value: creative and consistent at the same time." data-href="strategy.html"><title>Innovation</title></polygon><text x="255.0" y="398.4">Innovation</text><polygon class="t org" points="405.0,299.8 480.0,429.7 330.0,429.7" tabindex="0" data-name="Management" data-lens="Organization" data-desc="Create the conditions in which people can execute." data-href="organization.html"><title>Management</title></polygon><text x="405.0" y="398.4">Management</text><polygon class="t org alt" points="255.0,299.8 405.0,299.8 330.0,429.7" tabindex="0" data-name="Processes" data-lens="Organization" data-desc="Build a context that helps instead of hinders." data-href="organization.html"><title>Processes</title></polygon><text x="330.0" y="343.1">Processes</text><polygon class="t org alt2" points="330.0,169.9 405.0,299.8 255.0,299.8" tabindex="0" data-name="Resources" data-lens="Organization" data-desc="Deploy talent, time and money where they earn the most." data-href="organization.html"><title>Resources</title></polygon><text x="330.0" y="268.5">Resources</text><circle class="core" cx="255.0" cy="299.8" r="40"/><text class="core-t" x="255.0" y="297.8">CORE</text><text class="core-t" x="255.0" y="310.8">PRINCIPLES</text><text class="lbl" x="255.0" y="24.0">People</text><text class="lbl" x="70.0" y="461.7">Strategy</text><text class="lbl" x="440.0" y="461.7">Organization</text></svg></template>
+<script>window.NB = {"lenses": [{"key": "people", "name": "People", "cls": "people", "q": "Do your people have the trust, capacity and leadership they need to grow with the business?", "blocks": [{"name": "Leadership", "desc": "Own your actions. Every lasting change starts with self-leadership.", "subs": ["Self-awareness", "Self-leadership", "Leading others"], "questions": ["Our leaders take ownership of their own actions and impact.", "Our leaders grow as fast as the company does."]}, {"name": "Collaboration", "desc": "Shape reality together, in real connection with others.", "subs": ["Patterns", "Positions", "Synergy"], "questions": ["Teams work across boundaries without politics getting in the way.", "Tension is addressed openly and constructively."]}, {"name": "Inspiration", "desc": "Move from an inspired life, and inspire others along the way.", "subs": ["Reflection", "Purpose", "Momentum"], "questions": ["People here know why their work matters.", "We make time to step back, reflect and recharge."]}]}, {"key": "strategy", "name": "Strategy", "cls": "strategy", "q": "Are you clear about where to compete, what makes you different, and where to invest next?", "blocks": [{"name": "Business Strategy", "desc": "Set a smart course, then execute with excellence.", "subs": ["Business model", "Business environment", "Direction"], "questions": ["We have a clear, shared view of where we compete &mdash; and where we don&rsquo;t.", "Our business model is still the right one for the next three years."]}, {"name": "Brand Strategy", "desc": "Stand apart from the inside out: distinction rooted in identity.", "subs": ["Brand core", "Brand identity", "Marketing"], "questions": ["Customers can say in one sentence what makes us different.", "What our brand promises and how we actually behave are the same thing."]}, {"name": "Innovation", "desc": "Create new value: creative and consistent at the same time.", "subs": ["Explore", "Validate", "Accelerate"], "questions": ["We test new ideas with customers before we scale them.", "We have a clear way to start, fund and stop new initiatives."]}]}, {"key": "org", "name": "Organization", "cls": "org", "q": "Can the way your business is structured and managed support the growth you want?", "blocks": [{"name": "Management", "desc": "Create the conditions in which people can execute.", "subs": ["Management skills", "Conditions", "Execution"], "questions": ["Our meetings lead to decisions, and decisions lead to follow-through.", "Our managers have the skills and the room to lead execution."]}, {"name": "Processes", "desc": "Build a context that helps instead of hinders.", "subs": ["Value chain", "Leaks", "Flow"], "questions": ["Work flows from sale to delivery without constant firefighting.", "Our structure on paper matches how work really gets done."]}, {"name": "Resources", "desc": "Deploy talent, time and money where they earn the most.", "subs": ["Allocation", "Return", "Dashboards"], "questions": ["Talent, time and money go where they create the most value.", "We steer on a small set of KPIs that everyone understands."]}]}], "pains": [{"pain": "Fierce competition", "painText": "You blend in; standing out the unhealthy way.", "gain": "Distinctiveness", "gainText": "Stand out, in a healthy way.", "lenses": ["strategy", "people"]}, {"pain": "Diluted identity", "painText": "Who are we, really? An unhealthy culture.", "gain": "Stronger identity", "gainText": "A healthy culture people want to belong to.", "lenses": ["people", "org"]}, {"pain": "Chaos", "painText": "Busy everywhere, results nowhere.", "gain": "Sharp focus", "gainText": "Healthy, sustainable performance.", "lenses": ["strategy", "org"]}], "engagements": {"scan": {"title": "Growth scan", "desc": "Map the real growing pain and the block with the biggest potential gain.", "phases": [{"name": "Intake & interviews", "weeks": 2, "d": "Conversations with leadership and key people; first data."}, {"name": "Analysis", "weeks": 1, "d": "We score all nine blocks and connect symptoms to causes."}, {"name": "Results session & Project Map", "weeks": 1, "d": "Shared conclusions, focus block and a first Project Map."}]}, "block": {"title": "One-block program", "desc": "Go deep on the one building block that matters most right now.", "phases": [{"name": "Growth scan", "weeks": 3, "d": "Confirm the growing pain and the focus block."}, {"name": "Zoom in", "weeks": 6, "d": "What is it? Analyse how the block works today."}, {"name": "Zoom out", "weeks": 6, "d": "Opportunities: trends, options and first quick wins."}, {"name": "Forward", "weeks": 9, "d": "Targeted action: choose, plan and start executing."}]}, "two": {"title": "Two-block program", "desc": "Work two connected blocks, for example strategy plus management rhythm.", "phases": [{"name": "Growth scan", "weeks": 3, "d": "Confirm the growing pain and both focus blocks."}, {"name": "Block A: zoom in & out", "weeks": 10, "d": "Analysis and opportunities for the first block."}, {"name": "Block B: zoom in & out", "weeks": 10, "d": "Analysis and opportunities for the second block."}, {"name": "Forward: one integrated plan", "weeks": 10, "d": "One plan, clear owners, first results secured."}]}, "team": {"title": "Leadership team program", "desc": "Take your leadership team to the next level across the People blocks.", "phases": [{"name": "Growth scan", "weeks": 3, "d": "Team scan: leadership, collaboration and inspiration."}, {"name": "Leadership & collaboration modules", "weeks": 12, "d": "Monthly sessions with practice in between."}, {"name": "Management rhythm", "weeks": 8, "d": "Meetings, decisions and follow-through that work."}, {"name": "Embed", "weeks": 4, "d": "Make it stick: rituals, ownership and a look back."}]}}, "icons": {"people": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3.2\"/><circle cx=\"17\" cy=\"9\" r=\"2.6\"/><path d=\"M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6\"/><path d=\"M15.5 14.3c3 .2 5.5 2.4 5.5 5.7\"/><\/svg>", "strategy": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><polygon points=\"16,8 13.6,13.6 8,16 10.4,10.4\"/><\/svg>", "org": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 21h18M5 21V8l7-5 7 5v13\"/><path d=\"M9.5 21v-5h5v5M9 10.5h.01M15 10.5h.01\"/><\/svg>"}};</script>
+<script src="assets/tools.js" defer></script>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><polygon points="15,1 29,25 1,25" fill="none" stroke="#fff" stroke-width="2"/><polygon points="15,1 22,13 8,13" fill="#9A5CA0"/><polygon points="8,13 15,25 1,25" fill="#2F6FD6"/><polygon points="22,13 29,25 15,25" fill="#E08A2C"/></svg><span>NineBlock<sup>TM</sup><small style="color:#7F978D">Consulting</small></span></a>
+        <p style="margin-top:22px;max-width:34ch">Strategy &amp; organizational development for ambitious, mid-sized companies that want to grow in a healthy way.</p>
+      </div>
+      <div><h5>The model</h5><ul><li><a href="nineblocks.html">NineBlocks&trade;</a></li><li><a href="strategy.html">Strategy</a></li><li><a href="organization.html">Organization</a></li><li><a href="people.html">People</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="methodology.html">Methodology</a></li><li><a href="tools.html">Online tools</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="about.html">About &amp; leadership</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="contact.html">Book a growth scan</a></li><li><a href="mailto:hello@nineblockconsulting.com">hello@nineblockconsulting.com</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>&copy; 2026 NineBlock Consulting&trade;. NineBlock Consulting&trade; and NineBlocks&trade; are trademarks of NineBlock Consulting.</span>
+      <span>The NineBlocks&trade; model builds on the Groeipiramide&copy; by Voorwaarts (the Netherlands).</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

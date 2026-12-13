@@ -26,6 +26,7 @@
 ## Structuur
 - `tools/build.py` — alle teksten en de paginasjablonen. **Pas teksten hier aan**, niet in `public/*.html`.
 - `public/` — gegenereerde statische site (HTML, `assets/style.css`, `assets/site.js`, foto's in `assets/img/`). Wordt gecommit.
+- Online tools: `tools.html` + `public/assets/tools.js`; data (vragen, groeipijnen, trajectvormen) in `tools/build.py`.
 - Iconen zijn eigen inline SVG-lijniconen (`ICONS` in `tools/build.py`); merkelementen: drie lens-driehoekjes voor labels, driehoekspatroon in hero's, driehoek-watermerk in donkere vlakken.
 
 ## Bouwen en testen
