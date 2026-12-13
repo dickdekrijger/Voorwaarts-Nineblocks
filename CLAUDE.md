@@ -1,4 +1,4 @@
-# CLAUDE.md — NineBlock Consulting (Voorwaarts USA)
+# CLAUDE.md — Voorwaarts (NL) en NineBlock Consulting (VS)
 
 ## Werkwijze (afspraken Just.Lead.)
 - Voer taken zelfstandig uit: onderzoeken, bouwen, testen, committen, pushen en zelf een pull request openen.
@@ -11,6 +11,18 @@
 - Uitleg en pull requests in gewone Nederlandse taal. De site zelf is Engelstalig (Amerikaans Engels).
 
 ## Over dit project
+Deze repo bevat twee sites in dezelfde stijl, met gedeelde CSS, JS, iconen en tools:
+
+| Site | Taal | Bouwscript | Uitvoer | Merk & model | Leiding |
+|---|---|---|---|---|---|
+| Voorwaarts | Nederlands | `tools/build_nl.py` | `voorwaarts/` | Voorwaarts, Groeipiramide©, Groeiproces©, Groeiprincipes© | **Ruben Eisinga** |
+| NineBlock Consulting | Amerikaans Engels | `tools/build.py` | `public/` | NineBlock Consulting™, NineBlocks™ | Ewout van Oosten |
+
+- **Voorwaarts:** géén NineBlocks-namen gebruiken. Bouwstenen 2025: Business strategie, Merkstrategie, Innovatie ·
+  Managen, Processen, Middelen · Leiderschap, Samenwerken, Inspiratie. Begrippen: groeipijn → groeifijn, projectkaart,
+  blokkers/versnellers, Zoom in / Zoom out / Voorwaarts. Contactgegevens zijn die van voorwaarts.org.
+
+### NineBlock Consulting (VS)
 - **Klant/merk:** NineBlock Consulting™, de Amerikaanse tak van Voorwaarts (voorwaarts.org).
   Leiding VS: **Ewout van Oosten**.
 - **Model:** NineBlocks™ = de Engelse naam van de Groeipiramide© van Voorwaarts.
@@ -24,6 +36,9 @@
 - **Kleuren per lens:** People `#9A5CA0`, Strategy `#2F6FD6`, Organization `#E08A2C`; basis crème `#F7F3EC`, inkt `#10251F`.
 
 ## Structuur
+- Gedeelde bestanden staan in `public/assets/` (style.css, site.js, tools.js, foto's). `build_nl.py` kopieert ze naar
+  `voorwaarts/assets/`. **Pas gedeelde CSS/JS dus aan in `public/assets/` en draai daarna beide bouwscripts.**
+- `tools.js` is tweetalig: Engelse teksten in `T`, de Nederlandse versie komt uit `T_NL` in `build_nl.py`.
 - `tools/build.py` — alle teksten en de paginasjablonen. **Pas teksten hier aan**, niet in `public/*.html`.
 - `public/` — gegenereerde statische site (HTML, `assets/style.css`, `assets/site.js`, foto's in `assets/img/`). Wordt gecommit.
 - Online tools: `tools.html` + `public/assets/tools.js`; data (vragen, groeipijnen, trajectvormen) in `tools/build.py`.
@@ -31,8 +46,9 @@
 
 ## Bouwen en testen
 ```bash
-python3 tools/build.py                       # genereert public/
-cd public && python3 -m http.server 8765     # bekijk op http://localhost:8765
+python3 tools/build.py && python3 tools/build_nl.py   # genereert public/ en voorwaarts/
+cd voorwaarts && python3 -m http.server 8766          # Voorwaarts op http://localhost:8766
+cd public && python3 -m http.server 8765              # NineBlocks op http://localhost:8765
 ```
 Controleer na elke wijziging met Playwright op 1440 px en 390 px breed: geen console-fouten en geen
 horizontale scroll (`document.documentElement.scrollWidth` gelijk aan de viewportbreedte).

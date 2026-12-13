@@ -158,6 +158,7 @@ ICONS = {
     "hand": '<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7c0 4.4-2.6 8-7 8-2.6 0-4-1.3-5.5-3.5L3 15a1.6 1.6 0 0 1 2.6-1.8L8 16"/>',
     "map": '<path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
     "mountain": '<path d="M2 20l7-12 4 6 3-4 6 10z"/><path d="M7.5 10.5l1.5 1.5 1.5-1.5"/>',
+    "phone": '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
     "mail": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
 }
 
@@ -187,7 +188,10 @@ def ticker():
 
 
 # ---------------------------------------------------------------- piramide (SVG)
-def pyramid_svg(size_id="p", labels=True, highlight=None):
+def pyramid_svg(size_id="p", labels=True, highlight=None, blocks=None, lenses=None,
+                core=("CORE", "PRINCIPLES"), aria="The NineBlocks model: nine building blocks in three lenses, with principles at the core"):
+    blocks = blocks or BLOCKS
+    lenses = lenses or LENSES
     """Driehoek van 9 deeldriehoeken; elke lens krijgt een 'hoek' van drie."""
     u = 150.0
     h = u * math.sqrt(3) / 2
@@ -211,18 +215,18 @@ def pyramid_svg(size_id="p", labels=True, highlight=None):
     parts = []
     W, H = 2 * cx, top + 3 * h + 50
     parts.append(f'<svg class="pyr" viewBox="0 0 {W:.0f} {H:.0f}" role="img" '
-                 f'aria-label="The NineBlocks model: nine building blocks in three lenses, with principles at the core">')
+                 f'aria-label="{aria}">')
     for lens, keys in assign.items():
         for i, key in enumerate(keys):
-            name, desc, *_ = BLOCKS[lens][i]
+            name, desc, *_ = blocks[lens][i]
             pts = tris[key]
             alt = ["", " alt", " alt2"][i]
             on = " on" if highlight == lens else ""
             pstr = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
             parts.append(
                 f'<polygon class="t {LENSES[lens]["cls"]}{alt}{on}" points="{pstr}" tabindex="0" '
-                f'data-name="{name}" data-lens="{LENSES[lens]["name"]}" data-desc="{desc}" '
-                f'data-href="{LENSES[lens]["href"]}"><title>{name}</title></polygon>')
+                f'data-name="{name}" data-lens="{lenses[lens]["name"]}" data-desc="{desc}" '
+                f'data-href="{lenses[lens]["href"]}"><title>{name}</title></polygon>')
             if labels:
                 gx = sum(p[0] for p in pts) / 3
                 gy = sum(p[1] for p in pts) / 3
@@ -239,12 +243,12 @@ def pyramid_svg(size_id="p", labels=True, highlight=None):
     # kern: principes
     ccx, ccy = cx, top + 2 * h
     parts.append(f'<circle class="core" cx="{ccx:.1f}" cy="{ccy:.1f}" r="40"/>')
-    parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy - 2:.1f}">CORE</text>')
-    parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy + 11:.1f}">PRINCIPLES</text>')
+    parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy - 2:.1f}">{core[0]}</text>')
+    parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy + 11:.1f}">{core[1]}</text>')
     if labels:
-        parts.append(f'<text class="lbl" x="{cx:.1f}" y="{top - 16:.1f}">People</text>')
-        parts.append(f'<text class="lbl" x="{cx - 1.5 * u + 40:.1f}" y="{top + 3 * h + 32:.1f}">Strategy</text>')
-        parts.append(f'<text class="lbl" x="{cx + 1.5 * u - 40:.1f}" y="{top + 3 * h + 32:.1f}">Organization</text>')
+        parts.append(f'<text class="lbl" x="{cx:.1f}" y="{top - 16:.1f}">{lenses["people"]["name"]}</text>')
+        parts.append(f'<text class="lbl" x="{cx - 1.5 * u + 40:.1f}" y="{top + 3 * h + 32:.1f}">{lenses["strategy"]["name"]}</text>')
+        parts.append(f'<text class="lbl" x="{cx + 1.5 * u - 40:.1f}" y="{top + 3 * h + 32:.1f}">{lenses["org"]["name"]}</text>')
     parts.append("</svg>")
     return "".join(parts)
 
@@ -705,7 +709,7 @@ def contact():
   <div><div class="bar"></div><span class="eyebrow">Contact</span><h1 style="margin-top:22px">Let&rsquo;s find your <em class="s">growing pain.</em></h1>
     <p class="lead">Every engagement starts with a growth scan. Using NineBlocks{TM}, we map the real growing pain, the building block with the biggest potential gain, and what an improvement plan looks like in practice.</p>
     <p style="margin-top:36px;display:flex;gap:16px;align-items:center">{ibox("mail")}<span><span class="eyebrow">Email</span><br><a href="mailto:{CONTACT_EMAIL}" style="font-size:20px;font-weight:600">{CONTACT_EMAIL}</a></span></p></div>
-  <form id="contact-form" class="form rv" data-to="{CONTACT_EMAIL}">
+  <form id="contact-form" class="form rv" data-to="{CONTACT_EMAIL}" data-subject="NineBlocks inquiry">
     <div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Company<input name="company" required autocomplete="organization"></label></div>
     <div class="two"><label>Role<input name="role" autocomplete="organization-title"></label>
     <label>I&rsquo;m interested in<select name="topic"><option value="scan">A growth scan</option><option value="configuration">A proposal for an engagement</option><option>Strategy</option><option>Organization</option><option>People</option><option value="experience">Experiences</option><option value="advisor">Advisor certification</option></select></label></div>
@@ -715,6 +719,18 @@ def contact():
 </div></section>
 """
     return page("contact.html", f"Contact — {SITE_NAME}", "Book a growth scan with NineBlock Consulting.", body)
+
+
+def unescape_all(x):
+    """HTML-entiteiten in tooldata omzetten naar tekens (ook nodig voor gekopieerde tekst)."""
+    import html
+    if isinstance(x, str):
+        return html.unescape(x)
+    if isinstance(x, list):
+        return [unescape_all(i) for i in x]
+    if isinstance(x, dict):
+        return {k: unescape_all(v) for k, v in x.items()}
+    return x
 
 
 def tools_teaser():
@@ -731,10 +747,10 @@ def tools():
         "lenses": [{"key": k, "name": LENSES[k]["name"], "cls": LENSES[k]["cls"], "q": LENSES[k]["q"],
                     "blocks": [{"name": n, "desc": d, "subs": s, "questions": QUESTIONS[n]} for n, d, s, _ in BLOCKS[k]]}
                    for k in ["people", "strategy", "org"]],
-        "pains": PAINS, "engagements": ENGAGEMENTS,
+        "pains": PAINS, "engagements": ENGAGEMENTS, "storeKey": "nb",
         "icons": {k: f'<svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg>' for k in ["people", "strategy", "org"]},
     }
-    data = json.dumps(nb).replace("</", "<\\/")
+    data = json.dumps(unescape_all(nb)).replace("</", "<\\/")
     starts = "".join(
         f'<label class="opt"><input type="radio" name="start" value="{k}"><span><b>{v["title"]}</b><small>{v["desc"]}</small></span></label>'
         for k, v in ENGAGEMENTS.items())

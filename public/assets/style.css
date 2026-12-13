@@ -474,3 +474,8 @@ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4
   body.print-map #map-out,body.print-map #map-out *{visibility:visible}
   body.print-map #map-out{position:absolute;left:0;top:0;width:100%;border:0}
 }
+
+/* nav: nooit afbreken */
+.menu a,.brand small{white-space:nowrap}
+@media(min-width:1121px) and (max-width:1300px){.menu{gap:22px}.menu a{font-size:14.5px}}
+.hero h1.compact{font-size:clamp(44px,6vw,86px)}

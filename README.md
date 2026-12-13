@@ -1,3 +1,17 @@
+# Websites Voorwaarts (NL) en NineBlock Consulting™ (VS)
+
+Twee sites in dezelfde nieuwe stijl:
+- **`voorwaarts/`** — nieuwe Nederlandse site van Voorwaarts, onder leiding van Ruben Eisinga. Bouwen: `python3 tools/build_nl.py`.
+- **`public/`** — Engelstalige site van NineBlock Consulting™ (VS), onder leiding van Ewout van Oosten. Bouwen: `python3 tools/build.py`.
+
+## Voorwaarts: nog in te vullen vóór livegang
+- [ ] **Ruben Eisinga**: foto, functietitel en korte bio (nu initialen en een algemene tekst). Klopt "neemt het stokje over"?
+- [ ] **Teus en Dick**: staan als medeoprichters; checken of dat zo vermeld moet worden.
+- [ ] **Blog en referentielogo's**: de bestaande blog (Wix) en klantlogo's zijn niet overgezet; nu sectoren uit de pitchdeck.
+- [ ] **Boek en poster**: de knoppen openen een mail naar info@voorwaarts.org (was een mail naar Dick).
+- [ ] **Contactformulier**: opent het mailprogramma; koppelen aan formulierdienst of CRM.
+- [ ] **Overzetten van Wix**: oude URL's (`/strategie`, `/mens`, ...) doorverwijzen naar de nieuwe `.html`-pagina's.
+
 # NineBlock Consulting™ — website (US)
 
 Nieuwe Engelstalige website voor de Amerikaanse tak van Voorwaarts, onder de naam **NineBlock Consulting™**,
@@ -44,5 +58,7 @@ Ze staan lokaal in `public/assets/img/` (1600 px breed). Bron per bestand:
 | together.jpg | photo-1529156069898-49953e39b3ac |
 | skyline.jpg | photo-1477959858617-67f85cf4f1df |
 | apex.jpg | photo-1496307653780-42ee777d4833 |
+| voorwaarts/…/veld.jpg | photo-1500382017468-9049fed747ef |
+| voorwaarts/…/weg.jpg | photo-1470071459604-3b5ec3a7fe05 |
 
 URL: `https://images.unsplash.com/<id>`. Vervang ze later bij voorkeur door eigen beeld (Ewout, echte sessies).

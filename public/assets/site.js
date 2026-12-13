@@ -15,9 +15,11 @@
     });
   });
   var sel=document.querySelector('#contact-form select[name=topic]');
-  if(sel){var tp=new URLSearchParams(location.search).get('topic');if(tp&&[].some.call(sel.options,function(o){return o.value===tp}))sel.value=tp;}
+  if(sel){var q=new URLSearchParams(location.search),tp=q.get('topic')||q.get('onderwerp');if(tp&&[].some.call(sel.options,function(o){return o.value===tp}))sel.value=tp;}
   var f=document.querySelector('#contact-form');
-  if(f)f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
-    var body='Name: '+d.get('name')+'\nCompany: '+d.get('company')+'\nRole: '+d.get('role')+'\nTopic: '+d.get('topic')+'\n\n'+d.get('message');
-    location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('NineBlocks inquiry — '+d.get('company'))+'&body='+encodeURIComponent(body)});
+  if(f)f.addEventListener('submit',function(e){e.preventDefault();var lines=[];
+    f.querySelectorAll('input,select,textarea').forEach(function(el){var l=el.closest('label');var name=l?l.childNodes[0].textContent.trim():el.name;
+      var v=el.tagName==='SELECT'?el.options[el.selectedIndex].text:el.value;if(v)lines.push(el.tagName==='TEXTAREA'?'\n'+v:name+': '+v)});
+    var co=(f.querySelector('[name=company]')||{}).value||'';
+    location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent((f.dataset.subject||'Inquiry')+(co?' — '+co:''))+'&body='+encodeURIComponent(lines.join('\n'))});
 })();
