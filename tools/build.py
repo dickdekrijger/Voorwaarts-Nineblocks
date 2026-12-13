@@ -158,6 +158,7 @@ def page(fname, title, desc, body):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
+<meta name="claude:search" content="Marketing website for NineBlock Consulting, a strategy and organizational development consultancy. Visitors explore the NineBlocks model, a triangle of nine colored building blocks across strategy, organization and people, and can request a growth scan. Light cream, high-end editorial design with bold sans headlines.">
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
