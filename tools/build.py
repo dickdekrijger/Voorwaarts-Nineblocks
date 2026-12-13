@@ -71,6 +71,64 @@ BLOCKS = {
     ],
 }
 
+# ---------------------------------------------------------------- iconen (eigen lijn-iconen, 24x24)
+ICONS = {
+    "Business Strategy": '<circle cx="12" cy="12" r="9"/><polygon points="16,8 13.6,13.6 8,16 10.4,10.4"/>',
+    "Brand Strategy": '<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8.5 9 12 3l3.5 6z"/>',
+    "Innovation": '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',
+    "Management": '<path d="M4 6h9M19 6h1M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="16" cy="6" r="2.2"/><circle cx="9" cy="12" r="2.2"/><circle cx="17" cy="18" r="2.2"/>',
+    "Processes": '<circle cx="6" cy="5.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M6 8v3a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v-1"/><path d="M15 5.5h4M17 3.5l2 2-2 2"/>',
+    "Resources": '<path d="M3 21h18"/><rect x="5" y="12" width="3.2" height="9" rx="1"/><rect x="10.4" y="6" width="3.2" height="15" rx="1"/><rect x="15.8" y="9" width="3.2" height="12" rx="1"/>',
+    "Leadership": '<path d="M5 21V4"/><path d="M5 4h12l-2.5 4.5L17 13H5"/>',
+    "Collaboration": '<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.3c3 .2 5.5 2.4 5.5 5.7"/>',
+    "Inspiration": '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+    "people": '<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.3c3 .2 5.5 2.4 5.5 5.7"/>',
+    "strategy": '<circle cx="12" cy="12" r="9"/><polygon points="16,8 13.6,13.6 8,16 10.4,10.4"/>',
+    "org": '<path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9.5 21v-5h5v5M9 10.5h.01M15 10.5h.01"/>',
+    "competition": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
+    "identity": '<path d="M12 3a7 7 0 0 0-7 7c0 2 .4 3.8 1.2 5.4M12 3a7 7 0 0 1 7 7v1M12 7a3 3 0 0 0-3 3c0 3 .8 6 2.3 8.5M15 10c0 3-.5 5.5-1.6 8M12 11v1.5"/>',
+    "chaos": '<path d="M3 12c2-6 4 6 6 0s4 6 6 0 4 6 6 0"/><path d="M3 18c3-2 5 2 8 0M14 6c3-2 5 2 7 0"/>',
+    "distinct": '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>',
+    "shield": '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+    "focus": '<path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="3"/>',
+    "search": '<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>',
+    "target": '<circle cx="12" cy="12" r="8"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>',
+    "arrow": '<path d="M7 17L17 7M8 7h9v9"/>',
+    "heart": '<path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/>',
+    "layers": '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
+    "balance": '<path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+    "award": '<circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/>',
+    "hand": '<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v7c0 4.4-2.6 8-7 8-2.6 0-4-1.3-5.5-3.5L3 15a1.6 1.6 0 0 1 2.6-1.8L8 16"/>',
+    "map": '<path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
+    "mountain": '<path d="M2 20l7-12 4 6 3-4 6 10z"/><path d="M7.5 10.5l1.5 1.5 1.5-1.5"/>',
+    "mail": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+}
+
+
+def icon(key, cls="ico"):
+    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true">{ICONS[key]}</svg>'
+
+
+def ibox(key):
+    return f'<div class="ibox">{icon(key)}</div>'
+
+
+def photo(name, alt, cls="wide", lens="", caption=""):
+    cap = f"<figcaption>{caption}</figcaption>" if caption else ""
+    lc = f" {LENSES[lens]['cls']}" if lens else ""
+    return (f'<figure class="photo {cls}{lc} rv"><img src="assets/img/{name}.jpg" alt="{alt}" '
+            f'loading="lazy" decoding="async" width="1600" height="1067">{cap}</figure>')
+
+
+def ticker():
+    items = []
+    for lens in ["people", "strategy", "org"]:
+        for b in BLOCKS[lens]:
+            items.append(f'<span class="{LENSES[lens]["cls"]}"><i></i>{b[0]}</span>')
+    row = "".join(items)
+    return f'<div class="ticker" aria-label="The nine building blocks"><div class="ticker-track">{row}{row}</div></div>'
+
+
 # ---------------------------------------------------------------- piramide (SVG)
 def pyramid_svg(size_id="p", labels=True, highlight=None):
     """Driehoek van 9 deeldriehoeken; elke lens krijgt een 'hoek' van drie."""
@@ -222,43 +280,43 @@ def lens_cards(link=True):
         names = " &middot; ".join(b[0] for b in BLOCKS[key])
         tag = "a" if link else "div"
         href = f' href="{L["href"]}"' if link else ""
-        out.append(f'<{tag} class="lens {L["cls"]} rv d{i+1}"{href}><div class="num">0{i+1}</div>'
+        out.append(f'<{tag} class="lens {L["cls"]} rv d{i+1}"{href}><div class="lens-top"><div class="ibox">{icon(key)}</div><div class="num">0{i+1}</div></div>'
                    f'<h3>{L["name"]}</h3><p>{L["q"]}</p><div class="blocks">{names}</div></{tag}>')
     return '<div class="lenses">' + "".join(out) + "</div>"
 
 
-PAIN_GAIN = """<div class="pg rv">
+PAIN_GAIN = f"""<div class="pg rv">
   <div class="pg-col"><h4>Growing pains</h4>
-    <div class="pg-item"><b>Fierce competition</b><span>You blend in &mdash; standing out the unhealthy way</span></div>
-    <div class="pg-item"><b>Diluted identity</b><span>Who are we, really? An unhealthy culture</span></div>
-    <div class="pg-item"><b>Chaos</b><span>Busy everywhere, results nowhere &mdash; unhealthy performance</span></div>
+    <div class="pg-item">{icon("competition")}<div><b>Fierce competition</b><span>You blend in &mdash; standing out the unhealthy way</span></div></div>
+    <div class="pg-item">{icon("identity")}<div><b>Diluted identity</b><span>Who are we, really? An unhealthy culture</span></div></div>
+    <div class="pg-item">{icon("chaos")}<div><b>Chaos</b><span>Busy everywhere, results nowhere &mdash; unhealthy performance</span></div></div>
   </div>
   <div class="pg-mid" aria-hidden="true"><span>&rarr;</span></div>
   <div class="pg-col gain"><h4>Growth gains</h4>
-    <div class="pg-item"><b>Distinctiveness</b><span>Stand out &mdash; in a healthy way</span></div>
-    <div class="pg-item"><b>Stronger identity</b><span>A healthy culture people want to belong to</span></div>
-    <div class="pg-item"><b>Sharp focus</b><span>Healthy, sustainable performance</span></div>
+    <div class="pg-item">{icon("distinct")}<div><b>Distinctiveness</b><span>Stand out &mdash; in a healthy way</span></div></div>
+    <div class="pg-item">{icon("shield")}<div><b>Stronger identity</b><span>A healthy culture people want to belong to</span></div></div>
+    <div class="pg-item">{icon("focus")}<div><b>Sharp focus</b><span>Healthy, sustainable performance</span></div></div>
   </div>
 </div>"""
 
-APPROACH = """<div class="steps">
-  <div class="step rv"><div class="n">STEP 01</div><h3>Identify the pain</h3><p>Fierce competition, a diluted identity or plain chaos. We start with a growth scan to name the real growing pain &mdash; not the symptom.</p></div>
-  <div class="step rv d1"><div class="n">STEP 02</div><h3>Choose the focus</h3><p>Which of the nine building blocks will move the needle most? We pick one, at most two. &ldquo;A little bit of everything&rdquo; never delivers.</p></div>
-  <div class="step rv d2"><div class="n">STEP 03</div><h3>Deliver the gain</h3><p>Zoom in, zoom out, move forward. We work the block through in three phases while removing blockers and using accelerators from the other blocks.</p></div>
+APPROACH = f"""<div class="steps">
+  <div class="step rv">{ibox("search")}<div class="n">STEP 01</div><h3>Identify the pain</h3><p>Fierce competition, a diluted identity or plain chaos. We start with a growth scan to name the real growing pain &mdash; not the symptom.</p></div>
+  <div class="step rv d1">{ibox("target")}<div class="n">STEP 02</div><h3>Choose the focus</h3><p>Which of the nine building blocks will move the needle most? We pick one, at most two. &ldquo;A little bit of everything&rdquo; never delivers.</p></div>
+  <div class="step rv d2">{ibox("arrow")}<div class="n">STEP 03</div><h3>Deliver the gain</h3><p>Zoom in, zoom out, move forward. We work the block through in three phases while removing blockers and using accelerators from the other blocks.</p></div>
 </div>"""
 
-PILLARS = """<div class="grid3">
-  <div class="pillar rv"><div class="k">i.</div><h3>From the heart</h3><p>From what perspective do you run your business? Which principles drive your choices? Healthy growth starts at the foundation. Is your core in order before you scale?</p></div>
-  <div class="pillar rv d1"><div class="k">ii.</div><h3>Strategy &times; development</h3><p>For truly lasting results, a one-dimensional approach falls short. NineBlocks{TM} looks at every challenge through strategy, organization <em>and</em> people.</p></div>
-  <div class="pillar rv d2"><div class="k">iii.</div><h3>Balanced growth</h3><p>Healthy growth always delivers three results: healthy performance, healthy distinctiveness and a healthy culture. You work toward all three &mdash; consciously, and step by step.</p></div>
-</div>""".replace("{TM}", TM)
+PILLARS = f"""<div class="grid3">
+  <div class="pillar rv">{ibox("heart")}<h3>From the heart</h3><p>From what perspective do you run your business? Which principles drive your choices? Healthy growth starts at the foundation. Is your core in order before you scale?</p></div>
+  <div class="pillar rv d1">{ibox("layers")}<h3>Strategy &times; development</h3><p>For truly lasting results, a one-dimensional approach falls short. NineBlocks{TM} looks at every challenge through strategy, organization <em>and</em> people.</p></div>
+  <div class="pillar rv d2">{ibox("balance")}<h3>Balanced growth</h3><p>Healthy growth always delivers three results: healthy performance, healthy distinctiveness and a healthy culture. You work toward all three &mdash; consciously, and step by step.</p></div>
+</div>"""
 
 
 def blocks_section(lens):
     cards = []
     for i, (name, desc, subs, tools) in enumerate(BLOCKS[lens]):
         lis = "".join(f"<li>{s}</li>" for s in subs)
-        cards.append(f'<div class="bcard {LENSES[lens]["cls"]} rv d{i+1}"><span class="tag">Block 0{i+1}</span>'
+        cards.append(f'<div class="bcard {LENSES[lens]["cls"]} rv d{i+1}">{ibox(name)}<span class="tag">Block 0{i+1}</span>'
                      f'<h3>{name}</h3><p>{desc}</p><ul>{lis}</ul>'
                      f'<div class="tools"><b>Tools we use:</b> {tools}</div></div>')
     return '<div class="blocks3">' + "".join(cards) + "</div>"
@@ -267,7 +325,7 @@ def blocks_section(lens):
 # ---------------------------------------------------------------- pagina's
 def home():
     body = f"""
-<section class="hero"><div class="wrap hero-grid">
+<section class="hero lattice"><div class="wrap hero-grid">
   <div>
     <span class="eyebrow rv">Strategy &amp; organizational development</span>
     <h1 class="rv d1" style="margin-top:26px">Healthy growth,<br><em class="s">block by block.</em></h1>
@@ -277,7 +335,7 @@ def home():
   <div class="pyr-wrap rv d2"><div class="float">{pyramid_svg()}</div>
     <div class="pyr-tip"><b>Nine building blocks</b><span>Hover or tap a block to see what it covers.</span></div></div>
 </div></section>
-
+{ticker()}
 <section class="paper"><div class="wrap">
   <div class="sec-head">
     <div><span class="eyebrow">The NineBlocks{TM} model</span><h2>Three lenses.<br>Nine building blocks.</h2></div>
@@ -294,7 +352,12 @@ def home():
   {PAIN_GAIN}
 </div></section>
 
-<section class="dark"><div class="wrap">
+<section class="cine"><img src="assets/img/summit.jpg" alt="Mountain peaks rising above a sea of clouds at dawn" loading="lazy" decoding="async">
+  <div class="wrap"><span class="eyebrow">Above the noise</span><h2 style="margin-top:18px">See the whole picture before you climb.</h2>
+  <p class="lead">Most growth problems look different from above. We help leadership teams step back, see how strategy, organization and people connect &mdash; and then move forward together.</p>
+  <div class="row-btns"><a class="btn light" href="experiences.html">Explore our experiences <span class="arr">&rarr;</span></a></div></div></section>
+
+<section class="dark wm"><div class="wrap">
   <div class="sec-head">
     <div><span class="eyebrow">Our approach</span><h2>Three steps.<br>No shortcuts.</h2></div>
     <p class="lead">Structured and well-founded: every engagement follows the same clear process, so you always know where you are and why.</p>
@@ -312,7 +375,7 @@ def home():
   <div class="rv"><span class="eyebrow">Leadership</span><h2 style="margin-top:18px">Led in the US by Ewout van Oosten.</h2>
     <p class="lead" style="margin-top:24px">NineBlock Consulting{TM} brings a methodology refined over more than fifteen years of strategy and organizational development work in Europe to American companies. Ewout van Oosten leads the US practice.</p>
     <div class="row-btns"><a class="btn ghost" href="about.html">Meet the team <span class="arr">&rarr;</span></a></div></div>
-  <div class="rv d1"><p class="quote">&ldquo;Investing in improvement now means reaping return, structure and balance later &mdash; right when change hits.&rdquo;</p><p class="quote-by">The NineBlocks{TM} philosophy</p></div>
+  <div class="qphoto rv d1"><img src="assets/img/boardroom.jpg" alt="Leadership team in discussion around a table" loading="lazy" decoding="async"><div><p class="quote">&ldquo;Investing in improvement now means reaping return, structure and balance later &mdash; right when change hits.&rdquo;</p><p class="quote-by">The NineBlocks{TM} philosophy</p></div></div>
 </div></section>
 {cta()}
 """
@@ -323,7 +386,7 @@ def home():
 
 def model():
     body = f"""
-<section class="phero"><div class="wrap grid2" style="align-items:center">
+<section class="phero lattice"><div class="wrap grid2" style="align-items:center">
   <div><div class="bar"></div><span class="eyebrow">The model</span><h1 style="margin-top:22px">NineBlocks<sup style="font-size:.3em">TM</sup></h1>
   <p class="lead">A toolkit for founders, executives and managers who are serious about healthy business growth. Principles at the core, nine building blocks in three lenses, and three results on the outside.</p>
   <div class="row-btns"><a class="btn solid" href="contact.html">Book a growth scan <span class="arr">&rarr;</span></a></div></div>
@@ -358,7 +421,12 @@ def model():
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section class="photo-band" style="padding-top:110px"><div class="wrap split">
+  {photo("planning", "Two people planning together over notes and a laptop", "std")}
+  <div class="rv d1">{ibox("map")}<span class="eyebrow">From model to plan</span><h2 style="margin-top:18px">A shared language for the whole team.</h2>
+  <p class="lead" style="margin-top:22px">NineBlocks{TM} is deliberately visual. Leadership teams use it to name what they see, agree on where to start, and keep each other honest along the way.</p></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
   <div class="sec-head"><div><span class="eyebrow">Scope: the Project Map</span><h2>One visual. The whole engagement.</h2></div>
   <p class="lead">Once the focus is clear, the Project Map captures the scope in a single picture: growing pain, building block, blockers, accelerators and growth gain &mdash; plus the plan.</p></div>
   <div class="pmap">
@@ -386,14 +454,22 @@ LADDER = [
 ]
 
 
+LENS_PHOTO = {
+    "strategy": ("strategy", "Glass office towers seen from below against the sky", "Where will you compete next?"),
+    "org": ("organization", "Team mapping a process with sticky notes on a whiteboard", "Structure that helps, not hinders"),
+    "people": ("people", "Colleagues in warm conversation after work", "Potential, unlocked"),
+}
+
+
 def lens_page(lens, fname, h1, lead, why_h, why, extra=""):
     L = LENSES[lens]
     body = f"""
-<section class="phero {L['cls']}"><div class="wrap grid2" style="align-items:center">
+<section class="phero lattice {L['cls']}"><div class="wrap grid2" style="align-items:center">
   <div><div class="bar"></div><span class="eyebrow">Lens &middot; {L['name']}</span><h1 style="margin-top:22px">{h1}</h1><p class="lead">{lead}</p>
   <div class="row-btns"><a class="btn solid" href="contact.html">Plan a kick-off or scan <span class="arr">&rarr;</span></a></div></div>
   <div class="pyr-wrap">{pyramid_svg(highlight=lens)}<div class="pyr-tip"><b>{L['name']}</b><span>{L['q']}</span></div></div>
 </div></section>
+<section style="padding-bottom:0"><div class="wrap">{photo(LENS_PHOTO[lens][0], LENS_PHOTO[lens][1], "wide", lens, LENS_PHOTO[lens][2])}</div></section>
 <section><div class="wrap">
   <div class="sec-head"><div><span class="eyebrow">Three building blocks</span><h2>{why_h}</h2></div><div class="lead">{why}</div></div>
   {blocks_section(lens)}
@@ -412,7 +488,7 @@ def strategy():
   <p class="lead">Not every company needs the same strategy. We first establish where you are, then pick the method that fits &mdash; from first business model to an integrated portfolio.</p></div>
   <div class="ladder">{rows}</div>
 </div></section>
-<section class="dark"><div class="wrap">
+<section class="dark wm"><div class="wrap">
   <div class="sec-head"><div><span class="eyebrow">The process</span><h2>Business strategy in three phases.</h2></div>
   <p class="lead">Know how the business works today, see what&rsquo;s coming, then choose a course &mdash; and get ready to execute it.</p></div>
   <div class="steps">
@@ -444,20 +520,21 @@ def people():
 
 def methodology():
     body = f"""
-<section class="phero"><div class="wrap"><div class="bar"></div><span class="eyebrow">Methodology</span>
+<section class="phero lattice"><div class="wrap split"><div><div class="bar"></div><span class="eyebrow">Methodology</span>
   <h1 style="margin-top:22px">Hands-on. Highly visual. <em class="s">Proven.</em></h1>
   <p class="lead">Best-in-class methods for strategy and organizational development, developed in-house over years of practice and research. Highly visual, strong on process, and designed to fit into a normal working week.</p>
-  <div class="row-btns"><a class="btn solid" href="contact.html">Book a call <span class="arr">&rarr;</span></a><a class="btn ghost" href="contact.html?topic=advisor">I&rsquo;m an advisor</a></div>
+  <div class="row-btns"><a class="btn solid" href="contact.html">Book a call <span class="arr">&rarr;</span></a><a class="btn ghost" href="contact.html?topic=advisor">I&rsquo;m an advisor</a></div></div>
+  {photo("writing", "Hand writing notes in a notebook next to a coffee cup", "tall")}
 </div></section>
 <section><div class="wrap">
   <div class="sec-head"><div><span class="eyebrow">Our offering</span><h2>For organizations &amp; advisors.</h2></div>
   <p class="lead">NineBlocks{TM} is the foundation of our framework for healthy growth, used with clients in every engagement. The Growth Process and Growth Principles cover the underlying change process and our view on work and principles &mdash; ideal for fellow advisors.</p></div>
   <div class="grid3">
-    <div class="tool rv"><span class="for">For ambitious companies</span><h3>NineBlocks{TM}</h3><p>Look at growing pains from more than one angle, every time &mdash; because real development needs strategy, organization and people.</p>
+    <div class="tool rv">{ibox("layers")}<span class="for">For ambitious companies</span><h3>NineBlocks{TM}</h3><p>Look at growing pains from more than one angle, every time &mdash; because real development needs strategy, organization and people.</p>
       <dl><dt>For whom</dt><dd>Clients: an overview of the lenses and why we look broadly. Advisors: a framework for knowledge and a tool for the conversation.</dd><dt>Not meant to</dt><dd>Force a quick solution. Analyzing the pain comes first.</dd></dl></div>
-    <div class="tool rv d1"><span class="for">For clients</span><h3>Project Map</h3><p>The scope of an engagement in one visual: growing pain, building block, blockers, accelerators, growth gain and planning.</p>
+    <div class="tool rv d1">{ibox("map")}<span class="for">For clients</span><h3>Project Map</h3><p>The scope of an engagement in one visual: growing pain, building block, blockers, accelerators, growth gain and planning.</p>
       <dl><dt>For whom</dt><dd>Mainly clients: a clear picture of the work and the dynamics we&rsquo;re working on together.</dd><dt>Not meant to</dt><dd>Serve as a fixed schedule. It&rsquo;s a blueprint that evolves.</dd></dl></div>
-    <div class="tool rv d2"><span class="for">For advisors</span><h3>Growth Process</h3><p>Keep the change process sharp. Reflect continuously on phases, thresholds and roles for a better, more fluid intervention strategy.</p>
+    <div class="tool rv d2">{ibox("arrow")}<span class="for">For advisors</span><h3>Growth Process</h3><p>Keep the change process sharp. Reflect continuously on phases, thresholds and roles for a better, more fluid intervention strategy.</p>
       <dl><dt>For whom</dt><dd>Mainly advisors: a &lsquo;thermometer&rsquo; for the intervention strategy.</dd><dt>Not meant to</dt><dd>Always share with the client &mdash; resistance plays a real role in reaching the gain.</dd></dl></div>
   </div>
 </div></section>
@@ -493,14 +570,14 @@ def experiences():
     ]
     rows = "".join(f'<div class="exp rv"><span class="n">0{i+1}</span><h3>{t}</h3><div><p style="font-weight:600;color:var(--ink)">{s}</p><p>{d}</p></div><a class="btn ghost" href="contact.html?topic=experience">{c} <span class="arr">&rarr;</span></a></div>' for i, (t, s, d, c) in enumerate(items))
     body = f"""
-<section class="phero"><div class="wrap"><div class="bar"></div><span class="eyebrow">Live experiences</span>
+<section class="phero cine"><img src="assets/img/alps.jpg" alt="Alpine valley with forest and snow-capped mountains" decoding="async"><div class="wrap"><span class="eyebrow">Live experiences</span>
   <h1 style="margin-top:22px">Change is something <em class="s">you feel.</em></h1>
-  <p class="lead">Inspiring sessions, conferences and outdoor experiences with maximum impact. Development can&rsquo;t be learned from a book alone &mdash; you have to feel it and live through it.</p>
+  <p class="lead" style="color:#D5E0DA">Inspiring sessions, conferences and outdoor experiences with maximum impact. Development can&rsquo;t be learned from a book alone &mdash; you have to feel it and live through it.</p>
 </div></section>
 <section><div class="wrap">{rows}</div></section>
-<section class="paper"><div class="wrap grid2">
-  <div class="rv"><span class="eyebrow">Why experiences</span><h2 style="margin-top:18px">Feel it. Live it. Then it sticks.</h2></div>
-  <div class="rv d1"><p class="lead">That&rsquo;s why every engagement includes experiential elements and interventions. Next to that, we organize stand-alone experiences that are open to a broader audience: inspiration treks through the Alps, conferences for fellow advisors, and interactive workshops on mission and business.</p>
+<section class="paper"><div class="wrap split">
+  {photo("together", "A group sitting arm in arm, looking out over the mountains", "tall")}
+  <div class="rv d1">{ibox("mountain")}<span class="eyebrow">Why experiences</span><h2 style="margin:18px 0 24px">Feel it. Live it. Then it sticks.</h2><p class="lead">That&rsquo;s why every engagement includes experiential elements and interventions. Next to that, we organize stand-alone experiences that are open to a broader audience: inspiration treks through the Alps, conferences for fellow advisors, and interactive workshops on mission and business.</p>
   <div class="row-btns"><a class="btn solid" href="contact.html?topic=experience">Request an experience <span class="arr">&rarr;</span></a></div></div>
 </div></section>
 """
@@ -515,15 +592,16 @@ def about():
                "Ad budget &amp; marketing strategy", "Brand strategy: new market entry", "&hellip; and many more"]
     chips = "".join(f"<span>{s}</span>" for s in sectors)
     body = f"""
-<section class="phero"><div class="wrap"><div class="bar"></div><span class="eyebrow">About us</span>
+<section class="phero lattice"><div class="wrap"><div class="bar"></div><span class="eyebrow">About us</span>
   <h1 style="margin-top:22px">Our dream? <em class="s">Healthy growth</em> for people &amp; organizations.</h1>
   <p class="lead">Where strategy, people and organization meet, our engagements create maximum impact. Driven by the conviction that work and organizations matter more than ever, we partner closely with ambitious leaders.</p>
 </div></section>
+<section style="padding-bottom:0"><div class="wrap">{photo("team", "A team working together around a shared table", "wide", "", "Up close, in the room")}</div></section>
 <section><div class="wrap">
   <div class="grid3">
-    <div class="pillar rv"><div class="k">i.</div><h3>Mastery</h3><p>We invest intensively in knowledge and skill &mdash; in our methods, our publications and ourselves.</p></div>
-    <div class="pillar rv d1"><div class="k">ii.</div><h3>Manageable</h3><p>We work in a healthy balance, at a pace your organization can absorb next to day-to-day business.</p></div>
-    <div class="pillar rv d2"><div class="k">iii.</div><h3>Personal</h3><p>We make it personal and work up close. No slideware from a distance &mdash; we&rsquo;re in the room.</p></div>
+    <div class="pillar rv">{ibox("award")}<h3>Mastery</h3><p>We invest intensively in knowledge and skill &mdash; in our methods, our publications and ourselves.</p></div>
+    <div class="pillar rv d1">{ibox("balance")}<h3>Manageable</h3><p>We work in a healthy balance, at a pace your organization can absorb next to day-to-day business.</p></div>
+    <div class="pillar rv d2">{ibox("hand")}<h3>Personal</h3><p>We make it personal and work up close. No slideware from a distance &mdash; we&rsquo;re in the room.</p></div>
   </div>
 </div></section>
 <section class="paper"><div class="wrap">
@@ -559,10 +637,10 @@ def about():
 
 def contact():
     body = f"""
-<section class="phero"><div class="wrap grid2" style="align-items:start">
+<section class="phero lattice"><div class="wrap grid2" style="align-items:start">
   <div><div class="bar"></div><span class="eyebrow">Contact</span><h1 style="margin-top:22px">Let&rsquo;s find your <em class="s">growing pain.</em></h1>
     <p class="lead">Every engagement starts with a growth scan. Using NineBlocks{TM}, we map the real growing pain, the building block with the biggest potential gain, and what an improvement plan looks like in practice.</p>
-    <p style="margin-top:36px"><span class="eyebrow">Email</span><br><a href="mailto:{CONTACT_EMAIL}" style="font-size:20px;font-weight:600">{CONTACT_EMAIL}</a></p></div>
+    <p style="margin-top:36px;display:flex;gap:16px;align-items:center">{ibox("mail")}<span><span class="eyebrow">Email</span><br><a href="mailto:{CONTACT_EMAIL}" style="font-size:20px;font-weight:600">{CONTACT_EMAIL}</a></span></p></div>
   <form id="contact-form" class="form rv" data-to="{CONTACT_EMAIL}">
     <div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Company<input name="company" required autocomplete="organization"></label></div>
     <div class="two"><label>Role<input name="role" autocomplete="organization-title"></label>
