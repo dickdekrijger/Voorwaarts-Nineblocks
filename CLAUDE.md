@@ -1,0 +1,39 @@
+# CLAUDE.md — NineBlock Consulting (Voorwaarts USA)
+
+## Werkwijze (afspraken Just.Lead.)
+- Voer taken zelfstandig uit: onderzoeken, bouwen, testen, committen, pushen en zelf een pull request openen.
+- Vraag alleen bij echte twijfel: meerdere uitleggen waarbij de keuze uitmaakt, allow-lists/budgetten/MCC,
+  iets onomkeerbaars (verwijderen, live zetten, iets naar klanten sturen) of iets dat geld kost.
+- Kleine onduidelijkheid: kies het meest logische, ga door en meld de keuze achteraf.
+- Altijd een eigen branch en pull request, nooit direct op `main`.
+- Geen geheimen in code, logs, commits of pull requests.
+- Geen echte klantgegevens in tests of voorbeelden; gebruik verzonnen data.
+- Uitleg en pull requests in gewone Nederlandse taal. De site zelf is Engelstalig (Amerikaans Engels).
+
+## Over dit project
+- **Klant/merk:** NineBlock Consulting™, de Amerikaanse tak van Voorwaarts (voorwaarts.org).
+  Leiding VS: **Ewout van Oosten**.
+- **Model:** NineBlocks™ = de Engelse naam van de Groeipiramide© van Voorwaarts.
+  Noem in de footer dat het model daarop gebaseerd is.
+- **Namen bouwstenen (versie 2025):**
+  Strategy: Business Strategy, Brand Strategy, Innovation ·
+  Organization: Management, Processes, Resources ·
+  People: Leadership, Collaboration, Inspiration.
+- **Vaste begrippen:** growing pains → growth gains (groeipijn → groeifijn), Project Map (projectkaart),
+  blockers/accelerators (blokkers/versnellers), Zoom in / Zoom out / Forward, Growth Process, Growth Principles.
+- **Kleuren per lens:** People `#9A5CA0`, Strategy `#2F6FD6`, Organization `#E08A2C`; basis crème `#F7F3EC`, inkt `#10251F`.
+
+## Structuur
+- `tools/build.py` — alle teksten en de paginasjablonen. **Pas teksten hier aan**, niet in `public/*.html`.
+- `public/` — gegenereerde statische site (HTML, `assets/style.css`, `assets/site.js`). Wordt gecommit.
+
+## Bouwen en testen
+```bash
+python3 tools/build.py                       # genereert public/
+cd public && python3 -m http.server 8765     # bekijk op http://localhost:8765
+```
+Controleer na elke wijziging met Playwright op 1440 px en 390 px breed: geen console-fouten en geen
+horizontale scroll (`document.documentElement.scrollWidth` gelijk aan de viewportbreedte).
+
+## Waar het draait
+Nog niet live. Hosting (bijv. Cloudflare Pages) en domein kiest een mens; live zetten gebeurt nooit zonder akkoord.

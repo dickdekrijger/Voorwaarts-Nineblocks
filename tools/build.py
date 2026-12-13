@@ -1,0 +1,594 @@
+#!/usr/bin/env python3
+"""Bouwt de statische site van NineBlock Consulting in public/.
+
+Gebruik:  python3 tools/build.py
+Alle teksten staan in dit bestand; pas ze hier aan en draai het script opnieuw.
+"""
+import math
+import pathlib
+
+OUT = pathlib.Path(__file__).resolve().parent.parent / "public"
+
+# ---------------------------------------------------------------- instellingen
+# LET OP: tijdelijke waarden. Vervangen zodra domein en adres vastliggen (zie README).
+CONTACT_EMAIL = "hello@nineblockconsulting.com"
+SITE_NAME = "NineBlock Consulting"
+TM = "&trade;"
+
+# ---------------------------------------------------------------- inhoud model
+LENSES = {
+    "people": {
+        "name": "People", "href": "people.html", "cls": "people",
+        "q": "Do your people have the trust, capacity and leadership they need to grow with the business?",
+        "tag": "Unlock human potential",
+    },
+    "strategy": {
+        "name": "Strategy", "href": "strategy.html", "cls": "strategy",
+        "q": "Are you clear about where to compete, what makes you different, and where to invest next?",
+        "tag": "Choose your course, smartly",
+    },
+    "org": {
+        "name": "Organization", "href": "organization.html", "cls": "org",
+        "q": "Can the way your business is structured and managed support the growth you want?",
+        "tag": "Work together toward results",
+    },
+}
+
+BLOCKS = {
+    # lens: [(naam, korte omschrijving, subthema's, tools)]
+    "strategy": [
+        ("Business Strategy", "Set a smart course, then execute with excellence.",
+         ["Business model", "Business environment", "Direction"],
+         "Business Model Canvas, Value Proposition Canvas, Business Environment Scan, 5 Bold Steps, Four Actions Framework"),
+        ("Brand Strategy", "Stand apart from the inside out: distinction rooted in identity.",
+         ["Brand core", "Brand identity", "Marketing"],
+         "Four Positioning Strategies, Brand Architecture, 9P Marketing Mix, Strategic Marketing Canvas"),
+        ("Innovation", "Create new value: creative and consistent at the same time.",
+         ["Explore", "Validate", "Accelerate"],
+         "Innovation Framework, Design Thinking, Prototyping, Innovation Structure, Portfolio Management"),
+    ],
+    "org": [
+        ("Management", "Create the conditions in which people can execute.",
+         ["Management skills", "Conditions", "Execution"],
+         "Management Canvas, Organizational Structure, 4DX, Flow, PDCA"),
+        ("Processes", "Build a context that helps instead of hinders.",
+         ["Value chain", "Leaks", "Flow"],
+         "Process Canvas, Lean Value Stream, Spaghetti Diagram"),
+        ("Resources", "Deploy talent, time and money where they earn the most.",
+         ["Allocation", "Return", "Dashboards"],
+         "Resources Canvas, ROI & performance, Now / Next / Later KPIs"),
+    ],
+    "people": [
+        ("Leadership", "Own your actions. Every lasting change starts with self-leadership.",
+         ["Self-awareness", "Self-leadership", "Leading others"],
+         "Leadership Canvas, Integrated Leadership, Circle of Influence, Situational & Servant Leadership"),
+        ("Collaboration", "Shape reality together, in real connection with others.",
+         ["Patterns", "Positions", "Synergy"],
+         "Collaboration Canvas, Sociogram, Scale of Collaboration, Five Dysfunctions, Team Contract & Core Values"),
+        ("Inspiration", "Move from an inspired life, and inspire others along the way.",
+         ["Reflection", "Purpose", "Momentum"],
+         "Inspiration Canvas, Enneagram, The Ideal Team Player, Personal Mission, Personal Strategy & Planning"),
+    ],
+}
+
+# ---------------------------------------------------------------- piramide (SVG)
+def pyramid_svg(size_id="p", labels=True, highlight=None):
+    """Driehoek van 9 deeldriehoeken; elke lens krijgt een 'hoek' van drie."""
+    u = 150.0
+    h = u * math.sqrt(3) / 2
+    cx = 1.5 * u + 30
+    top = 40
+    tris = {}
+    for r in range(3):
+        for k in range(r + 1):
+            x = cx + (k - r / 2) * u
+            y = top + r * h
+            tris[("u", r, k)] = [(x, y), (x + u / 2, y + h), (x - u / 2, y + h)]
+        for k in range(r):
+            x = cx + (k - (r - 1) / 2) * u
+            y = top + r * h
+            tris[("d", r, k)] = [(x - u / 2, y), (x + u / 2, y), (x, y + h)]
+    assign = {
+        "people": [("u", 0, 0), ("d", 1, 0), ("u", 1, 0)],
+        "strategy": [("u", 2, 0), ("d", 2, 0), ("u", 2, 1)],
+        "org": [("u", 2, 2), ("d", 2, 1), ("u", 1, 1)],
+    }
+    parts = []
+    W, H = 2 * cx, top + 3 * h + 50
+    parts.append(f'<svg class="pyr" viewBox="0 0 {W:.0f} {H:.0f}" role="img" '
+                 f'aria-label="The NineBlocks model: nine building blocks in three lenses, with principles at the core">')
+    for lens, keys in assign.items():
+        for i, key in enumerate(keys):
+            name, desc, *_ = BLOCKS[lens][i]
+            pts = tris[key]
+            alt = ["", " alt", " alt2"][i]
+            on = " on" if highlight == lens else ""
+            pstr = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+            parts.append(
+                f'<polygon class="t {LENSES[lens]["cls"]}{alt}{on}" points="{pstr}" tabindex="0" '
+                f'data-name="{name}" data-lens="{LENSES[lens]["name"]}" data-desc="{desc}" '
+                f'data-href="{LENSES[lens]["href"]}"><title>{name}</title></polygon>')
+            if labels:
+                gx = sum(p[0] for p in pts) / 3
+                gy = sum(p[1] for p in pts) / 3
+                if key[0] == "d":
+                    gy -= 4
+                else:
+                    gy += 8
+                words = name.split(" ")
+                if len(words) == 1:
+                    parts.append(f'<text x="{gx:.1f}" y="{gy + 4:.1f}">{name}</text>')
+                else:
+                    parts.append(f'<text x="{gx:.1f}" y="{gy - 3:.1f}">{words[0]}</text>'
+                                 f'<text x="{gx:.1f}" y="{gy + 12:.1f}">{" ".join(words[1:])}</text>')
+    # kern: principes
+    ccx, ccy = cx, top + 2 * h
+    parts.append(f'<circle class="core" cx="{ccx:.1f}" cy="{ccy:.1f}" r="40"/>')
+    parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy - 2:.1f}">CORE</text>')
+    parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy + 11:.1f}">PRINCIPLES</text>')
+    if labels:
+        parts.append(f'<text class="lbl" x="{cx:.1f}" y="{top - 16:.1f}">People</text>')
+        parts.append(f'<text class="lbl" x="{cx - 1.5 * u + 40:.1f}" y="{top + 3 * h + 32:.1f}">Strategy</text>')
+        parts.append(f'<text class="lbl" x="{cx + 1.5 * u - 40:.1f}" y="{top + 3 * h + 32:.1f}">Organization</text>')
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def mini_tri(fill="currentColor"):
+    return (f'<svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true">'
+            f'<polygon points="15,1 29,25 1,25" fill="none" stroke="{fill}" stroke-width="2"/>'
+            f'<polygon points="15,1 22,13 8,13" fill="#9A5CA0"/>'
+            f'<polygon points="8,13 15,25 1,25" fill="#2F6FD6"/>'
+            f'<polygon points="22,13 29,25 15,25" fill="#E08A2C"/></svg>')
+
+
+# ---------------------------------------------------------------- layout
+NAV = [("nineblocks.html", "The Model"), ("strategy.html", "Strategy"),
+       ("organization.html", "Organization"), ("people.html", "People"),
+       ("methodology.html", "Methodology"), ("experiences.html", "Experiences"),
+       ("about.html", "About")]
+
+
+def page(fname, title, desc, body):
+    links = "".join(
+        f'<li><a href="{h}"{" aria-current=\"page\"" if h == fname else ""}>{t}</a></li>' for h, t in NAV)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F7F3EC">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="{SITE_NAME} home">{mini_tri()}<span>NineBlock<sup>TM</sup><small>Consulting</small></span></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu">{links}<li><a class="btn ghost" href="contact.html">Book a scan</a></li></ul>
+  </div>
+</header>
+<main id="main">
+{body}
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html">{mini_tri("#fff")}<span>NineBlock<sup>TM</sup><small style="color:#7F978D">Consulting</small></span></a>
+        <p style="margin-top:22px;max-width:34ch">Strategy &amp; organizational development for ambitious, mid-sized companies that want to grow in a healthy way.</p>
+      </div>
+      <div><h5>The model</h5><ul><li><a href="nineblocks.html">NineBlocks{TM}</a></li><li><a href="strategy.html">Strategy</a></li><li><a href="organization.html">Organization</a></li><li><a href="people.html">People</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="methodology.html">Methodology</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="about.html">About &amp; leadership</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="contact.html">Book a growth scan</a></li><li><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>&copy; 2026 {SITE_NAME}{TM}. NineBlock Consulting{TM} and NineBlocks{TM} are trademarks of {SITE_NAME}.</span>
+      <span>The NineBlocks{TM} model builds on the Groeipiramide&copy; by Voorwaarts (the Netherlands).</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
+"""
+
+
+def cta(title="Find your growing pain. Fix the right block.",
+        text="Every engagement starts with a growth scan: we map your real growing pain, the building block with the biggest upside, and what a practical improvement plan looks like."):
+    return f"""<section><div class="wrap"><div class="cta rv">
+  <svg class="cta-tri" viewBox="0 0 100 87"><polygon points="50,0 100,87 0,87" fill="#fff"/></svg>
+  <div><span class="eyebrow">Start with a scan</span><h2 style="margin-top:18px">{title}</h2><p>{text}</p></div>
+  <div class="row-btns"><a class="btn light" href="contact.html">Book a growth scan <span class="arr">&rarr;</span></a></div>
+</div></div></section>"""
+
+
+def lens_cards(link=True):
+    out = []
+    order = ["people", "strategy", "org"]
+    for i, key in enumerate(order):
+        L = LENSES[key]
+        names = " &middot; ".join(b[0] for b in BLOCKS[key])
+        tag = "a" if link else "div"
+        href = f' href="{L["href"]}"' if link else ""
+        out.append(f'<{tag} class="lens {L["cls"]} rv d{i+1}"{href}><div class="num">0{i+1}</div>'
+                   f'<h3>{L["name"]}</h3><p>{L["q"]}</p><div class="blocks">{names}</div></{tag}>')
+    return '<div class="lenses">' + "".join(out) + "</div>"
+
+
+PAIN_GAIN = """<div class="pg rv">
+  <div class="pg-col"><h4>Growing pains</h4>
+    <div class="pg-item"><b>Fierce competition</b><span>You blend in &mdash; standing out the unhealthy way</span></div>
+    <div class="pg-item"><b>Diluted identity</b><span>Who are we, really? An unhealthy culture</span></div>
+    <div class="pg-item"><b>Chaos</b><span>Busy everywhere, results nowhere &mdash; unhealthy performance</span></div>
+  </div>
+  <div class="pg-mid" aria-hidden="true"><span>&rarr;</span></div>
+  <div class="pg-col gain"><h4>Growth gains</h4>
+    <div class="pg-item"><b>Distinctiveness</b><span>Stand out &mdash; in a healthy way</span></div>
+    <div class="pg-item"><b>Stronger identity</b><span>A healthy culture people want to belong to</span></div>
+    <div class="pg-item"><b>Sharp focus</b><span>Healthy, sustainable performance</span></div>
+  </div>
+</div>"""
+
+APPROACH = """<div class="steps">
+  <div class="step rv"><div class="n">STEP 01</div><h3>Identify the pain</h3><p>Fierce competition, a diluted identity or plain chaos. We start with a growth scan to name the real growing pain &mdash; not the symptom.</p></div>
+  <div class="step rv d1"><div class="n">STEP 02</div><h3>Choose the focus</h3><p>Which of the nine building blocks will move the needle most? We pick one, at most two. &ldquo;A little bit of everything&rdquo; never delivers.</p></div>
+  <div class="step rv d2"><div class="n">STEP 03</div><h3>Deliver the gain</h3><p>Zoom in, zoom out, move forward. We work the block through in three phases while removing blockers and using accelerators from the other blocks.</p></div>
+</div>"""
+
+PILLARS = """<div class="grid3">
+  <div class="pillar rv"><div class="k">i.</div><h3>From the heart</h3><p>From what perspective do you run your business? Which principles drive your choices? Healthy growth starts at the foundation. Is your core in order before you scale?</p></div>
+  <div class="pillar rv d1"><div class="k">ii.</div><h3>Strategy &times; development</h3><p>For truly lasting results, a one-dimensional approach falls short. NineBlocks{TM} looks at every challenge through strategy, organization <em>and</em> people.</p></div>
+  <div class="pillar rv d2"><div class="k">iii.</div><h3>Balanced growth</h3><p>Healthy growth always delivers three results: healthy performance, healthy distinctiveness and a healthy culture. You work toward all three &mdash; consciously, and step by step.</p></div>
+</div>""".replace("{TM}", TM)
+
+
+def blocks_section(lens):
+    cards = []
+    for i, (name, desc, subs, tools) in enumerate(BLOCKS[lens]):
+        lis = "".join(f"<li>{s}</li>" for s in subs)
+        cards.append(f'<div class="bcard {LENSES[lens]["cls"]} rv d{i+1}"><span class="tag">Block 0{i+1}</span>'
+                     f'<h3>{name}</h3><p>{desc}</p><ul>{lis}</ul>'
+                     f'<div class="tools"><b>Tools we use:</b> {tools}</div></div>')
+    return '<div class="blocks3">' + "".join(cards) + "</div>"
+
+
+# ---------------------------------------------------------------- pagina's
+def home():
+    body = f"""
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow rv">Strategy &amp; organizational development</span>
+    <h1 class="rv d1" style="margin-top:26px">Healthy growth,<br><em class="s">block by block.</em></h1>
+    <p class="lead rv d2">NineBlock Consulting{TM} helps ambitious companies grow in a structured, well-founded way &mdash; with NineBlocks{TM}, a proven model that looks at every growth challenge through strategy, organization and people.</p>
+    <div class="row-btns rv d3"><a class="btn solid" href="contact.html">Book a growth scan <span class="arr">&rarr;</span></a><a class="btn ghost" href="nineblocks.html">Explore the model</a></div>
+  </div>
+  <div class="pyr-wrap rv d2"><div class="float">{pyramid_svg()}</div>
+    <div class="pyr-tip"><b>Nine building blocks</b><span>Hover or tap a block to see what it covers.</span></div></div>
+</div></section>
+
+<section class="paper"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">The NineBlocks{TM} model</span><h2>Three lenses.<br>Nine building blocks.</h2></div>
+    <p class="lead">A growth problem can show up in one part of the business and start in another. NineBlocks{TM} helps your team connect what you&rsquo;re seeing to what needs attention first.</p>
+  </div>
+  {lens_cards()}
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Why it works</span><h2>From growing pains <em class="s">to growth gains.</em></h2></div>
+    <p class="lead">Why are complex organizational issues so rarely solved &mdash; and why do they come back just as fast? Because the pain is treated where it shows, not where it starts.</p>
+  </div>
+  {PAIN_GAIN}
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Our approach</span><h2>Three steps.<br>No shortcuts.</h2></div>
+    <p class="lead">Structured and well-founded: every engagement follows the same clear process, so you always know where you are and why.</p>
+  </div>
+  {APPROACH}
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">What we believe</span><h2>Built on three pillars.</h2></div>
+  <p class="lead">Work and organizations matter more than ever. We partner closely with ambitious leaders to build growth that lasts.</p></div>
+  {PILLARS}
+</div></section>
+
+<section class="paper"><div class="wrap grid2">
+  <div class="rv"><span class="eyebrow">Leadership</span><h2 style="margin-top:18px">Led in the US by Ewout van Oosten.</h2>
+    <p class="lead" style="margin-top:24px">NineBlock Consulting{TM} brings a methodology refined over more than fifteen years of strategy and organizational development work in Europe to American companies. Ewout van Oosten leads the US practice.</p>
+    <div class="row-btns"><a class="btn ghost" href="about.html">Meet the team <span class="arr">&rarr;</span></a></div></div>
+  <div class="rv d1"><p class="quote">&ldquo;Investing in improvement now means reaping return, structure and balance later &mdash; right when change hits.&rdquo;</p><p class="quote-by">The NineBlocks{TM} philosophy</p></div>
+</div></section>
+{cta()}
+"""
+    return page("index.html", f"{SITE_NAME}™ — Healthy growth, block by block",
+                "NineBlock Consulting helps ambitious companies grow in a structured, well-founded way with NineBlocks, a model of nine building blocks across strategy, organization and people.",
+                body)
+
+
+def model():
+    body = f"""
+<section class="phero"><div class="wrap grid2" style="align-items:center">
+  <div><div class="bar"></div><span class="eyebrow">The model</span><h1 style="margin-top:22px">NineBlocks<sup style="font-size:.3em">TM</sup></h1>
+  <p class="lead">A toolkit for founders, executives and managers who are serious about healthy business growth. Principles at the core, nine building blocks in three lenses, and three results on the outside.</p>
+  <div class="row-btns"><a class="btn solid" href="contact.html">Book a growth scan <span class="arr">&rarr;</span></a></div></div>
+  <div class="pyr-wrap">{pyramid_svg()}<div class="pyr-tip"><b>Click a block</b><span>to go to its lens.</span></div></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">How it works</span><h2>Built on three pillars.</h2></div>
+  <p class="lead">NineBlocks{TM} maps which building blocks in your organization need extra attention. Its strength lies in three points.</p></div>
+  {PILLARS}
+</div></section>
+
+<section class="paper"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Focus area</span><h2>Nine blocks you can actually influence.</h2></div>
+  <p class="lead">The nine building blocks form the focus area: competencies within your circle of influence, where you can build real knowledge and skill. Each block has three sub-areas &mdash; 27 in total.</p></div>
+  {lens_cards()}
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Result area</span><h2>Three results. <em class="s">Always in balance.</em></h2></div>
+  <p class="lead">Pulling directly on results often leads to unhealthy growth. Only by working the focus areas &mdash; where you do have influence &mdash; do you get results that last.</p></div>
+  {PAIN_GAIN}
+</div></section>
+
+<section class="paper"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">What it is not</span><h2>Three traps we help you avoid.</h2></div>
+  <p class="lead">NineBlocks{TM} is not a silver bullet. Organizational development remains people work. The model gives you a shared language and a way to choose.</p></div>
+  <div class="grid3">
+    <div class="pillar rv"><div class="k">01</div><h3>The donut</h3><p>Beautiful on the outside, empty on the inside. Without healthy principles at the core, you won&rsquo;t create lasting value.</p></div>
+    <div class="pillar rv d1"><div class="k">02</div><h3>The one-sided fix</h3><p>A simple answer to a complex problem. Miss the underlying dynamics and you get little or no result &mdash; and the problem comes back.</p></div>
+    <div class="pillar rv d2"><div class="k">03</div><h3>Unbalanced growth</h3><p>Pushing straight on revenue or growth targets. Real, healthy growth comes through the focus areas, not around them.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Scope: the Project Map</span><h2>One visual. The whole engagement.</h2></div>
+  <p class="lead">Once the focus is clear, the Project Map captures the scope in a single picture: growing pain, building block, blockers, accelerators and growth gain &mdash; plus the plan.</p></div>
+  <div class="pmap">
+    <div class="rv"><h4>Blockers</h4><p>Identify and remove blockers coming from other building blocks &mdash; for example, a management rhythm that keeps strategy from landing.</p></div>
+    <div class="center rv d1"><span class="eyebrow">Focus block</span><h3 style="margin:14px 0 10px;color:#fff">Go deep on one block</h3><p>Explore its three underlying sub-areas, in three phases.</p>
+      <div class="phases"><span>ZOOM IN &middot; what is it?</span><span>ZOOM OUT &middot; opportunities</span><span>FORWARD &middot; targeted action</span></div></div>
+    <div class="rv d2"><h4>Accelerators</h4><p>Use strengths from other building blocks to boost the project &mdash; for example, an inspired team that speeds up a new strategy.</p></div>
+  </div>
+  <p class="muted" style="margin-top:22px;font-size:14px">The Project Map is a blueprint, not a fixed schedule: it is allowed to change as the engagement unfolds.</p>
+</div></section>
+{cta()}
+"""
+    return page("nineblocks.html", f"The NineBlocks™ model — {SITE_NAME}",
+                "NineBlocks: principles at the core, nine building blocks across strategy, organization and people, and three balanced results.",
+                body)
+
+
+LADDER = [
+    ("0", "Business model design", "Maximum focus on product–market fit and lift-off.", "Lean Startup / IDEO"),
+    ("1", "Business model optimization", "Incrementally improving existing models.", "Strategyzer: BMC / VPD"),
+    ("2", "Strategic positioning", "Looking outward: how do we take a smart position?", "Porter"),
+    ("3", "Good-to-great strategy", "Growing up: a complete strategy.", "Design a Better Business"),
+    ("4", "Three-year strategic narrative", "From complete to extensive over time.", "Balanced Scorecard"),
+    ("5", "Integrated portfolio strategy", "Complete, extensive and multi-company.", "Strategyzer: The Invincible Company"),
+]
+
+
+def lens_page(lens, fname, h1, lead, why_h, why, extra=""):
+    L = LENSES[lens]
+    body = f"""
+<section class="phero {L['cls']}"><div class="wrap grid2" style="align-items:center">
+  <div><div class="bar"></div><span class="eyebrow">Lens &middot; {L['name']}</span><h1 style="margin-top:22px">{h1}</h1><p class="lead">{lead}</p>
+  <div class="row-btns"><a class="btn solid" href="contact.html">Plan a kick-off or scan <span class="arr">&rarr;</span></a></div></div>
+  <div class="pyr-wrap">{pyramid_svg(highlight=lens)}<div class="pyr-tip"><b>{L['name']}</b><span>{L['q']}</span></div></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Three building blocks</span><h2>{why_h}</h2></div><div class="lead">{why}</div></div>
+  {blocks_section(lens)}
+</div></section>
+{extra}
+{cta()}
+"""
+    return page(fname, f"{L['name']} — {SITE_NAME}", f"{L['name']}: " + " , ".join(b[0] for b in BLOCKS[lens]) + f". Part of the NineBlocks model by {SITE_NAME}.", body)
+
+
+def strategy():
+    rows = "".join(f'<div class="lv rv"><span class="l">{n}</span><b>{t}</b><span>{d}</span><small>{m}</small></div>' for n, t, d, m in LADDER)
+    extra = f"""
+<section class="paper"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">What kind of strategy do you need?</span><h2>Six levels of strategic maturity.</h2></div>
+  <p class="lead">Not every company needs the same strategy. We first establish where you are, then pick the method that fits &mdash; from first business model to an integrated portfolio.</p></div>
+  <div class="ladder">{rows}</div>
+</div></section>
+<section class="dark"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">The process</span><h2>Business strategy in three phases.</h2></div>
+  <p class="lead">Know how the business works today, see what&rsquo;s coming, then choose a course &mdash; and get ready to execute it.</p></div>
+  <div class="steps">
+    <div class="step rv"><div class="n">ZOOM IN &middot; BUSINESS MODEL</div><h3>What is it?</h3><p>We analyze your current business model and economic right to exist. What works? Which combination of blocks makes the difference? Knowing how the business works today is the starting point for every optimization and every strategic course.</p></div>
+    <div class="step rv d1"><div class="n">ZOOM OUT &middot; ENVIRONMENT</div><h3>Opportunities</h3><p>Where can we expect tailwinds and headwinds over the next three years? Industry trends, macro-economic forces, competition. We map opportunities and threats &mdash; and often deliver first optimizations along the way.</p></div>
+    <div class="step rv d2"><div class="n">FORWARD &middot; DIRECTION</div><h3>Targeted action</h3><p>Based on what is and what we expect, we design at least three viable courses and test them on return, passion and competence. Then we prepare the chosen one for execution with a balanced plan and clear ownership.</p></div>
+  </div>
+</div></section>"""
+    return lens_page("strategy", "strategy.html", "Choose your course, <em class='s'>smartly.</em>",
+                     "Business strategy, brand strategy and innovation are the three building blocks of the Strategy lens.",
+                     "Stay relevant in a fast-changing economy.",
+                     "<p>How do you stay relevant when markets move this fast? Within the Strategy lens we tackle that question with business strategy, brand strategy and innovation &mdash; whichever the situation calls for.</p><p>The goal: sustainable access to your market, so you can honestly speak of a healthy competitive position &mdash; with everything good that follows from it.</p>",
+                     extra)
+
+
+def organization():
+    return lens_page("org", "organization.html", "Work together <em class='s'>toward results.</em>",
+                     "Management, processes and resources are the three building blocks of the Organization lens.",
+                     "Organization is the connector.",
+                     "<p>Wherever people work together, friction is guaranteed. At the same time, what you can achieve together always exceeds what you could do alone.</p><p>The organization you lead has likely seen both extremes. As the connecting factor, organization can lift people and strategy to great heights &mdash; or do exactly the opposite.</p>")
+
+
+def people():
+    return lens_page("people", "people.html", "Unlock <em class='s'>human potential.</em>",
+                     "Leadership, collaboration and inspiration are the three building blocks of the People lens.",
+                     "Strategy without people goes nowhere.",
+                     "<p>Strategy and organization are empty without people. And people without strategy and organization lack direction and ways to add value. What a waste when human potential gets lost.</p><p>That makes the people side a real opportunity to make the difference. Perhaps not the most obvious place to invest &mdash; but without exception, worth it. For people <em>and</em> for the organization.</p>")
+
+
+def methodology():
+    body = f"""
+<section class="phero"><div class="wrap"><div class="bar"></div><span class="eyebrow">Methodology</span>
+  <h1 style="margin-top:22px">Hands-on. Highly visual. <em class="s">Proven.</em></h1>
+  <p class="lead">Best-in-class methods for strategy and organizational development, developed in-house over years of practice and research. Highly visual, strong on process, and designed to fit into a normal working week.</p>
+  <div class="row-btns"><a class="btn solid" href="contact.html">Book a call <span class="arr">&rarr;</span></a><a class="btn ghost" href="contact.html?topic=advisor">I&rsquo;m an advisor</a></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Our offering</span><h2>For organizations &amp; advisors.</h2></div>
+  <p class="lead">NineBlocks{TM} is the foundation of our framework for healthy growth, used with clients in every engagement. The Growth Process and Growth Principles cover the underlying change process and our view on work and principles &mdash; ideal for fellow advisors.</p></div>
+  <div class="grid3">
+    <div class="tool rv"><span class="for">For ambitious companies</span><h3>NineBlocks{TM}</h3><p>Look at growing pains from more than one angle, every time &mdash; because real development needs strategy, organization and people.</p>
+      <dl><dt>For whom</dt><dd>Clients: an overview of the lenses and why we look broadly. Advisors: a framework for knowledge and a tool for the conversation.</dd><dt>Not meant to</dt><dd>Force a quick solution. Analyzing the pain comes first.</dd></dl></div>
+    <div class="tool rv d1"><span class="for">For clients</span><h3>Project Map</h3><p>The scope of an engagement in one visual: growing pain, building block, blockers, accelerators, growth gain and planning.</p>
+      <dl><dt>For whom</dt><dd>Mainly clients: a clear picture of the work and the dynamics we&rsquo;re working on together.</dd><dt>Not meant to</dt><dd>Serve as a fixed schedule. It&rsquo;s a blueprint that evolves.</dd></dl></div>
+    <div class="tool rv d2"><span class="for">For advisors</span><h3>Growth Process</h3><p>Keep the change process sharp. Reflect continuously on phases, thresholds and roles for a better, more fluid intervention strategy.</p>
+      <dl><dt>For whom</dt><dd>Mainly advisors: a &lsquo;thermometer&rsquo; for the intervention strategy.</dd><dt>Not meant to</dt><dd>Always share with the client &mdash; resistance plays a real role in reaching the gain.</dd></dl></div>
+  </div>
+</div></section>
+<section class="paper"><div class="wrap grid2">
+  <div class="rv"><span class="eyebrow">Growth Process</span><h2 style="margin-top:18px">A change process for advisors who want impact.</h2>
+    <p class="lead" style="margin-top:24px">The Growth Process describes the change-management framework underneath NineBlocks{TM}. It brings order to the chaos of change theory and uniquely combines proven content with change processes.</p>
+    <div class="steps" style="margin-top:40px;grid-template-columns:1fr">
+      <div class="step" style="padding-top:22px"><div class="n">01</div><h3 style="font-size:22px">Understand the growing pain</h3><p>Deep dive into client profile, growing pain and the advisor&rsquo;s role.</p></div>
+      <div class="step" style="padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:22px"><div class="n">02</div><h3 style="font-size:22px">Recognize phases &amp; thresholds</h3><p>A framework for high-impact interventions and project phases.</p></div>
+      <div class="step" style="padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:22px"><div class="n">03</div><h3 style="font-size:22px">Make results stick</h3><p>Deliver excellently &mdash; and build the business case for the advisor.</p></div>
+    </div>
+    <p class="muted" style="margin-top:20px;font-size:15px">Certification is available through one of our live experiences. Ask us for details.</p></div>
+  <div class="rv d1"><span class="eyebrow">Growth Principles</span><h2 style="margin-top:18px">Why principles belong at work.</h2>
+    <p class="lead" style="margin-top:24px">Our view on the role and meaning of work and organizations, and an exploration of natural principles as the basis for healthy business growth.</p>
+    <div class="steps" style="margin-top:40px;grid-template-columns:1fr">
+      <div class="step" style="padding-top:22px"><div class="n">01</div><h3 style="font-size:22px">The meaning of work</h3><p>A theory of work: why it matters more than ever.</p></div>
+      <div class="step" style="padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:22px"><div class="n">02</div><h3 style="font-size:22px">Productive principles: virtues</h3><p>The seven virtues &mdash; and how they look in day-to-day business.</p></div>
+      <div class="step" style="padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:22px"><div class="n">03</div><h3 style="font-size:22px">Counter-productive principles: vices</h3><p>The seven vices &mdash; and how they quietly erode growth.</p></div>
+    </div>
+    <p class="muted" style="margin-top:20px;font-size:15px">For advisors and business owners alike.</p></div>
+</div></section>
+{cta("Start with a growth scan.", "Get to know the NineBlocks method and bring your own case. Every engagement begins with a business scan that defines the scope and approach.")}
+"""
+    return page("methodology.html", f"Methodology — {SITE_NAME}",
+                "NineBlocks, the Project Map, the Growth Process and the Growth Principles: hands-on, highly visual methods for strategy and organizational development.", body)
+
+
+def experiences():
+    items = [
+        ("Executive Experience", "Unforgettable experiences for leadership and executive teams.", "Off-site, outdoors and hands-on: leadership teams that go through something together come back aligned. Think inspiration treks through the Alps.", "Request info"),
+        ("Advisor in a Day", "An MBA in a day &mdash; built for advisors. Including certification.", "A full day on NineBlocks&trade; and the Growth Process for consultants and coaches who want more impact with their clients.", "Request info"),
+        ("Mission-driven organizations", "Interactive workshops for nonprofits, NGOs, churches and government.", "Workshops on mission and business that dare to question the sacred cows. Watch out!", "Request info"),
+    ]
+    rows = "".join(f'<div class="exp rv"><span class="n">0{i+1}</span><h3>{t}</h3><div><p style="font-weight:600;color:var(--ink)">{s}</p><p>{d}</p></div><a class="btn ghost" href="contact.html?topic=experience">{c} <span class="arr">&rarr;</span></a></div>' for i, (t, s, d, c) in enumerate(items))
+    body = f"""
+<section class="phero"><div class="wrap"><div class="bar"></div><span class="eyebrow">Live experiences</span>
+  <h1 style="margin-top:22px">Change is something <em class="s">you feel.</em></h1>
+  <p class="lead">Inspiring sessions, conferences and outdoor experiences with maximum impact. Development can&rsquo;t be learned from a book alone &mdash; you have to feel it and live through it.</p>
+</div></section>
+<section><div class="wrap">{rows}</div></section>
+<section class="paper"><div class="wrap grid2">
+  <div class="rv"><span class="eyebrow">Why experiences</span><h2 style="margin-top:18px">Feel it. Live it. Then it sticks.</h2></div>
+  <div class="rv d1"><p class="lead">That&rsquo;s why every engagement includes experiential elements and interventions. Next to that, we organize stand-alone experiences that are open to a broader audience: inspiration treks through the Alps, conferences for fellow advisors, and interactive workshops on mission and business.</p>
+  <div class="row-btns"><a class="btn solid" href="contact.html?topic=experience">Request an experience <span class="arr">&rarr;</span></a></div></div>
+</div></section>
+"""
+    return page("experiences.html", f"Experiences — {SITE_NAME}",
+                "Executive experiences, Advisor in a Day certification and workshops for mission-driven organizations.", body)
+
+
+def about():
+    sectors = ["Business design: nonprofit", "Marketing &amp; organizational development: home improvement retail",
+               "Management: guiding transitions", "Marketing &amp; branding: recruitment",
+               "Business model: telematics", "Management &amp; leadership: construction",
+               "Ad budget &amp; marketing strategy", "Brand strategy: new market entry", "&hellip; and many more"]
+    chips = "".join(f"<span>{s}</span>" for s in sectors)
+    body = f"""
+<section class="phero"><div class="wrap"><div class="bar"></div><span class="eyebrow">About us</span>
+  <h1 style="margin-top:22px">Our dream? <em class="s">Healthy growth</em> for people &amp; organizations.</h1>
+  <p class="lead">Where strategy, people and organization meet, our engagements create maximum impact. Driven by the conviction that work and organizations matter more than ever, we partner closely with ambitious leaders.</p>
+</div></section>
+<section><div class="wrap">
+  <div class="grid3">
+    <div class="pillar rv"><div class="k">i.</div><h3>Mastery</h3><p>We invest intensively in knowledge and skill &mdash; in our methods, our publications and ourselves.</p></div>
+    <div class="pillar rv d1"><div class="k">ii.</div><h3>Manageable</h3><p>We work in a healthy balance, at a pace your organization can absorb next to day-to-day business.</p></div>
+    <div class="pillar rv d2"><div class="k">iii.</div><h3>Personal</h3><p>We make it personal and work up close. No slideware from a distance &mdash; we&rsquo;re in the room.</p></div>
+  </div>
+</div></section>
+<section class="paper"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Leadership</span><h2>The team behind NineBlocks{TM}.</h2></div>
+  <p class="lead">NineBlock Consulting{TM} is the US home of a methodology developed and proven in Europe.</p></div>
+  <div class="leader rv">
+    <div class="avatar" aria-hidden="true">EvO</div>
+    <div><h3>Ewout van Oosten</h3><div class="role">Leads NineBlock Consulting&trade; &middot; United States</div>
+      <p class="lead" style="max-width:none">Ewout leads the US practice of NineBlock Consulting{TM}, bringing the NineBlocks{TM} model to ambitious American companies that want to grow &mdash; without losing their identity, their people or their focus along the way.</p>
+      <div class="row-btns" style="margin-top:26px"><a class="btn solid" href="contact.html">Talk to Ewout <span class="arr">&rarr;</span></a></div></div>
+  </div>
+  <div class="grid2" style="margin-top:20px">
+    <div class="person rv"><div class="avatar sm" aria-hidden="true">TV</div><div><h4>Teus Visser</h4><p class="muted" style="font-size:15px">Co-founder of the methodology &middot; Organization &amp; process</p></div></div>
+    <div class="person rv d1"><div class="avatar sm" aria-hidden="true">DdK</div><div><h4>Dick de Krijger</h4><p class="muted" style="font-size:15px">Co-founder of the methodology &middot; Strategy, brand &amp; marketing</p></div></div>
+  </div>
+</div></section>
+<section><div class="wrap grid2">
+  <div class="rv"><span class="eyebrow">History &amp; vision</span><h2 style="margin-top:18px">One lens is never enough.</h2></div>
+  <div class="rv d1"><p class="lead">With more than fifteen years of experience each and deep training in our fields, we know our craft. Just as important: we&rsquo;ve seen in practice that a one-dimensional view &mdash; strategy, people <em>or</em> organization &mdash; usually falls short.</p>
+  <p class="lead">We believe healthy growth and real impact happen when leaders are willing to build competence from a foundation of principles. Our mission is to help them with best-in-class advisory engagements, unique methods and surprising interventions.</p>
+  <p class="lead">Real-life proof: we&rsquo;ve built and run businesses of our own, and we have published two books on the method.</p></div>
+</div></section>
+<section class="paper"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Selected work</span><h2>A sample of our cases.</h2></div>
+  <p class="lead">From nonprofits to construction, from recruitment to telematics: the model works across industries because growing pains do.</p></div>
+  <div class="chips rv">{chips}</div>
+</div></section>
+{cta()}
+"""
+    return page("about.html", f"About & leadership — {SITE_NAME}",
+                "NineBlock Consulting is led in the US by Ewout van Oosten. Our dream: healthy growth for people and organizations.", body)
+
+
+def contact():
+    body = f"""
+<section class="phero"><div class="wrap grid2" style="align-items:start">
+  <div><div class="bar"></div><span class="eyebrow">Contact</span><h1 style="margin-top:22px">Let&rsquo;s find your <em class="s">growing pain.</em></h1>
+    <p class="lead">Every engagement starts with a growth scan. Using NineBlocks{TM}, we map the real growing pain, the building block with the biggest potential gain, and what an improvement plan looks like in practice.</p>
+    <p style="margin-top:36px"><span class="eyebrow">Email</span><br><a href="mailto:{CONTACT_EMAIL}" style="font-size:20px;font-weight:600">{CONTACT_EMAIL}</a></p></div>
+  <form id="contact-form" class="form rv" data-to="{CONTACT_EMAIL}">
+    <div class="two"><label>Name<input name="name" required autocomplete="name"></label><label>Company<input name="company" required autocomplete="organization"></label></div>
+    <div class="two"><label>Role<input name="role" autocomplete="organization-title"></label>
+    <label>I&rsquo;m interested in<select name="topic"><option>A growth scan</option><option>Strategy</option><option>Organization</option><option>People</option><option>Experiences</option><option>Advisor certification</option></select></label></div>
+    <label>What growing pain are you facing?<textarea name="message" rows="6" placeholder="Tell us briefly what you&rsquo;re seeing in your business."></textarea></label>
+    <button class="btn solid" type="submit" style="justify-self:start">Send <span class="arr">&rarr;</span></button>
+  </form>
+</div></section>
+"""
+    return page("contact.html", f"Contact — {SITE_NAME}", "Book a growth scan with NineBlock Consulting.", body)
+
+
+FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26"><polygon points="15,1 22,13 8,13" fill="#9A5CA0"/><polygon points="8,13 15,25 1,25" fill="#2F6FD6"/><polygon points="22,13 29,25 15,25" fill="#E08A2C"/><polygon points="15,1 29,25 1,25" fill="none" stroke="#10251F" stroke-width="2"/></svg>"""
+
+
+def main():
+    pages = {
+        "index.html": home(), "nineblocks.html": model(), "strategy.html": strategy(),
+        "organization.html": organization(), "people.html": people(),
+        "methodology.html": methodology(), "experiences.html": experiences(),
+        "about.html": about(), "contact.html": contact(),
+    }
+    for name, html in pages.items():
+        (OUT / name).write_text(html, encoding="utf-8")
+    (OUT / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")
+    print(f"{len(pages)} pagina's geschreven naar {OUT}")
+
+
+if __name__ == "__main__":
+    main()
