@@ -542,3 +542,4 @@ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4
 .prose figure img,.prose figure video{width:100%;border-radius:16px;display:block;background:#E4DDD1}
 @media(max-width:900px){.prose figure{margin:1.6em 0}.prose{font-size:17px}}
 .art-end{max-width:720px;margin:0 auto;padding:30px 28px 0;border-top:1px solid var(--line);display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.prose p,.prose li{overflow-wrap:anywhere}
