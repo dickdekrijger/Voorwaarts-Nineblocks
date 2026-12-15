@@ -1,0 +1,2370 @@
+[
+ {
+  "slug": "ai-en-de-groeipiramide",
+  "title": "AI en de Groeipiramide©",
+  "author": "Dick de Krijger",
+  "summary": "Hoe technologie Gezonde Groei versnelt (of blokkeert). De AI-trein dendert door het MKB+. Bijna elke ondernemer of manager vraagt zich af hoe tools als ChatGPT, Copilot of geavanceerde data-modellen geïntegreerd moeten worden. Maar wie blind achter de tech-hype aanrent, loopt al snel tegen klassieke groeipijnen aan: chaos in de uitvoering, verwatering van de identiteit of ongezonde druk op de marges.   Binnen ons framework weten we: gras gaat niet harder groeien als je eraan trekt. Wel als je...",
+  "cover": "assets/blog/ai-en-de-groeipiramide-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Hoe technologie Gezonde Groei versnelt (of blokkeert).</em>\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/ai-en-de-groeipiramide-1.webp",
+    "alt": "",
+    "w": 1195,
+    "h": 896
+   },
+   {
+    "t": "p",
+    "html": "De AI-trein dendert door het MKB+. Bijna elke ondernemer of manager vraagt zich af hoe tools als ChatGPT, Copilot of geavanceerde data-modellen geïntegreerd moeten worden."
+   },
+   {
+    "t": "p",
+    "html": "Maar wie blind achter de tech-hype aanrent, loopt al snel tegen klassieke groeipijnen aan: chaos in de uitvoering, verwatering van de identiteit of ongezonde druk op de marges."
+   },
+   {
+    "t": "p",
+    "html": "Binnen ons framework weten we: <strong>gras gaat niet harder groeien als je eraan trekt. Wel als je het water geeft.</strong> AI is in essentie een enorme plens water. Maar als de ondergrond niet op orde is, spoelt de boel weg."
+   },
+   {
+    "t": "p",
+    "html": "Echt gezonde groei vraagt altijd om een meervoudige, integrale blik op de drie bekende werkgebieden: <strong>Strategie, Mens en Organisatie</strong>."
+   },
+   {
+    "t": "p",
+    "html": "Hier lees je hoe je AI plot op de 9 bouwstenen van de Groeipiramide© om te bouwen naar een gebalanceerd resultaat."
+   },
+   {
+    "t": "h",
+    "html": "De Integrale Aanpak: AI in de Drie Werkgebieden"
+   },
+   {
+    "t": "p",
+    "html": "De kracht van de Groeipiramide© zit in de onderlinge verwevenheid: versterk je één bouwsteen, dan profiteert de rest mee."
+   },
+   {
+    "t": "p",
+    "html": "Introduceer je AI puur als een los &#x27;middel&#x27; zonder te kijken naar je structuur of je mensen?"
+   },
+   {
+    "t": "p",
+    "html": "Dan creëer je direct een blokker in je groeiproces."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Werkgebied</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Kernfocus</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>AI als Versneller</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Gewenst Groeiresultaat</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Strategie</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Slim koers kiezen</em> via business- en merkstrategie en innovatie."
+   },
+   {
+    "t": "p",
+    "html": "Patroonherkenning in marktdatasets, snelle validatie van innovatieve concepten en scherpere trendanalyses."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Gezond opvallen</strong> (Duurzame marktpositie zonder marketingfluff)."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Organisatie</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Samen-werken aan resultaat</em> via managen, structuur en middelen."
+   },
+   {
+    "t": "p",
+    "html": "Automatisering van repeterende processen, datagedreven dashboards en slimmere toewijzing van middelen."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Gezond presteren</strong> (Voorkomen van chaos op de werkvloer)."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Mens</strong>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Potentieel ontketenen</em> via leiderschap, samenwerken en inspiratie."
+   },
+   {
+    "t": "p",
+    "html": "AI fungeert als copiloot om operationele druk weg te nemen, waardoor er méér ruimte ontstaat voor menselijke creativiteit en verbinding."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Gezond karakter</strong> (Bouwen vanuit een authentieke, gedragen identiteit)."
+   },
+   {
+    "t": "h",
+    "html": "20% Strategie, 80% Executie: De Rol van AI"
+   },
+   {
+    "t": "p",
+    "html": "We roepen het vaak: succes ontwikkelen is voor <strong>20% strategie en voor 80% executie</strong>."
+   },
+   {
+    "t": "p",
+    "html": "Juist in die tachtig procent executie ligt de enorme winst van AI. AI blinkt uit in het structureren van data, het versnellen van workflows en het optimaliseren van operationele processen."
+   },
+   {
+    "t": "p",
+    "html": "Maar let op de valkuil van de <em>ongebalanceerde groei</em>:"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Groeien zonder gezond presteren is falen in de uitvoering.</strong> Als je AI alleen inzet om via flitsende marketingcampagnes harder op te vallen (Strategie), maar je interne processen en systemen (Organisatie) draaien nog op traditionele, trage wijze, dan klapt de boel door de gecreëerde chaos direct in elkaar.  <br>",
+     "<strong>Groeien zonder gezond karakter is zielloos ondernemen.</strong> Als processen volledig worden overgelaten aan algoritmes zonder dat je investeert in de cultuur, het leiderschap en de zingeving van je medewerkers (Mens), verlies je de unieke identiteit van je bedrijf. Klanten voelen dat direct.  <br>"
+    ]
+   },
+   {
+    "t": "h",
+    "html": "De Groeipijn van Vandaag Aanpakken"
+   },
+   {
+    "t": "p",
+    "html": "Wanneer we met de Groeipiramide© naar een organisatie kijken, starten we altijd bij de actuele groeipijn. AI mag nooit een doel op zich zijn; het is een katalysator om die specifieke pijn op te lossen."
+   },
+   {
+    "t": "p",
+    "html": "Ervaar je momenteel <strong>chaos</strong> in de uitvoering? Zet AI dan niet in voor innovatie, maar gebruik het als <em>middel</em> binnen het werkgebied <em>Organisatie</em> om processen strak te trekken en je structuur te ondersteunen."
+   },
+   {
+    "t": "p",
+    "html": "Merk je <strong>verwatering van de identiteit</strong>? Stop dan even met de technologische snufjes en focus eerst op de <em>Mens-kant</em> en het leiderschap om het fundament te verstevigen."
+   },
+   {
+    "t": "h",
+    "html": "Conclusie: Richting én Vermogen"
+   },
+   {
+    "t": "p",
+    "html": "Strategie en organisatie staan in hun hemd zonder mensen. En mensen zonder scherpe strategie zijn koersloos. AI verandert niks aan deze wetmatigheid, maar zet de dynamiek wel op scherp. Het dwingt ons om nog consistenter aan alle 9 bouwstenen te werken."
+   },
+   {
+    "t": "p",
+    "html": "Gebruik AI om het operationele fundament te versterken, zodat er strategische denkkracht en menselijke energie vrijkomt om écht het verschil te maken. Dat is hoe je bouwt aan een gezonde, toekomstbestendige organisatie."
+   },
+   {
+    "t": "p",
+    "html": "<em>Herken je de spanning tussen technologische ambities en de dagelijkse executie binnen jouw MT? Laten we eens rustig de Groeipiramide© over jouw huidige organisatiestructuur leggen. Neem contact op met een van onze adviseurs voor een scherpe deepdive.</em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/ai-en-de-groeipiramide-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Klaar voor een innovatietraject in jouw eigen organisatie? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(dick@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/strategie\">werkgebied strategie</a>."
+   }
+  ],
+  "words": 676,
+  "wix_slug": "ai-en-de-groeipiramide"
+ },
+ {
+  "slug": "spaghetti-diagram",
+  "title": "Spaghetti-diagram",
+  "author": "Teus Visser",
+  "summary": "In deze video neemt Teus je mee in de toepassing van het 'spaghetti-diagram', een methodiek om na te gaan hoe processen lopen.  Binnen Voorwaarts gebruiken we deze methodiek vaak om na te gaan hoe de processen binnen een organisatie op dit moment zijn gevangen in een structuur. Komen de structuur op papier en de werkelijke structuur dan met elkaar overeen? En is dat helpend - of juist niet? Teus vertelt meer! Download het spaghetti-diagram gratis, en bespreek alvast eens in je directie of MT!...",
+  "cover": "assets/blog/spaghetti-diagram-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>In deze video neemt Teus je mee in de toepassing van het &#x27;spaghetti-diagram&#x27;, een methodiek om na te gaan hoe processen lopen. </em>\n<br>"
+   },
+   {
+    "t": "video",
+    "src": "assets/blog/spaghetti-diagram-v1.mp4",
+    "poster": "assets/blog/spaghetti-diagram-v1.jpg"
+   },
+   {
+    "t": "p",
+    "html": "Binnen Voorwaarts gebruiken we deze methodiek vaak om na te gaan hoe de processen binnen een organisatie op dit moment zijn gevangen in een structuur."
+   },
+   {
+    "t": "p",
+    "html": "Komen de structuur op papier en de werkelijke structuur dan met elkaar overeen? En is dat helpend - of juist niet? Teus vertelt meer!\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "Download het spaghetti-diagram gratis, en bespreek alvast eens in je directie of MT!\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/spaghetti-diagram-2.webp",
+    "alt": "",
+    "w": 499,
+    "h": 500
+   },
+   {
+    "t": "p",
+    "html": "Meer weten over de kunst van delegeren en managen? Neem gerust contact op met Teus <a href=\"mailto:dick@voorwaarts.org\">(t</a>eus@voorwaarts.org / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/organisatie\">werkgebied organisatie.</a>"
+   }
+  ],
+  "words": 106,
+  "wix_slug": "spaghetti-diagram"
+ },
+ {
+  "slug": "innovatie-validatie-frustratie",
+  "title": "Innovatie - validatie = frustratie",
+  "author": "Dick de Krijger",
+  "summary": "Als ondernemer herken je één van de twee vast .. A) Creativiteit in je organisatie is ver te zoeken. Je komt niet verder dan optimaliseren van bestaande processen, omdat de huidige business alle aandacht vraagt. .. of .. B) Juist ideeën genoeg in je organisatie, maar je wordt gek van al die losse ballonnetjes. Wat gaat er echt bijdragen aan de business op lange termijn? Scenario B zien we het meest voorbijkomen. Ideeën genoeg, maar zonder vroegtijdig gevalideerd verdienmodel en zonder...",
+  "cover": "assets/blog/innovatie-validatie-frustratie-cover.webp",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/blog/innovatie-validatie-frustratie-1.webp",
+    "alt": "",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "t": "p",
+    "html": "Als ondernemer herken je één van de twee vast .."
+   },
+   {
+    "t": "p",
+    "html": "A) Creativiteit in je organisatie is ver te zoeken. Je komt niet verder dan optimaliseren van bestaande processen, omdat de huidige business alle aandacht vraagt."
+   },
+   {
+    "t": "p",
+    "html": ".. of .."
+   },
+   {
+    "t": "p",
+    "html": "B) Juist ideeën genoeg in je organisatie, maar je wordt gek van al die losse ballonnetjes. Wat gaat er echt bijdragen aan de business op lange termijn?"
+   },
+   {
+    "t": "p",
+    "html": "Scenario B zien we het meest voorbijkomen. Ideeën genoeg, maar zonder vroegtijdig gevalideerd verdienmodel en zonder alignment met strategie en cultuur."
+   },
+   {
+    "t": "p",
+    "html": "Het resultaat: een fuzzy portfolio met nauwelijks renderende sublabels en -businesses, gefrustreerde mensen en overbelaste ondernemers."
+   },
+   {
+    "t": "p",
+    "html": "Binnen de bouwsteen &#x27;innovatie&#x27; nemen we je mee in een proces, want .. creativiteit zonder kaders leidt zelden tot echte stappen voorwaarts."
+   },
+   {
+    "t": "p",
+    "html": "Is innoveren moeilijk? Reken maar!"
+   },
+   {
+    "t": "p",
+    "html": "Zijn er vaardigheden te leren en tools beschikbaar voor verbetering in de praktijk? YES!"
+   },
+   {
+    "t": "p",
+    "html": "Innoveren - en vroegtijdig valideren van creatieve ideeën - kun je leren!"
+   },
+   {
+    "t": "p",
+    "html": "Download ter inspiratie vast gratis het Voorwaarts Innovatieframework, en bespreek met je directie of MT hoe jullie innovatie beter kunnen organiseren."
+   },
+   {
+    "t": "p",
+    "html": "<a href=\"https://www.voorwaarts.org/post/innoveren-kun-je-leren\">https://www.voorwaarts.org/post/innoveren-kun-je-leren</a>"
+   },
+   {
+    "t": "p",
+    "html": "<a href=\"https://www.linkedin.com/feed/hashtag/?keywords=innovatie&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7083011976448110593\">#innovatie</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=creativiteit&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7083011976448110593\">#creativiteit</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=proces&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7083011976448110593\">#proces</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=bouwsteen&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7083011976448110593\">#bouwsteen</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=innoverenkunjeleren&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7083011976448110593\">#innoverenkunjeleren</a>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/innovatie-validatie-frustratie-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Klaar voor een innovatietraject in jouw eigen organisatie? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(dick@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/strategie\">werkgebied strategie</a>."
+   }
+  ],
+  "words": 199,
+  "wix_slug": "innovatie-validatie-frustratie"
+ },
+ {
+  "slug": "analyseer-de-groeipijn",
+  "title": "Analyseer de groeipijn",
+  "author": "Teus Visser",
+  "summary": "Groeipijn in kaart Meestal start een groeitraject met een vraag van een ondernemer of manager van een organisatie. Gelijk al een uiterst...",
+  "cover": "assets/blog/analyseer-de-groeipijn-cover.webp",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/blog/analyseer-de-groeipijn-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<strong>Groeipijn in kaart</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Meestal start een groeitraject met een vraag van een ondernemer of manager van een organisatie. Gelijk al een uiterst belangrijk punt in het proces waar het advieswerk begint!"
+   },
+   {
+    "t": "p",
+    "html": "Zoals je in sectie 3 van deze publicatie zult lezen zijn er diverse momenten waarop het project een zgn. ´drempel´ kent, een moment waarop het project dreigt te ontsporen of in het slechtste geval niet verder kan doorgaan. Dit moment is de eerste - daarover later meer."
+   },
+   {
+    "t": "p",
+    "html": "Voor nu is het van groot belang om zoveel mogelijk te weten te komen over de groeipijn van de klant."
+   },
+   {
+    "t": "p",
+    "html": "Waarom? Ten eerste omdat de klant zelf vaak niet weet welke dynamiek achter de (oppervlakkige) symptomen schuilgaat, en ten tweede omdat de waarde van het project valt of staat bij de intensiteit en omvang van de op te lossen pijn. Des te groter de pijn, des te waardevoller de oplossing."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Uitkomen op een serieuze groeifijn? Neem dan veel tijd voor het in kaart brengen van de groeipijn.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Kwalificeer én kwantificeer de groeipijn</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Het in beeld brengen van de groeipijn kan op een aantal manieren gebeuren, maar hou in gedachten dat er altijd kwalificatie én kwantificatie bij komt kijken."
+   },
+   {
+    "t": "p",
+    "html": "Kwalificatie om aan te duiden met wat voor groeipijn we in de basis eigenlijk te maken hebben: sterke concurrentie (ongezonde concurrentiepositie), verwatering van identiteit (ongezonde cultuur) of chaos (ongezond presteren)."
+   },
+   {
+    "t": "p",
+    "html": "Door duidelijk te krijgen welke pijn er speelt kan duidelijk worden gekozen voor een bouwsteen op de projectkaart én kunnen interventies op blokkers en versnellers op het juiste niveau worden afgestemd. Ook daarover later meer.\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/analyseer-de-groeipijn-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Kwantificatie van de pijn is vooral waardevol om urgentie en belangrijkheid van de pijn duidelijk tussen de oren van de opdrachtgever te krijgen. Zonder enige urgentie vindt er geen beweging plaats en zonder een begrip van belangrijkheid komt het project onder op de stapel. Liefst framen we de pijn dus als ´wel urgent, wel belangrijk´ in de effectiviteitsmatrix."
+   },
+   {
+    "t": "p",
+    "html": "Als de groeipijn niet omvangrijk of urgent blijkt te zijn ventileren we dat uiteraard ook."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Zonder enige urgentie vindt er geen beweging plaats en zonder een begrip van belangrijkheid komt het project onder op de stapel.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Het gebeurt ook regelmatig dat de groeipijn waar de relatie mee komt uiteindelijk niet urgent of belangrijk blijkt te zijn, maar de werkelijke (onderliggende) groeipijn wél."
+   },
+   {
+    "t": "p",
+    "html": "Als de blokkracht het toelaat zetten we interventies in om de betreffende relatie één of meerdere stappen in het proces terug te manouvreren, en daar eerst werk te maken van het in kaart brengen van de werkelijke pijn."
+   },
+   {
+    "t": "p",
+    "html": "Is de blokkracht te hoog? Dan beginnen we met de beschikbare bouwsteen en Interveniëren we later in het project als het vertrouwen is gegroeid en de versnelkracht ingezet kan worden."
+   },
+   {
+    "t": "p",
+    "html": "No project = no impact."
+   },
+   {
+    "t": "p",
+    "html": "Ook adviseren met impact? Download de bijbehorende sheets gratis, en bespreek alvast eens binnen jouw adviesbureau!"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/analyseer-de-groeipijn-3.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Meer weten over het analyseren van groeipijn? Neem gerust contact op met Marco <a href=\"mailto:dick@voorwaarts.org\">(marco@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/mens\">werkgebied mens.</a>"
+   }
+  ],
+  "words": 490,
+  "wix_slug": "analyseer-de-groeipijn"
+ },
+ {
+  "slug": "interview-met-adriaan-van-der-jagt-van-v",
+  "title": "Interview met: Adriaan van der Jagt van Van der Jagt Groep over leiderschap",
+  "author": "Dick de Krijger",
+  "summary": "Adriaan van der Jagt is directeur-eigenaar van een specialistisch bedrijf in slopen, boren en zagen: de Van der Jagt Groep. Met...",
+  "cover": "assets/blog/interview-met-adriaan-van-der-jagt-van-v-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Adriaan van der Jagt is directeur-eigenaar van een specialistisch bedrijf in slopen, boren en zagen: de Van der Jagt Groep. Met vestigingen in Krimpen aan den IJssel en Kapelle (Zeeland). We interviewden hem over het onderwerp leiderschap.</em>\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/interview-met-adriaan-van-der-jagt-van-v-1.webp",
+    "alt": "",
+    "w": 1350,
+    "h": 1350
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Hoe zou jij anderhalf jaar terug je leiderschap omschrijven?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Wat er in me op komt, is bewijsdrift, het goed doen. Ongemerkt nam ik taken over van mensen. Echter ik was niet altijd goed benaderbaar of op aanspreekbaar. Daarin was ik af en toe te veel met de grote lijnen bezig. Zonder echt verbinding te maken met het geheel van de organisatie. Dat resulteerde enerzijds in onbegrip. Ik was te ver voor de troepen uit."
+   },
+   {
+    "t": "p",
+    "html": "Aan de andere kant gaf het mensen wel ruimte om te groeien en te leren. Laten we het zo zeggen: ze konden hun eigen weg meer bepalen en daarmee ook hun eigen groei realiseren. Soms ook los van het bedrijfsbelang."
+   },
+   {
+    "t": "q",
+    "html": "&quot;Ik was te ver voor de troepen uit.&quot;"
+   },
+   {
+    "t": "p",
+    "html": "Ik ben daarom weer in de organisatie gaan werken. Klinkt misschien raar, maar ik werkte meer langs de organisatie en niet aan of in de organisatie. Ik werkte wel 80 uur, maar daarvan werd 60 uur niet gezien. Gevolg: mijn werk had minder effect.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Welke visie heb jij op leiderschap? Wat is voor jou leiderschap en wat niet?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Klinkt utopisch: maar toch de ander laten groeien. Daarom vraag ik me steeds af: wat kan ik doen om de ander te laten bloeien? Dat is denk ik de kern van leiderschap. Dat gaat dus zowel over hoe helder ik ben over mijn verwachtingen, als de ruimte die ik bied aan anderen."
+   },
+   {
+    "t": "p",
+    "html": "Leiderschap heeft voor mij ook te maken met jezelf kunnen en mogen zijn. Eerlijkheid, betrouwbaarheid en integer zijn. Er kunnen en willen zijn voor je mensen. Dat is de kern van leiderschap, voor mij. Maar ook: besluiten durven nemen, keuzes maken, scherp zijn en daadkracht."
+   },
+   {
+    "t": "p",
+    "html": "Het lijkt tegenover elkaar te staan: integer zijn versus daadkracht. Voor mij horen ze wel bij elkaar. Daadkracht staat voor de keuzes maken, wel in afweging van alle signalen en in open communicatie met alle spelers. Als het beter is voor het bedrijf, de groep, dan kan ik over mezelf heen stappen en een besluit nemen dat anders is dan ik zou doen. Dat vraagt soms lef en kwetsbaarheid.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Welk zelfinzicht bracht jouw een stap verder in leiderschap? </strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Het inzicht dat ik de leider ben van een bedrijf met een verantwoordelijkheid. Dat inzicht heeft mij laten zien, dat mijn handelen altijd effect heeft. Het vroeg van mij om te groeien in kwetsbaarheid. Het durven uitspreken als ik dingen niet weet, of toegeven dat ik iets niet goed heb gedaan."
+   },
+   {
+    "t": "p",
+    "html": "Dat vraagt een bepaalde trots aan de kant zetten. Uiteindelijk heeft kwetsbaarheid mij meer gebracht dan dat ik van te voren durven dromen. Het ontwapende van zelf kwetsbaar zijn doet wat. Het brengt veiligheid voor ieder om ook kwetsbaar te zijn."
+   },
+   {
+    "t": "p",
+    "html": "Een ander inzicht dat mij echt verder heeft gebracht is de twee systemen in een familie bedrijf. Enerzijds het familiesysteem, de ongeschreven regels en onderlinge verwachtingen en het bedrijfssysteem. In dat laatste gelden weer andere ordeningen en verhoudingen. Het verschil daarvan zien en de verschillende belangen daarvan zijn echt een eye- opener geweest."
+   },
+   {
+    "t": "q",
+    "html": "&quot;Uiteindelijk heeft kwetsbaarheid mij meer gebracht dan dat ik van te voren durven dromen. Het ontwapende van zelf kwetsbaar zijn doet wat.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Op welke manier stuur jij zodat mensen zelf verantwoordelijkheid nemen?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Ja dat is een goeie… Ik denk dat mijn valkuil is dat ik juist te snel verantwoordelijkheid geef. Dus te snel laat zwemmen zonder diploma’s. Dat vroeg van mij meer nabijheid, zien wat er werkelijk gebeurt. Welke capaciteiten mensen hebben en welke nog ontwikkeld kunnen worden."
+   },
+   {
+    "t": "p",
+    "html": "Om te kunnen delegeren heb je wel de juiste mensen nodig. Of te zorgen dat de juiste mensen op de juiste plek terecht komen of begeleidt worden daar te komen. Als het bedrijf groeit en er mensen zijn die ook bepaalde kennis en kunde mee brengen, dan lukt het ook makkelijker om te delegeren."
+   },
+   {
+    "t": "p",
+    "html": "Teams bouwen vind ik fantastisch. Als het staat dan kan ik een taak overgeven aan het team. Daarin zie ik steeds meer wat ik goed kan en leuk vind. Daar hoort een team bouwen echt bij. In het verleden, bleven taken vaak nog bij mij hangen en werden niet door anderen opgepakt. Nu worden dingen steeds meer overgenomen en als er een goed team staat dan kan ik het loslaten.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Je bent directeur-eigenaar, wat is jouw grootste uitdaging? </strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Mijn grootste uitdaging de juiste balans houden tussen werk en privé. Ik heb een begripvolle vrouw en gezin waardoor ik de neiging zou kunnen hebben om dag en nacht met m’n werk bezig te zijn."
+   },
+   {
+    "t": "q",
+    "html": "&quot;Ik heb gelegenheid om te kiezen, en dat heb ik te doen.&quot;"
+   },
+   {
+    "t": "p",
+    "html": "Pas in een training werd gevraagd: hoe zou je gezien willen worden op je 67ste? Ik heb toen opgeschreven: dat ik er ben geweest voor mijn gezin (vrouw en kinderen). Dit vraagt van mij bewust kiezen om tijd voor thuis te reserveren en daar te zijn. Ik heb gelegenheid om te kiezen, en dat heb ik te doen.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Bepaal jij in je eentje de strategie of doe je dat met anderen?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Gezamenlijk wikken en wegen we / brainstormen we. En uiteindelijk hak ik de knoop door. Mijn stem is daarin wel doorslaggevend. De strategie bepaal ik dus samen met MT, maar ik heb daar zelf wel een helder beeld over.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Hoe blijf jij kritisch kijken op je eigen rol als leider? </strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Kwetsbaarheid geeft aan dat ik kritisch wil kijken naar mijn rol als leider. Eén van mijn gebedspunten is dat ik integer, transparant en eerlijk mag zijn. Daarin wil ik me laten sturen. Ik probeer geregeld stil te staan bij eigen handelen en wil deze graag ter discussie stellen.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Welke tip geef jij als leider en heb je een voorbeeld van een inspirerend leider?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Probeer elke dag te genieten, zeker van de kleinste dingen. Genieten zorgt ergens voor minder stress. Het leven is te kort om er door heen te jagen."
+   },
+   {
+    "t": "p",
+    "html": "Tweede tip: wees bewust van je eigen invloed. Die is mega groot! Op je medewerkers, medemensen, concullega’s en klanten."
+   },
+   {
+    "t": "p",
+    "html": "Een leider die mij inspireert is Pieter Zwart, oprichter van Coolblue. Een hedendaagse leider, met een hip merk. Alles voor een glimlach, dat zie je in nagenoeg alles terug. Wat ik zie is dat dit zijn focus heeft. En hij weet dat zijn rol daarin belangrijk is.&quot;\n<br>"
+   },
+   {
+    "t": "q",
+    "html": "&quot;Wees je bewust van je eigen invloed. Die is mega groot!&quot;"
+   },
+   {
+    "t": "p",
+    "html": "Voorwaarts trekt al tijden op met de Van Der Jagt Groep, en begeleidde onder andere diverse ISO-certificeringen, ontwikkeltrajecten op het gebied van leiderschap en interactie."
+   },
+   {
+    "t": "p",
+    "html": "Meer weten over Van Der Jagt Groep? Check <a href=\"http://www.vanderjagtgroep.nl\">www.vanderjagtgroep.nl</a>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/interview-met-adriaan-van-der-jagt-van-v-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Klaar voor een boost op de bouwsteen leiderschap in jouw eigen organisatie? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(</a>dick@voorwaarts.org / 0184-764064), en begin met onze leiderschapsscan!"
+   }
+  ],
+  "words": 1142,
+  "wix_slug": "interview-met-adriaan-van-der-jagt-van-van-der-jagt-groep-over-leiderschap"
+ },
+ {
+  "slug": "bouwsteen-managen",
+  "title": "Bouwsteen managen",
+  "author": "Dick de Krijger",
+  "summary": "In 6 maanden jouw managementteam naar een hoger level? Doorloop samen met onze adviseurs de bouwsteen 'managen' en maak werk van je...",
+  "cover": "assets/blog/bouwsteen-managen-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "In 6 maanden jouw managementteam naar een hoger level?\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/bouwsteen-managen-1.webp",
+    "alt": "",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "t": "p",
+    "html": "Doorloop samen met onze adviseurs de bouwsteen &#x27;managen&#x27; en maak werk van je managementskills, teamdynamiek &amp; performance."
+   },
+   {
+    "t": "p",
+    "html": "- Unieke interactieve methodiek"
+   },
+   {
+    "t": "p",
+    "html": "- Gewoon onder werktijd"
+   },
+   {
+    "t": "p",
+    "html": "- Hands on vertaling naar de praktijk"
+   },
+   {
+    "t": "p",
+    "html": "Meer info? Vraag de projectbrochure op via <a href=\"mailto:dick@voorwaarts.org\">dick@voorwaarts.org</a>!"
+   },
+   {
+    "t": "p",
+    "html": "<a href=\"https://www.linkedin.com/feed/hashtag/?keywords=managen&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7099648150826598400\">#managen</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=bouwsteen&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7099648150826598400\">#bouwsteen</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=groeipiramide&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7099648150826598400\">#groeipiramide</a><a href=\"https://www.linkedin.com/feed/hashtag/?keywords=gezondgroeien&amp;highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7099648150826598400\">#gezondgroeien</a>"
+   }
+  ],
+  "words": 50,
+  "wix_slug": "bouwsteen-managen"
+ },
+ {
+  "slug": "upcoming-groeiproces",
+  "title": "Upcoming: Groeiproces©",
+  "author": "Dick de Krijger",
+  "summary": "Nog héél even geduld en dan is 'ie echt af .. ! ©:   ...",
+  "cover": "assets/blog/upcoming-groeiproces-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "Nog héél even geduld en dan is &#x27;ie echt af .. !"
+   },
+   {
+    "t": "p",
+    "html": "𝗚𝗿𝗼𝗲𝗶𝗽𝗿𝗼𝗰𝗲𝘀©: 𝘃𝗲𝗿𝗮𝗻𝗱𝗲𝗿𝗸𝘂𝗻𝗱𝗶𝗴 𝗽𝗿𝗼𝗰𝗲𝘀 𝘃𝗼𝗼𝗿 𝗮𝗱𝘃𝗶𝘀𝗲𝘂𝗿𝘀 𝗱𝗶𝗲 𝗴𝗮𝗮𝗻 𝘃𝗼𝗼𝗿 𝗱𝘂𝘂𝗿𝘇𝗮𝗺𝗲, 𝗴𝗲𝘇𝗼𝗻𝗱𝗲 𝗯𝗲𝗱𝗿𝗶𝗷𝗳𝘀𝗴𝗿𝗼𝗲𝗶."
+   },
+   {
+    "t": "p",
+    "html": "Na Groeipiramide©, waarin we aan de hand van 9 bouwstenen voor gezonde groei al de basis van onze methodiek neerzette, volgt nu met Groeiproces© de uitgebreide onderbouwing en het stapsgewijze, veranderkundige proces voor adviseurs."
+   },
+   {
+    "t": "p",
+    "html": "Waarom als adviseur kiezen voor deze methodiek?"
+   },
+   {
+    "t": "p",
+    "html": "- Kies voor een integrale, procesmatige en bewezen methode voor MKB+ i.p.v. zelf &#x27;random&#x27; tools en inzichten inzetten"
+   },
+   {
+    "t": "p",
+    "html": "- Geef maximaal ruimte aan langdurige impact, door te focussen op mens, strategie én organisatie"
+   },
+   {
+    "t": "p",
+    "html": "- Genereer gezonde win-win business als adviseur of adviesbureau (businessmodel included)"
+   },
+   {
+    "t": "p",
+    "html": "𝗟𝗮𝗻𝗰𝗲𝗿𝗶𝗻𝗴 𝗲𝗻 𝗲𝗲𝗿𝘀𝘁𝗲 𝘁𝗿𝗮𝗶𝗻𝗶𝗻𝗴- 𝗲𝗻 𝗰𝗲𝗿𝘁𝗶𝗳𝗶𝗰𝗲𝗿𝗶𝗻𝗴𝘀𝗺𝗼𝗺𝗲𝗻𝘁𝗲𝗻: 𝗤𝟰 &#x27;𝟮𝟯."
+   },
+   {
+    "t": "p",
+    "html": "Nu al meer weten?"
+   },
+   {
+    "t": "p",
+    "html": "<a href=\"mailto:dick@voorwaarts.org\">dick@voorwaarts.org</a> / 0184-764 / koffie in Oud Alblas."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/upcoming-groeiproces-1.webp",
+    "alt": "",
+    "w": 1080,
+    "h": 1080
+   }
+  ],
+  "words": 128,
+  "wix_slug": "upcoming-groeiproces"
+ },
+ {
+  "slug": "stilstaan",
+  "title": "Stilstaan",
+  "author": "Teus Visser",
+  "summary": "Heerlijk in de achtertuin met de beentjes omhoog .. genieten! Stilstaan, terugkijken, reflecteren en natuurlijk #voorwaarts plannen...",
+  "cover": "assets/blog/stilstaan-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "Heerlijk in de achtertuin met de beentjes omhoog .. genieten!"
+   },
+   {
+    "t": "p",
+    "html": "Stilstaan, terugkijken, reflecteren en natuurlijk <strong><a href=\"https://www.voorwaarts.org/blog/hashtags/voorwaarts\">#voorwaarts</a></strong> plannen maken!"
+   },
+   {
+    "t": "p",
+    "html": "Enorm blij, trots en dankbaar om met elkaar en met onze relaties op te trekken. &quot;Gezond groeien&quot;, elke dag een stukje mooier en beter!"
+   },
+   {
+    "t": "p",
+    "html": "<strong><a href=\"https://www.voorwaarts.org/blog/hashtags/gezondgroeien\">#gezondgroeien</a> <a href=\"https://www.voorwaarts.org/blog/hashtags/stilstaan\">#stilstaan</a> <a href=\"https://www.voorwaarts.org/blog/hashtags/bbq\">#bbq</a></strong>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/stilstaan-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 1050
+   }
+  ],
+  "words": 45,
+  "wix_slug": "stilstaan"
+ },
+ {
+  "slug": "voorwaarts-met-rietveld-terugblik",
+  "title": "Voorwaarts met Rietveld: terugblik",
+  "author": "Dick de Krijger",
+  "summary": "In deze video neemt Pleun Rietveld je kort mee in zijn ervaringen met het business strategie traject '22 - '23. Meer weten over business...",
+  "cover": "assets/blog/voorwaarts-met-rietveld-terugblik-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>In deze video neemt Pleun Rietveld je kort mee in zijn ervaringen met het business strategie traject &#x27;22 - &#x27;23.</em>"
+   },
+   {
+    "t": "video",
+    "src": "assets/blog/voorwaarts-met-rietveld-terugblik-v1.mp4",
+    "poster": "assets/blog/voorwaarts-met-rietveld-terugblik-v1.jpg"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/voorwaarts-met-rietveld-terugblik-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Meer weten over business strategie? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(</a>dick@voorwaarts.org / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/strategie\">werkgebied strategie.</a>"
+   }
+  ],
+  "words": 38,
+  "wix_slug": "voorwaarts-met-rietveld-terugblik"
+ },
+ {
+  "slug": "groeipiramide-gereedschap-voor-onderneme",
+  "title": "\"Groeipiramide© : gereedschap voor ondernemers en managers die werk willen maken van gezonde bedrijf",
+  "author": "Teus Visser",
+  "summary": "Op zoek naar handvaten om de groeipijn van jouw organisatie beet te pakken? Ontdek Groeipiramide©: gereedschap voor MKB+ ondernemers en...",
+  "cover": "assets/blog/groeipiramide-gereedschap-voor-onderneme-cover.webp",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/blog/groeipiramide-gereedschap-voor-onderneme-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "t": "p",
+    "html": "Op zoek naar handvaten om de groeipijn van jouw organisatie beet te pakken?"
+   },
+   {
+    "t": "p",
+    "html": "Ontdek Groeipiramide©: gereedschap voor MKB+ ondernemers en managers met karakter, die werk willen maken van gezonde bedrijfsgroei."
+   },
+   {
+    "t": "p",
+    "html": "- Principegedreven: vanuit het hart"
+   },
+   {
+    "t": "p",
+    "html": "- Oog voor strategie, mens én organisatie"
+   },
+   {
+    "t": "p",
+    "html": "- Duurzame bedrijfsgroei met meervoudig resultaat"
+   },
+   {
+    "t": "p",
+    "html": "Benieuwd wat jij met Groeipiramide© kunt bereiken?"
+   },
+   {
+    "t": "p",
+    "html": "Plan dan nu een groeipijn-sessie via <a href=\"mailto:gezondgroeien@voorwaarts.org\">gezondgroeien@voorwaarts.org</a>, en ontdek met welke bouwsteen jij de meeste impact kan maken."
+   },
+   {
+    "t": "p",
+    "html": "https://www.voorwaarts.org/groeipiramide"
+   }
+  ],
+  "words": 74,
+  "wix_slug": "groeipiramide-gereedschap-voor-ondernemers-en-managers-die-werk-willen-maken-van-gezonde-bedrijf"
+ },
+ {
+  "slug": "samen-werken",
+  "title": "Samen-werken",
+  "author": "Marco Heijstek",
+  "summary": "Een alledaags thema, uitdagend en complex… We doen het elke dag, in onze relaties, op het werk, met vrienden en als amateur bij de...",
+  "cover": "assets/blog/samen-werken-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Een alledaags thema, uitdagend en complex…</em>\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/samen-werken-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "t": "p",
+    "html": "We doen het elke dag, in onze relaties, op het werk, met vrienden en als amateur bij de voetbal: samen werken. Wat gaaf dat dit 9 van de 10 keer goed gaat! Soms met een hobbeltje, maar toch. 90% van de momenten dat we samen moeten werken om iets te bereiken dan gaat het goed, we staan er niet eens bij stil. Het runnen van een gezin als ouders. De momenten samen met vrienden of de winnende wedstrijd bij de voetbal."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;90% van de momenten dat we samen moeten werken om iets te bereiken dan gaat het goed, we staan er niet eens bij stil&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Uiteraard het gaat ook wel eens mis. Dan hebben we als het thuis misgaat relatietherapie. Of vrienden zijn even geen vrienden meer. Als de voetbal niet meer gaat dan zoeken we een nieuwe hobby, een ander team of nieuwe club. Op het werk hebben we individuele of team coaching. Het roept wel de vraag op: wat is samenwerken eigenlijk? Waarom lukt het de ene keer wel en de andere keer niet? Hoe komt dat en wat kun je er aan doen?"
+   },
+   {
+    "t": "p",
+    "html": "Als iets een complex en uitdagend onderwerp is, dan is het samen werken wel. Boeken en theorieën te over! De ene overtuiging nog mooier dan de andere. Methodieken voor effectief samenwerken: plenty. Zie door de bomen het bos nog maar eens te vinden. Reden genoeg voor ons - als Voorwaarts - om dit onderwerp in te duiken. Kunnen we een dergelijk complex onderwerp tastbaar maken?"
+   },
+   {
+    "t": "p",
+    "html": "Voor alle duidelijkheid: er bestaat geen quick fix of stappenplan! Wel een manier om zicht te krijgen op samen-werken en handvaten om te groeien."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Wat is samenwerken eigenlijk? Waarom lukt het de ene keer wel en de andere keer niet? Hoe komt dat en wat kun je er aan doen?&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Waar gaat het om?</strong>"
+   },
+   {
+    "t": "p",
+    "html": "In de kern gaat samenwerken over drie elementen. Een ik, die met een ander, een werk/klus heeft te doen. Vrij eenvoudig zou je zeggen. Echter elk van deze drie onderdelen heeft zijn eigen uitdagingen. Je kunt prima werk in je eentje doen, maar dat is dan nog niet samen. Je kunt met z’n tweeën solo aan een klus werken, maar niet samen. Als je het samen heel gezellig hebt, dan komt er van werken niet zoveel terecht. Elke klus heeft onderdelen die je alleen moet doen, maar die samen zorgen voor meer of beter resultaat. Ik hoop dat je me nog kunt volgen, want zo complex is samen werken dus.."
+   },
+   {
+    "t": "p",
+    "html": "Samenwerken: een heerlijke uitdaging en soms een onmogelijke opgave. Daarom nemen we je graag mee langs de drie elementen: de ik, met de ander, aan het werk!"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;In de kern gaat samenwerken over drie elementen. Een ik, die met een ander, een werk/klus heeft te doen.&quot;</em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/samen-werken-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 990
+   },
+   {
+    "t": "p",
+    "html": "<strong>Aan het werk</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Samenwerken zorgt er vaak voor dat het resultaat beter is. Dat het team of onderneming verder komt en het product completer is. Het gezegde kennen we wel: alleen ga je sneller, samen kom je verder. Dus we weten wel dat het resultaat samen altijd beter is dan alleen, toch laten we ons soms verleiden om ‘solo’ te doen. Hoe komt dat toch?"
+   },
+   {
+    "t": "p",
+    "html": "Vaak zijn we er van overtuigd dat wij de beste ideeën, manieren of vaardigheden hebben om de klus te klaren. Alleen zijn we sneller, is de kwaliteit beter (althans dat denken we dan) en onze manier is toch echt de enige juiste manier hoe het moet gebeuren. Daarbij vinden we het veel te leuk om zelf te doen. Wij voelen de drive om er wat van te maken. Of de ander die ook heeft? Het is maar de vraag…"
+   },
+   {
+    "t": "p",
+    "html": "Als we het hebben over het werk, dan gaat het over vaardigheden, drive en resultaat. Onderwerpen waar je het met de ander over moet hebben om samenwerken te laten slagen.\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "-        Vaardigheden\nGaat over specifieke competenties om een werk te kunnen doen. Niet dat iedereen dezelfde moeten hebben. Juist de verschillende vaardigheden zorgen voor beter resultaat. Wel gaat het erom dat helder is wat er nodig is of nog ontbreekt om de klus te klaren.\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "-        Drive\nDe wil en motivatie om samen aan de slag te gaan. Soms noemen we dit ook wel intrinsieke motivatie. Tegelijk kan een team de basis vormen voor een extrinsieke motivatie. Beide zijn van toepassing!\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "-        Resultaat\nSamen werken aan een doel, resultaat behalen. Het zorgt voor positieve stimulans om aan de slag te blijven. Het delen van successen, doelen niet te groot maken en het vieren van leerervaringen zijn belangrijk voor de teamspirit!\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Met de ander</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Alleen is maar alleen. Wat je alleen kunt hoeft niet samen. Klinkt logisch, het is echter heel wezenlijk als het over samenwerken gaat. De bewustwording dat er samen gebouwd moet worden aan een specifiek resultaat, is essentieel! Het roept namelijk direct de eerste vraag: ben je bereid om samen te werken? Dat vraagt: communicatie, je positie innemen in de groep en een balans tussen wat je geeft en wat je ontvangt. \n<br>"
+   },
+   {
+    "t": "p",
+    "html": "-        Communicatie\nEssentieel, tegelijk mega uitdagend. Hoe doe je dat? En hoe begrijp je elkaar?! Wellicht het grootste misverstand bij teams, is dat je denkt dat je elkaar wel begrijpt. Niets is vaak minder waar, we begrijpen elkaar meer niet dan wel. Want wat de één onder respect verstaat is voor een ander toch echt wat anders. \n\nFeedback is een vaak gehoord thema als het over samenwerken en communicatie gaat. Vele trainingen worden er over gegeven. Onze ervaring: vaak gaat het over veel meer! Als feedback een thema is in een groep, dan zal er wel iets onduidelijk zijn.. Bijv. het gewenste resultaat of de manier hoe men wil samenwerken. Feedback kun je niet los zien en vraagt te kijken naar randvoorwaarden en onderlinge afspraken. \n<br>"
+   },
+   {
+    "t": "p",
+    "html": "-        Positie\nMisschien niet zo’n heel bekend thema. Echter als we kijken naar de sociale hiërarchie in teams dan heeft dit een grote invloed op de samenwerking. Alleen al dat er iemand teamleider, directeur of manager is, doet iets met zijn/haar positie in de groep. Deze wordt minder aangesproken, krijgt weinig feedback bijvoorbeeld. Net zo goed als wanneer een medewerker nieuw is of als je de stagiaire bent."
+   },
+   {
+    "t": "p",
+    "html": "Je positie innemen in de groep en zicht hebben op de sociale werkverhoudingen in een team zijn van wezenlijk belang voor de samenwerking. Culturele aspecten van een team of organisatie spelen daar een grote rol bij. In hoeverre conformeer jij je aan de groep? En wat gebeurt er als jij je niet conformeert?\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "-        Balans"
+   },
+   {
+    "t": "p",
+    "html": "Wat kom je halen, wat kom je brengen? Een persoon die alles inzet voor het slagen van de opdracht, terwijl anderen achterover leunen.. Het doet wat! Is de ander in staat om zich in te zetten of spelen er andere zaken die zorgen dat de inzet even wat minder is? In hoeverre is het bespreekbaar? \n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>De ik</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Iedereen moet wel eens samenwerken. Op de basisschool wordt hier al aan gewerkt. Werken in groepjes, aan projecten op de middelbare school, enz. Voor de één is samenwerken het mooiste wat er is, voor de ander is het een grote uitdaging. De één is meer introvert en de ander meer extravert. De ander is in aanleg meer een specialist en jij misschien wel een generalist. Karakters verschillen, persoonlijkheden botsen, capaciteiten zijn niet hetzelfde, laat onverlet dat elke vorm van samenwerken iets van jezelf kost."
+   },
+   {
+    "t": "p",
+    "html": "Samenwerken vraagt zelfonthulling! Jezelf laten zien: wat je kan en wat je wil. Om dit te kunnen heb je de psychologische vermogens, capaciteiten en een gezonde autonomie nodig!"
+   },
+   {
+    "t": "p",
+    "html": "-        Psychologische vermogens"
+   },
+   {
+    "t": "p",
+    "html": "Dit gaat over het vermogen om te vertrouwen, verantwoordelijkheid te nemen en je persoonlijke veerkracht. Tegelijk zijn deze vermogen nodig om je capaciteiten en autonomie op te bouwen. In basis vraagt het om zelfreflectie: waarom doe ik wat ik doe?"
+   },
+   {
+    "t": "p",
+    "html": "-        Autonomie"
+   },
+   {
+    "t": "p",
+    "html": "Weten wie je bent en zelf kunnen bepalen wat je wel en niet wilt. Ieder mens is uniek en hoe zorg je ervoor dat die unieke kracht blijft bestaan ook in de samenwerking. Mag jij jezelf zijn, met jou unieke capaciteiten, met specifieke taken die passen bij jou op de manier zoals jij ze zou willen doen? Als het antwoord ja is, dan is er een gezonde omgeving waarin jij mag groeien als mens. Is het antwoord nee…. Dan is er wat te doen!"
+   },
+   {
+    "t": "p",
+    "html": "-        Capaciteit"
+   },
+   {
+    "t": "p",
+    "html": "In de samenwerking is het belangrijk dat jij jouw unieke capaciteiten in kunt brengen. Het zijn de ingrediënten voor alle vaardigheden die nodig zijn voor het werk. Mag jij, met jouw unieke capaciteiten, de taken vervullen zoals jij ze zou willen doen? Of ontbreken er capaciteiten bij jou of in het team die de samenwerking belemmeren?"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Tot slot</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Samenwerken doen we de hele dag door. Het is een complex en uitdagend thema. Nogmaals voor alle duidelijkheid: er bestaat geen quick fix of stappenplan! Wel een manier om zicht te krijgen op samen-werken en handvaten maken om te groeien. Daarom hebben wij het samenwerkingscanvas ontwikkeld. Een tool die helpt om concreet met gerichte interventies aan de slag te gaan met samenwerken!"
+   },
+   {
+    "t": "p",
+    "html": "Download ons samenwerkingscanvas gratis, en bespreek alvast eens in je directie of MT!"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/samen-werken-3.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Meer weten over de kunst van samenwerken? Neem gerust contact op met Marco <a href=\"mailto:dick@voorwaarts.org\">(marco@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/mens\">werkgebied mens.</a>"
+   },
+   {
+    "t": "p",
+    "html": "Voor het schrijven van dit artikel hebben we gebruik gemaakt van diverse inzichten en wetenschappelijke theorieën. We noemen er een paar:"
+   },
+   {
+    "t": "p",
+    "html": "-        Als eerste noemen we K.E. Weick, hij mag niet ontbreken in deze rij van theorieën en inzichten. Sense-making of betekenisgeven zijn belangrijke termen van o.a. Weick die helpen te begrijpen wat er gebeurt tussen mensen en organisaties."
+   },
+   {
+    "t": "p",
+    "html": "-        Self Determinantie Theorie (Deci &amp; Ryan, 1985). Deze theorie suggereert dat mensen worden gemotiveerd om te groeien en te veranderen door drie aangeboren en universele psychologische behoeften. En wanneer deze behoeften worden bevredigd, zijn we gemotiveerd, productief en gelukkig. De drie behoeften zijn: autonomie, betrokkenheid en competentie."
+   },
+   {
+    "t": "p",
+    "html": "-        Psychologische veiligheid. Hierbij wordt het boek ‘De onbevreesde organisatie’ gebruikt als naslagwerk. Dit boek toont met vele overtuigende praktijkvoorbeelden en wetenschappelijke onderbouwing aan dat een bedrijf pas tot werkelijke vooruitgang komt als medewerkers zich vrij voelen om hun plannen en ideeën te bespreken en ook hun bedenkingen durven uiten."
+   },
+   {
+    "t": "p",
+    "html": "-        Het COM-B model (S. Michie, 2011). Het model is een wetenschappelijk onderbouwd gedragsmodel. Het dient als vertrekpunt om gedrag te analyseren. In het model worden drie factoren genoemd die bij elk gedrag een rol spelen: capaciteit, omgeving en motivatie. Deze drie factoren interacteren voortdurend met elkaar en bepalen of je een bepaald gedrag wel of niet uitvoert."
+   },
+   {
+    "t": "p",
+    "html": "-        Groepsfases van groepsontwikkeling. (B.W. Tuckman,  1965). Het model van stadia in de ontwikkeling van teams geeft inzicht in de mogelijke groei van een team in de tijd. Volgens Tuckman is het doorlopen van alle fasen in vaste volgorde noodzakelijk om als groep uit te groeien tot een optimaal functionerend team. Dit betekent volgens Tuckman dat een team nooit goed zal presteren zolang ze geen gezamenlijke conflicten hebben doorgemaakt en geen gedragsnormen hebben vastgesteld."
+   },
+   {
+    "t": "p",
+    "html": "-        De Piramide van Lencioni is een model voor betere samenwerking binnen teams, met als onderdelen: vertrouwen, conflict, betrokkenheid, verantwoordelijkheid en resultaat.\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Wil je meer hier over lezen? De literatuur die we hebben gebruikt kun je vinden in o.a.:</em>"
+   },
+   {
+    "t": "p",
+    "html": "-        <em>Verbindend vermogen, Marco Buschman</em>"
+   },
+   {
+    "t": "p",
+    "html": "-        <em>The social psychology of organizing, Karl Weick</em>"
+   },
+   {
+    "t": "p",
+    "html": "-        <em>Zijn zij gek of ben ik het? Wim van Dinten &amp; Imelda Schouten</em>"
+   },
+   {
+    "t": "p",
+    "html": "-        <em>De onbevreesde organisatie, A.C. Edmondson </em>"
+   },
+   {
+    "t": "p",
+    "html": "-        <em>Handboek groepsdynamica, Jan Remmerswaal</em>"
+   },
+   {
+    "t": "p",
+    "html": "-        <em>Tussen geven en nemen, I. Boszormeny-Nagt / B.R. Krasner</em>"
+   }
+  ],
+  "words": 1912,
+  "wix_slug": "samen-werken"
+ },
+ {
+  "slug": "voorwaarts-impact-event-23",
+  "title": "Voorwaarts Impact Event '23",
+  "author": "Dick de Krijger",
+  "summary": "21 september a.s. organiseren Voorwaarts, Tearfund Nederland & Timzingt een unieke theaterbelevenis voor ondernemers, adviseurs en...",
+  "cover": "assets/blog/voorwaarts-impact-event-23-cover.webp",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/blog/voorwaarts-impact-event-23-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 990
+   },
+   {
+    "t": "p",
+    "html": "21 september a.s. organiseren <a href=\"https://www.linkedin.com/company/voorwaarts-org/\">V</a>oorwaarts, <a href=\"https://www.linkedin.com/company/tearfundnl/\">Tearfund Nederland</a> &amp; <a href=\"https://www.linkedin.com/company/timzingt/\">Timzingt</a> een unieke theaterbelevenis voor ondernemers, adviseurs en bestuurders. Een volledig verzorgde dag vol inspiratie, workshops en beleving rondom de thematiek ‘impact maken’."
+   },
+   {
+    "t": "p",
+    "html": "- Ben jij als ondernemer op zoek naar nieuwe visie of tools om van gezonde bedrijfsgroei naar echte impact te komen?"
+   },
+   {
+    "t": "p",
+    "html": "- Is het jouw drive om als adviseur méér te kunnen bieden aan ambitieuze MKB’ers dan alleen losse tips &amp; tricks?"
+   },
+   {
+    "t": "p",
+    "html": "- Of ben je juist als directie of bestuurder van een NGO aan het worstelen om met de bestaande middelen een grotere bijdrage in jullie werkgebied te leveren?"
+   },
+   {
+    "t": "p",
+    "html": "Dan dagen we je uit om je nu aan te melden voor het ‘Voorwaarts Impact Event 2023’."
+   },
+   {
+    "t": "p",
+    "html": "Adviesbureau Voorwaarts neemt je diepgaand en interactief mee in de Groeipiramide©-methodiek voor gezonde bedrijfsgroei."
+   },
+   {
+    "t": "p",
+    "html": "Tearfund daagt je uit om met andere ogen en over de grenzen naar werk te kijken."
+   },
+   {
+    "t": "p",
+    "html": "TimZingt voorziet de theaterbelevenis ‘live’ van muziek, commentaar &amp; cabaret."
+   },
+   {
+    "t": "p",
+    "html": "Na afloop van het event ontvang je ook het certificaat om met de Voorwaarts methodiek Groeipiramide© te mogen werken."
+   },
+   {
+    "t": "p",
+    "html": "Locatie: Theater De Oude School, Dordrecht"
+   },
+   {
+    "t": "p",
+    "html": "Kosten: 695 pp (ex 9% btw)"
+   },
+   {
+    "t": "p",
+    "html": "(Een deel van de opbrengst komt ten goede aan de missie van Tearfund: mensen zelf laten opstaan uit armoede)"
+   },
+   {
+    "t": "p",
+    "html": "Dagkaarten zijn binnenkort te koop via <a href=\"http://ww.truetickets.nl/\">ww.truetickets.nl</a>"
+   },
+   {
+    "t": "p",
+    "html": "Zeker weten dat je kaartjes voor deze dag hebt? Meld je vroegboeking via <a href=\"mailto:info@voorwaarts.org\">info@voorwaarts.org</a>!"
+   }
+  ],
+  "words": 229,
+  "wix_slug": "voorwaarts-impact-event-23"
+ },
+ {
+  "slug": "interview-met-tjeerd-putters-van-florys",
+  "title": "Interview met: Tjeerd Putters van Florys Groep over managen",
+  "author": "Teus Visser",
+  "summary": "Voor de bouwsteen 'managen' interviewden we Tjeerd Putters van Florys Groep. Met een breed portfolio aan mens, werk & organisatie...",
+  "cover": "assets/blog/interview-met-tjeerd-putters-van-florys-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Voor de bouwsteen &#x27;managen&#x27; interviewden we Tjeerd Putters van Florys Groep. Met een breed portfolio aan mens, werk &amp; organisatie gerelateerde businessunits is management een belangrijke bouwsteen voor gezonde groei voor Florys Groep.</em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/interview-met-tjeerd-putters-van-florys-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 960
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Wat betekent managen voor jou in de basis? Wat is er moeilijk aan? Waar liggen de uitdagingen?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;In de basis betekent managen voor mij mensen laten doen waar ze goed in zijn. Wat daar achter zit is de gedachte dat mensen binnen je organisatie tot bloei komen. Dat zowel de mens als de organisatie profiteren, en natuurlijk ook de klant. Dit principe is overigens niet altijd makkelijk, want het kan ook betekenen dat mensen beter een andere rol kunnen gaan pakken.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Hoe zou je team of organisatie jouw managementstijl omschrijven? En hoe zou je dit zelf typeren?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Ik denk zelfsturend, als manager van professionals. Je hebt ook wel managementstijlen die veel korter op mensen zitten, maar ik moet eerlijk zeggen dat ik niet vanuit een bepaalde theorie denk. Veel meer vanuit principes, dus vanuit onze ideologie en mijn eigen drijfveren."
+   },
+   {
+    "t": "p",
+    "html": "Ik vind eigen inbreng en ontwikkeling erg belangrijk, zelf laten ontdekken. Ik ben niet iemand die een week naast iemand gaat zitten, los van inwerken natuurlijk. Mensen moeten zelfstandig kunnen werken, zich kunnen ontplooien, als professional.&quot;"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;In de basis betekent managen voor mij mensen laten doen waar ze goed in zijn.&quot;</em>"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Door wie of door wat wordt je geïnspireerd als het gaat om managen?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Het is mooi als je van meerdere mensen kunt leren. Ik heb veel geleerd van collega Sander Mijnster, die heel goed op resultaat en ontwikkeling van het team stuurde, maar tegelijkertijd op de juiste momenten ruimte gaf voor ontspanning en plezier op een werkdag. Of van mijn andere collega Nico de Jager, waar ik de wat meer overkoepelende, besturende manier van heb kunnen leren. Wat ik zelf een mooi voorbeeld vind is de metafoor van een vogelnest: een jonge vogel moet leren vliegen: &#x27;ga het maar proberen maar ik vang op als het nodig is’. Dan gaan de vogels vrij snel zelfstandig vliegen. Belangrijke voorwaarden zijn dat je als manager heel duidelijk stelt wat je van iemand verwacht, en daar ook op terugkomt en op coacht."
+   },
+   {
+    "t": "p",
+    "html": "We werken met een handige applicatie die dat ook mogelijk maakt (digitale gesprekscyclus). Hier nemen we leer- en prestatiedoelen in op. Dus uitvragen hoe het gaat (soft), maar ook op voortgang over de hardere zaken. Dat vindt het team prettig.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Op welke manier zorg je ervoor dat medewerkers zich ‘veilig’ voelen in jouw team of organisatie?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Dat is een hele moeilijke denk ik. Wanneer voel je je veilig? Mensen die starten voelen zich veilig als er duidelijke verwachtingen van hen zijn, dat geeft richting en houvast. Daarnaast toch ook wel de hart-tot-hart gesprekken, daar is zeker ruimte voor. Als het niet goed gaat met mensen proberen we betrokken te zijn, of dat mensen even naar huis kunnen."
+   },
+   {
+    "t": "p",
+    "html": "Tegelijkertijd mogen ze wel de verantwoording pakken, geven en nemen is dat. Daar zijn geen harde afspraken over, meer een kwestie van invoelen. Wie goed doet, goed ontmoet.&quot;"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Belangrijke voorwaarden zijn dat je als manager heel duidelijk stelt wat je van iemand verwacht, en daar ook op terugkomt en op coacht.&quot;</em>"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Welke condities en randvoorwaarden heb jij zelf als het gaat om managen? Ben je daar blij mee?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Het speelveld wat ik heb is de context van onze bedrijfskoers, visie en doelen. Als directie maak je een meerjarenplan, het geheel van afdelingen en units speelt zich daar binnen af en moet voldoen aan die koers. Dat is fijn, want zo weten het team en ik wat het lange termijn idee is. Dat is mijn speelveld, om mensen daar in verder te krijgen. Het ‘tot bloei brengen’ is daarbij wederom erg belangrijk voor mij."
+   },
+   {
+    "t": "p",
+    "html": "Praktisch gezien wordt er ook wel verwacht dat ik een marketingvisie en budget heb bijvoorbeeld, dat wordt gecheckt en geaccordeerd door ons al directie. We werken heel strak met planning, doelen, ambities en een budget. Zelf vind ik die vorm van autonomie erg fijn, omdat je binnen het plan de boel zelf mag inkleuren. De kaders staan.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Hoe stimuleer je de intrinsieke motivatie van je medewerkers? Werkt dat?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Dat heeft heel veel te maken met hoe je mensen aanneemt en selecteert. Ik selecteer op enthousiasme, het moet wel bruisen. Je moet echt kijken of mensen passen bij je bedrijf en of dat linkt, anders is het op lange termijn niet vol te houden.&quot;"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Ik selecteer op enthousiasme, het moet wel bruisen.&quot;</em>"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Op welke momenten zie je dat je team het moeilijk heeft? Wat doe je dan?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Dat is denk ik als het heel druk wordt, als er heel veel gevraagd wordt vanuit de organisatie. De prioriteiten moeten dan gesteld worden, dat is de taak van de manager. Als ze vastlopen help ik ze verder, want je moet wel die voortgang blijven voelen. Over het algemeen is mijn team heel zelfstandig daarin. Het wordt ook wel eens moeilijk als er keuzes gemaakt moeten worden, dus niet de volgorde maar überhaupt iets wel of niet doen. Ook hier mogen wel fouten worden gemaakt, er zijn geen harde afspraken over, ook niet in budgetten bijvoorbeeld. Dat wordt ingevoeld en tegelijkertijd ook gewoon getoetst aan de begroting die we hebben.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Binnen de Voorwaarts groeipiramide maken we onderscheid tussen ‘leiderschap’ (mens) en ‘managen’ (organisatie). In hoeverre overlapt management met leiderschap in jouw optiek? </strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Leiderschap betekent voor mij twee dingen. Ten eerste creatief zijn. Creatief zijn in het ontwikkelen van producten of diensten. Ten tweede verantwoordelijkheid nemen over jezelf en anderen. En dat begint natuurlijk allereerst bij jezelf. Bij persoonlijk leiderschap. Door jezelf te committeren, te begrenzen, uit te dagen en te ontwikkelen. Management is wat mij betreft een onderdeel van leiderschap. Je draagt dan de verantwoordelijkheid over anderen. Om teamgenoten te helpen met een stuk persoonlijk leiderschap, ontwikkeling en uitdaging.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Kun je een voorbeeld geven van hoe jullie merkstrategie invloed heeft op de manier waarop je managed?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Ja, dat is wel nauw verweven. In de merkstrategie komt je ideologie naar voren en dat heeft 100% te maken met de manier waarop je leiding geeft. Florys Groep breed is ‘bloei en groei’ belangrijk, dus daar ga je dan naar op zoek. Dat klinkt soft, maar dat is het juist niet. Want soms betekent dit ook dat collega’s beter tot hun recht komen (opbloeien) bij een andere werkgever."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Het is leuk als je de ene kant van de piramide (strategie) heel goed doet, maar als je er aan de andere kant (mens) niks van bakt mis je ook wat.”</em>"
+   },
+   {
+    "t": "p",
+    "html": "Business-wise zien we managers in onze organisatie die veel oog hebben voor resultaat. Dat schuurt dan weleens met onze missie: bloeien en groeien. Dat zijn wel uitdagende situaties om in te sturen. Een manager die die balans goed weet te vinden tussen beiden is wat mij betreft goed bezig. Enerzijds keihard werken voor resultaat en anderzijds de bloei &amp; groei van zichzelf en het team in oog houden. Business en merk botsen dus weleens. Het is leuk als je de ene kant van de piramide (strategie) heel goed doet, maar als je er aan de andere kant (mens) niks van bakt mis je ook wat.”"
+   },
+   {
+    "t": "p",
+    "html": "Florys Groep werkt samen met Voorwaarts aan diverse projecten, waaronder merkstrategie, business strategie en leiderschap. Ook op het gebied van managen werden diverse trajecten opgelopen."
+   },
+   {
+    "t": "p",
+    "html": "Meer te weten komen over Florys Groep? Kijk op <a href=\"http://www.florysgroep.nl\">www.florysgroep.nl</a>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/interview-met-tjeerd-putters-van-florys-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Klaar voor een boost op de bouwsteen management in jouw eigen organisatie? Neem gerust contact op met Teus <a href=\"mailto:dick@voorwaarts.org\">(teus@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/organisatie\">werkgebied organisatie.</a>"
+   }
+  ],
+  "words": 1250,
+  "wix_slug": "interview-met-tjeerd-putters-van-florys-groep"
+ },
+ {
+  "slug": "innoveren-kun-je-leren",
+  "title": "Innoveren .. kun je leren!",
+  "author": "Dick de Krijger",
+  "summary": "In deze post willen we je in vijf minuten meenemen in de wereld van innovatie. En vooral: hoe innovatie ook voor jouw bedrijf kan gaan...",
+  "cover": "assets/blog/innoveren-kun-je-leren-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>In deze post willen we je in vijf minuten meenemen in de wereld van innovatie. En vooral: hoe innovatie ook voor jouw bedrijf kan gaan leven. Want dat innovatie ook voor jou belangrijk kan zijn weet je vast wel .. maar hoe pak je dat nou beet in de dagelijkse praktijk?</em>\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Wat is innovatie – en wat is het niet?</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Terug naar de basis, wat is innovatie eigenlijk? Volgens het woordenboek hebben we hier te maken met:\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<em>1) Invoering van iets nieuws 2) Nieuwigheid 3) Novum 4) Technische vernieuwing 5) Verandering 6) Vernieuwing</em>\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "Voor de vuist weg kun je dus wel stellen dat het werkgebied innovatie een breed spectrum behelst, maar dat de nadruk altijd meer ligt op ‘ontdekken’ dan op ‘oogsten’ op korte termijn. (Vandaar ook dat het vaak zo lastig is om er de juiste focus op te krijgen!). \n<br>"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;De nadruk ligt bij innovatie altijd meer op &#x27;ontdekken&#x27; dan op &#x27;oogsten&#x27; op korte termijn.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "We duiken verder in het begrip. Vanuit de innovatieprojecten die we begeleiden leren we nog een aantal typische eigenschappen van innovatie. Onder andere dat .. :"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Innovatie niet hetzelfde is als business strategie, want daar wordt een <em>bestaand</em> concept verbeterd en klaargemaakt voor toekomstige groei. Innovatie gaat per definitie over ‘nieuw’, hoewel dat niet altijd vanaf scratch hoeft te zijn. \n<br>",
+     "Innovatie niet alleen over nieuwe producten gaat. Denk bijvoorbeeld ook aan procesinnovaties, innovaties in marktbenadering of innovatie op het gebied van je verdienmodel. \n<br>",
+     "Innovatie ook niet persé het bedenken van een geweldig idee is en dat vervolgens maar zo hard als je kan gaan proberen, hoewel sommige ondernemers daar ontzettend in kunnen uitblinken. Innovatie gaat uit van een specifiek proces.\n<br>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Met het idee van ‘ontdekken’ en ‘oogsten’ in ons achterhoofd én de constatering dat innovatie en lopende business dus blijkbaar iets anders zijn komen we tot deze tweedeling:\n<br>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/innoveren-kun-je-leren-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 885
+   },
+   {
+    "t": "p",
+    "html": "<strong>Wat zijn de basisvoorwaarden voor innovatie?</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Nu we kort hebben gekeken naar wat innovatie kan zijn is het verleidelijk om gelijk te beginnen met de werkwijze, die hierna in ons innovatieframework wordt besproken."
+   },
+   {
+    "t": "p",
+    "html": "Dat kan, maar de kans op falen door geen aandacht te besteden aan de basisvoorwaarden die nodig zijn om je innovatie te laten floreren is dan hoog. We kijken dus eerst goed naar de condities, die we ‘blokkers’ en ‘versnellers’ noemen.\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "Een onmisbare versneller van innovatie is ‘leiderschap’. Het in lijn brengen van het innovatietraject met de algehele koers van de organisatie kan je traject vleugels geven, net zoals het ruim voldoende toekennen van tijd en middelen en bijvoorbeeld actief portfoliomanagement (wat doen we wel, wat doen we niet)."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;We kijken dus eerst goed naar de condities voor innovatie, die we ‘blokkers’ en ‘versnellers’ noemen.</em>"
+   },
+   {
+    "t": "p",
+    "html": "Dit zijn allemaal taken die horen bij sterk en goed leiderschap en je project kunnen boosten – en beschermen.\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "Een blokker kan zijn ‘structuur’: op een innovatietraject gelijk harde business-KPI’s (omzet, marge, marktaandeel, groeiratio’s) leggen gaat niet werken, je bent immers aan het ontdekken en er is vaak niet gelijk rendement. Dit vraagt zowel om een andere meetwijze wat betreft voortgang (immers, je kunt niet direct meten op omzet) als bijvoorbeeld een matchende beloningsstructuur."
+   },
+   {
+    "t": "p",
+    "html": "Moraal van het verhaal: leg je business-KPI’s niet klakkeloos over je innovatietrajecten, maar denk goed na over hoe je een innovatieproces qua structuur recht doet."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Op een innovatietraject gelijk harde business-KPI’s leggen gaat niet werken, je bent immers aan het ontdekken en er is vaak niet gelijk rendement.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Als laatste een versneller: ‘middelen’ en dan wel specifiek menselijke vaardigheden. Voor het doorlopen van een innovatietraject zijn mensen met andere vaardigheden benodigd dat voor het runnen van de daily business. Beheersing en begrip van innovatietools (design thinking, agile, prototyping, testing) maar ook procesbegeleiding en soft skills (omgaan met onzekerheid bijvoorbeeld) kunnen een project maken of breken."
+   },
+   {
+    "t": "p",
+    "html": "In onderstaande visual combineren we e.e.a.:"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/innoveren-kun-je-leren-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 822
+   },
+   {
+    "t": "p",
+    "html": "<strong>Hoe kun je dan innoveren?</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Ok, we hebben gezien wat innovatie is en wat de basisvoorwaarden zijn. Aan de slag! \n\n(Je kunt een gratis exemplaar van het Voorwaarts Innovatieframework zoals hieronder afgebeeld downloaden onderaan deze pagina)."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/innoveren-kun-je-leren-3.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 874
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Verkennen</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<em>Start met: nieuwe kans</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Werkwijze: zoeken naar klant-probleem fit, onderzoek &amp; strategievorming</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Resultaat: heldere uitdaging</em>\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "In de verkenningsfase ruiken we een kans, of zien we een uitdaging of probleem. In plaats van gelijk bovenop één innovatierichting te duiken doen we het tegenovergestelde. We ‘rekken het probleem op’, bekijken het van meerdere kanten, onderzoeken en ontdekken aangrenzende ideeën en mogelijkheden als mogelijke oplossing voor het probleem en ´koken dat weer in’."
+   },
+   {
+    "t": "p",
+    "html": "Het resultaat is een heldere uitdaging, we weten wat de verwachtingen zijn en dat de toekomstige klant of gebruiker in de basis inderdaad behoefte heeft aan onze innovatie.\n<br>"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Valideren</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<em>Start met: heldere uitdaging</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Werkwijze: valideren van probleem-oplossing fit, bedenken, valideren</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Resultaat: gevalideerd prototype</em>"
+   },
+   {
+    "t": "p",
+    "html": "Vanuit de heldere uitdaging uit de verkenningsfase gaan we de diepte in. Door middel van methodes als design thinking en prototyping worden mogelijke oplossingen uitgedacht, die ook direct worden vormgegeven. Het hoofddoel in deze fase is het vroegtijdig valideren van de oplossingsrichting, bijvoorbeeld door middel van klantpanels of de designdisciplines."
+   },
+   {
+    "t": "p",
+    "html": "De vraag ‘is deze innovatie een oplossing voor het klantprobleem?’ kan na deze fase met ‘ja’ worden beantwoord."
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Versnellen</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<em>Start met: gevalideerd prototype</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Werkwijze: bewijzen van product-markt fit, bouwen, verbeteren</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Resultaat: levensvatbare oplossing</em>"
+   },
+   {
+    "t": "p",
+    "html": "Met het gevalideerde prototype op zak (‘klant wil het’) gaan we versnellen, en naar een product-markt fit doorstoten. In die laatste fase wordt er dus ook een levensvatbare innovatie doorontwikkeld, die niet alleen het probleem van de klant of eindgebruiker oplost, maar dat ook op economisch rendabele manier kan doen – zodat jouw organisatie er uiteindelijk businesswise mee uit de voeten kan."
+   },
+   {
+    "t": "p",
+    "html": "In deze fase spelen testing en creatie van je MVP (daarover later meer) een grote rol.\n\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Resumé</strong>"
+   },
+   {
+    "t": "p",
+    "html": "´Proef´ je het verschil tussen een innovatietraject en ´gewone´ daily business? En lijkt het je wat om werkt te maken van een succesvolle innovatie binnen jouw bedrijf?"
+   },
+   {
+    "t": "p",
+    "html": "Wij helpen je graag verder door ofwel samen een innovatietraject te doorlopen of door je interne teams te trainen in de innovatiemethodieken. Vaak worden deze twee disciplines gecombineerd in onze trajecten. \n<br>"
+   },
+   {
+    "t": "p",
+    "html": "Je MT of directie vast enthousiast maken over innovatie? Deel dit artikel eens met ze, of download hieronder alvast gratis het Voorwaarts Innovatieframework!"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/innoveren-kun-je-leren-4.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Klaar voor een innovatietraject in jouw eigen organisatie? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(dick@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/strategie\">werkgebied strategie</a>."
+   }
+  ],
+  "words": 1041,
+  "wix_slug": "innoveren-kun-je-leren"
+ },
+ {
+  "slug": "theory-of-work-een-gezonde-visie-op-werk",
+  "title": "'Theory of work': een gezonde visie op werk en organisaties",
+  "author": "Dick de Krijger",
+  "summary": "Nog voordat we spreken over welke leidende principes onontbeerlijk zijn om gezond te groeien als organisatie is het belangrijk om nog een...",
+  "cover": "assets/blog/theory-of-work-een-gezonde-visie-op-werk-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Nog voordat we spreken over welke leidende principes onontbeerlijk zijn om gezond te groeien als organisatie is het belangrijk om nog een laag dieper te gaan. Niet zozeer hoe je de dingen aanpakt, maar waarom dat überhaupt de moeite waard zou zijn.</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Oftewel: wat is werk eigenlijk voor iets? Welk nut hebben organisaties nu echt? En wat maakt het al dan niet waardevol, of interessant om daar gezond mee om te gaan?</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Midden in het hart van de groeipiramide vind je daarom onze ‘theorie van werk’. Onze visie op wat werk wel is, en wat het niet is. Hoewel onze visie verre van (uit-)sluitend is geeft deze wel handvaten om verder na te denken over de rol van werk (en organisaties, de plek waar werk vaak plaatsvindt) in het leven van alledag. </em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Op basis van deze visie of diepste overtuiging kun je vervolgens ook gaan afleiden wat je al dan niet moet doen om organisaties op een gezonde manier te laten groeien!</em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/theory-of-work-een-gezonde-visie-op-werk-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 933
+   },
+   {
+    "t": "p",
+    "html": "<strong>Visie op werk</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Allereerst gaat onze theorie van werk (wederom) uit van een holistische zienswijze. Dit is de basis onder alle andere aanvullingen op onze theorie van werk. Werk is meer dan alleen een boterham verdienen. Als we werk en organisaties namelijk enkel reduceren tot de economische functie van waardecreatie (of het afgeleide resultaat daarvan: rendement) dan doen we in onze optiek de rol van werk tekort!"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Wat is werk eigenlijk voor iets? Welk nut hebben organisaties nu echt? En wat maakt het al dan niet waardevol, of interessant om daar gezond mee om te gaan?&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Waarom?"
+   },
+   {
+    "t": "p",
+    "html": "Omdat er naast de economische functie (hoewel erg belangrijk) ook andere vitale functies, zoals sociaal-culturele, maatschappelijke en zelfs spirituele functies te onderscheiden zijn."
+   },
+   {
+    "t": "p",
+    "html": "Hoewel in de laatste eeuwen zeker geëxperimenteerd is met diverse systemen (kapitalisme als uiterste van een economisch paradigma op werk en socialisme wellicht als uiterste van een maatschappelijk paradigma op werk en organisaties?) kunnen we nog niet stellen dat er een modus operandi gevonden is die recht doet aan de holistische visie op werk en organisaties die wij menen te zien als gezond."
+   },
+   {
+    "t": "p",
+    "html": "Hieronder leggen we in een kort drieluik uit waarom werk en organisaties volgens ons juist van grote waarde zijn op velerlei gebied – vandaar ook onze diepe drive om met ons ‘gezond groeien’-gedachtegoed en trajecten maximale impact te maken!"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/theory-of-work-een-gezonde-visie-op-werk-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 1043
+   },
+   {
+    "t": "p",
+    "html": "<strong>1) Gezond werk &amp; gezonde organisaties verbeteren de mens-mens relatie </strong>"
+   },
+   {
+    "t": "p",
+    "html": "Misschien niet het allereerste waar je aan denkt bij werk en organisaties, maar het vermogen om samen te werken en gezamenlijk te komen tot een prestatie is van groot belang op het groeps- en zelfbeeld van mensen. Hoe zou een wereld er uit zien waarin niks gemaakt hoefde te worden en iedereen á la zuigeling werd verwend totdat hij of zij oud was?"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Hoe zou een wereld er uit zien waarin niks gemaakt hoefde te worden en iedereen á la zuigeling werd verwend totdat hij of zij oud was?&quot;</em>\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "De diepgewortelde menselijke neiging om samen te creëren kan leiden tot veel moois. Je herkent vast het gevoel dat je met anderen deelt na een dag lang zwoegen op een project, en het uiteindelijk naar tevredenheid van jezelf en de klant opleveren. Je herkent dat werk en organisatie soms niet vanzelf gaan, maar het is de moeite om samen met anderen iets moois neer te zetten – dat geeft voldoening en richting in je leven!"
+   },
+   {
+    "t": "p",
+    "html": "Maar net zoals veel mooie dingen kan het ook vreselijk mis gaan. Want wat gebeurt er als je groeps- of mensbeeld alleen nog maar bepaald wordt door werk? Of als sommige mensen worden uitgesloten van kansen op gezond werk? Of dat kapitaal zo verdeeld is dat er voor sommigen een dusdanig zware kostenstructuur op hen drukt (in de zin van huur, alimentatie, schulden of hypotheek) dat de vrijheid ontbreekt om op het gebied van werk überhaupt zelfstandig keuzes te kunnen maken?"
+   },
+   {
+    "t": "p",
+    "html": "Dan ruïneert werk juist mensen en zijn organisaties niet de gezonde entiteiten die mensen verder helpen maar ze juist uitbuiten of kleineren.."
+   },
+   {
+    "t": "p",
+    "html": "Op het sociaal-culturele vlak kan werk dus gigantisch bijdragen aan gezonde groei van mens en maatschappij, maar ook ontzettend veel roet in het eten gooien. Organisaties kunnen in potentie plekken van leven, maar ook van ´doodsheid´ zijn."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Organisaties kunnen in potentie plekken van leven, maar ook van ´doodsheid´ zijn.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Steekwoorden: sociale rechtvaardigheid, gezonde cultuur.</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>2) Gezond werk &amp; gezonde organisaties verbeteren de mens-omgeving relatie</strong>"
+   },
+   {
+    "t": "p",
+    "html": "In onze visie zijn werk en organisaties een van de grootste mechanismen om de relatie tussen de mens(heid) en haar omgeving te verbeteren. Denk hierbij niet enkel aan het verminderen van uitstoot van broeikasgassen (veelal door industrialisatie) of het tegengaan van de ‘plastic soup’ (gevolg van massaproductie en consumentisme) maar misschien juist wel aan de positieve bijdrage die organisaties kunnen leveren aan het herstellen van ecologisch evenwicht."
+   },
+   {
+    "t": "p",
+    "html": "De term ecologisch evenwicht speelt hierin een belangrijke rol. Binnen de spelregels van onze aarde creatief en verantwoord tot gezamenlijke waardecreatie komen is daarbij key."
+   },
+   {
+    "t": "p",
+    "html": "En ja, het moge duidelijk zijn dat het huidige economische systeem en klimaat niet echt uitnodigt tot een minimum aanzet naar ecologische verantwoordelijkheid. Van businessopleidingen tot aan overheidstoezicht, bedrijven worden nog veelal gezien als ‘moneymakers’. En als zodanig worden ze noch op visie- als op beleidsvorming geconfronteerd met verantwoordelijk ten aanzien van bijv. vervuiling en verschraling van de aarde."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;De term ecologisch evenwicht speelt hierin een belangrijke rol. Binnen de spelregels van onze aarde creatief en verantwoord tot gezamenlijke waardecreatie komen is daarbij key.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Wij geloven dat voor langdurige gezonde groei een theorie van werk omarmt moet worden waarin dit anders ligt. Werk zou juist moeten bijdragen aan de verbetering van de mens-omgevingsrelatie. Wat zou het mooi zijn als juist daar waar mensen samenwerken om waarde te creëren dat niet ten koste gaat van de (in-)directe omgeving, maar dat er gebalanceerd wordt gegroeid – met ruimte en aandacht voor milieu, natuur en prestaties binnen de menselijke maat."
+   },
+   {
+    "t": "p",
+    "html": "<em>Steekwoorden: ecologisch evenwicht, gezond presteren.</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>3)Gezond werk &amp; gezonde organisaties verbeteren de mens-God (of ‘het hogere’) relatie</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Heb je ooit voor je werk wel eens iets gemaakt of moeten maken waarvan je achteraf dacht ‘dit doe ik nooit meer, ik schaam me er voor!’. Dergelijke gevoelens kunnen tot uiting komen als we werk reduceren tot zijn economische aspect, en geen of weinig aandacht hebben voor de connectie met zinvolle, betekenisvolle waardecreatie. En dan hebben we het zeker niet over een verschil tussen bijvoorbeeld productiewerk en denkwerk, maar veel eerder over het verschil tussen zinvol werk en ‘onzin-vol’ werk."
+   },
+   {
+    "t": "p",
+    "html": "Kun je met jouw werk bijdragen aan het hogere? Zie je het eindresultaat van jouw werk? Worden anderen er blij van? Zou je kunnen zeggen dat je met jouw werk invulling geeft aan een hoger doel in je leven?"
+   },
+   {
+    "t": "p",
+    "html": "Hoewel we inzien dat werk en organisaties verre van perfect zijn en - dat ook tot zekere hoogte zullen blijven - geloven we dat juist het verbeteren van de ‘mens-God’-relatie (of de mens met het hogere) bij echt gezond werk altijd meespeelt."
+   },
+   {
+    "t": "p",
+    "html": "Hoe die zingeving eruit ziet verschilt van mens tot mens, en kan van timmerman tot IT’er compleet anders uitpakken. Toch gaan we er vanuit dat er een bepaald ‘goddelijk’ aspect aan waardecreatie kleeft, waarmee de mens in staat is om ‘goede’ en ‘slechte’ waardecreatie op te tuigen."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Kun je met jouw werk bijdragen aan het hogere? Zie je het eindresultaat van jouw werk? Worden anderen er blij van? Zou je kunnen zeggen dat je met jouw werk invulling geeft aan een hoger doel in je leven? &quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Het negeren van deze dimensie werpt ons wederom terug op het economisch niveau (eendimensionaal) waar deze vraag simpelweg niet bestaat – en er dus ook geen ethische check is op creatie an sich! Daar wordt het ronduit gevaarlijk."
+   },
+   {
+    "t": "p",
+    "html": "<em>Steekwoorden: zinvolle waardecreatie, gezond opvallen.</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Voorwaarts met werk</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Werk als essentieel onderdeel zien van wie je kunt zijn als mens verbreedt de horizon en biedt zicht en mogelijkheden voor organisaties die willen investeren in deze holistische groei."
+   },
+   {
+    "t": "p",
+    "html": "Het vertrekpunt daarbij is het inzicht dat werk en organisaties niet enkel economische begrippen zijn, maar net zozeer sociaal-culturele, maatschappelijke en spirituele versnellers – dan wel blokkers!"
+   },
+   {
+    "t": "p",
+    "html": "Dat betekent een compleet andere kijk op de waarde van werk ten opzichte van het heersende paradigma, maar volgens ons eentje die absoluut de moeite waard is om te ontdekken en omarmen. Voor ons al met al reden te over om alle capaciteiten en creativiteit die we bezitten in te zetten om organisaties te helpen om gezond te groeien!\n<br>"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Werk als essentieel onderdeel zien van wie je kunt zijn als mens verbreedt de horizon.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Onze theory of work delen met je directie of MT? Download &#x27;em hieronder gratis en ga voor jouw organisatie vast eens aan de slag met ophalen welke rol werk (onuitgesproken) inneemt."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/theory-of-work-een-gezonde-visie-op-werk-3.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Wil je een stapje dieper gaan, en verder inzoomen op de rol en betekenis van werk voor jezelf en jouw organisatie? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(dick@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/strategie\">werkgebied strategie</a>.\n\n<br>"
+   }
+  ],
+  "words": 1481,
+  "wix_slug": "theory-of-work-een-gezonde-visie-op-werk-en-organisaties"
+ },
+ {
+  "slug": "marketing-om-trots-op-te-kunnen-zijn",
+  "title": "Marketing om trots op te kunnen zijn",
+  "author": "Dick de Krijger",
+  "summary": "Je zult in je omgeving ongetwijfeld veel voorbeelden kunnen aanwijzen van ontspoorde, irritante of ronduit on-ethische vormen van...",
+  "cover": "assets/blog/marketing-om-trots-op-te-kunnen-zijn-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Je zult in je omgeving ongetwijfeld veel voorbeelden kunnen aanwijzen van ontspoorde, irritante of ronduit on-ethische vormen van marketing. Reden om dit werkgebied te mijden? Volgens ons absoluut niet. </em>\n\n<em>In dit artikel nemen we je mee terug naar de basis van marketing en geven we handvaten waar je als principegedreven ondernemer en organisatie iets mee kunt: marketing om trots op te kunnen zijn! </em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/marketing-om-trots-op-te-kunnen-zijn-1.webp",
+    "alt": "",
+    "w": 1200,
+    "h": 675
+   },
+   {
+    "t": "p",
+    "html": "<strong>Marketing: waar komt de slechte naam vandaan?</strong>"
+   },
+   {
+    "t": "p",
+    "html": "De laatste decennia is er met de opkomst van steeds meer media, tools en digitale ontwikkelingen een ware marketingverloedering gaande. Waar meer mogelijk is op marketinggebied en marktontsluiting liggen namelijk continue verleidingen op de loer:"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "minder focus op de daadwerkelijke kwaliteit van het product (aanbod)",
+     "minder focus op de echte klantbehoefte (markt)",
+     "minder focus op het idee of dit aanbod wel de moeite waard is om uberhaupt te vermarkten (principes)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Marketing wordt zo ingezet om te sjoemelen met kwaliteit, klantbegrip of principes en gaat in veel hoofden (ook van menig marketeer) enkel over &#x27;promotie&#x27;."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Marketing wordt zo ingezet om te sjoemelen met kwaliteit, klantbegrip of principes en gaat in veel hoofden (ook van menig marketeer) enkel over &#x27;promotie&#x27;.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Terug naar de basis: wat zou marketing wél moeten zijn?</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Laten we eens terug naar de basis gaan. Wat is marketing eigenlijk?"
+   },
+   {
+    "t": "p",
+    "html": "Als we alle marketingtheorie en inzichten binnen het werkgebied inkoken komen we uiteindelijk op drie belangrijke basisingrediënten: product, promotion en people."
+   },
+   {
+    "t": "p",
+    "html": "Echte marketing gaat dus over de juiste boodschap, op de juiste plaats en tijd bij de juiste mensen bezorgen."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/marketing-om-trots-op-te-kunnen-zijn-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "In de basis dus eigenlijk een hele dienstbare taak die zowel ten goede komt aan de verkopende onderneming (afzet) als de klant (voorzien in behoefte)! \n<br>"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Echte marketing gaat over de juiste boodschap, op de juiste plaats en tijd bij de juiste mensen bezorgen.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Marketinginstrumenten</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Voor het connecten van vraag en aanbod op deze manier heeft het marketing werkveld een veelvoud aan instrumenten beschikbaar. Ken je de marketing-P&#x27;s nog van school? Herinner je je dat die inderdaad veel breder waren dan alleen de P van Promotie?"
+   },
+   {
+    "t": "p",
+    "html": "Binnen het Voorwaarts Marketing Strategy Canvas herkennen we 9 P&#x27;s als marketinginstrumenten, rondom de 3 P&#x27;s van het basisframework (product, promotion, people):"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/marketing-om-trots-op-te-kunnen-zijn-3.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 1470
+   },
+   {
+    "t": "p",
+    "html": "Dus naast het feit dat echte marketing draait om gezonde principes is het voor het designen en uitvoeren van een serieuze marketingstrategie ook van groot belang om vaardig te zijn in het herkennen en kunnen toepassen van de diverse marketingdisciplines!"
+   },
+   {
+    "t": "p",
+    "html": "Ook het bepalen van de ideale marketingmix om van jouw &#x27;marketingpijn&#x27; naar je &#x27;marketingfijn&#x27; te komen is een belangrijke taak om effectiviteit te garanderen. Focus aanbrengen is daarbij essentieel, zeker gezien de hoeveelheid marketinginstrumenten die de marketeer anno nu ter beschikking staan."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Focus aanbrengen is essentieel, zeker gezien de hoeveelheid marketinginstrumenten die de marketeer anno nu ter beschikking staan.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Hoe vaardig ben je als marketeer bijvoorbeeld in het bepalen van de beste prijs voor je product? Of in het beheren van de diverse klantfases, en daarbij behorende content? In hoeverre ben je bezig met echte klantbehoeftes, en hoe vaardig ben je in het in kaart brengen van marktpotentieel?"
+   },
+   {
+    "t": "p",
+    "html": "Ben je in staat om de P&#x27;s ook op elkaar af te stemmen, en maximale synergie in je marketingstrategie mogelijk te maken?\n\nWellicht niet de eerste skills waar je aan denkt bij marketing, maar onmisbaar als je echte, gezonde impact wilt maken - en niet wilt blijven hangen in de neerwaartse spiraal van &#x27;slechte&#x27; marketing die je vaak om je heen ziet gebeuren."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Ontwikkeling Voorwaarts Marketing Strategy Canvas</strong>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/marketing-om-trots-op-te-kunnen-zijn-4.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 745
+   },
+   {
+    "t": "p",
+    "html": "Degenen die ons al wat langer volgen weten het: theorie en visie is leuk, het hands-on en hoog visueel maken voor toepassing binnen MKB vinden we nog leuker. \n\nDe laatste tijd hebben we daarom werk gemaakt van de doorontwikkeling van het <strong>Voorwaarts Marketing Strategy Canvas</strong>, een tool (in 2 delen) die ondernemers, marketeers en leidinggevenden helpt om op een frisse, misschien wel nieuwe manier naar marketing te kijken. \n\nWaar gezonde principes én excellente vaardigheden hand in hand gaan - en dat geldt zeker ook op marketinggebied - kunnen mooie dingen gebeuren."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Waar gezonde principes én excellente vaardigheden hand in hand gaan - en dat geldt zeker ook op marketinggebied - kunnen mooie dingen gebeuren.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "De tool is gratis te downloaden en ideaal om met je directie, MT of marketingteam vast mee aan de slag te gaan."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/marketing-om-trots-op-te-kunnen-zijn-5.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "Wil je een stapje dieper gaan, en ontdekken wat principegedreven, krachtige marketing anno nu voor jouw organisatie kan betekenen? Neem gerust contact op met Dick <a href=\"mailto:dick@voorwaarts.org\">(dick@voorwaarts.org</a> / 0184-764064), verantwoordelijk voor <a href=\"https://www.voorwaarts.org/strategie\">werkgebied strategie</a>.\n\n<br>"
+   }
+  ],
+  "words": 741,
+  "wix_slug": "marketing-om-trots-op-te-kunnen-zijn"
+ },
+ {
+  "slug": "interview-met-rijk-van-ommeren-van-rijk",
+  "title": "Interview met: Rijk van Ommeren van Rijk Advies",
+  "author": "Dick de Krijger",
+  "summary": "Rijk van Ommeren is interim bestuurder in het primair onderwijs. Hij omschrijft zichzelf als een man met een gezonde nieuwsgierigheid en...",
+  "cover": "assets/blog/interview-met-rijk-van-ommeren-van-rijk-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Rijk van Ommeren is interim bestuurder in het primair onderwijs. Hij omschrijft zichzelf als een man met een gezonde nieuwsgierigheid en grote verbeeldingskracht. We interviewden hem rondom onze bouwsteen inspiratie.</em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/interview-met-rijk-van-ommeren-van-rijk-1.webp",
+    "alt": "",
+    "w": 430,
+    "h": 423
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Waar denk jij aan bij inspiratie? En hoe raakt het jouw werk als bestuurder?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<strong>&quot;</strong>Hele open vraag… het eerste wat boven komt is dat dit gaat over de interactie, over het mens zijn. Aandacht hebben voor elkaar en voor jezelf. Ten diepste gaat dit over drijfveren. Dat kan dan heel veel zijn en dat maakt inspiratie een heel breed begrip. Want wat jou inspireert kan mij tegenstaan."
+   },
+   {
+    "t": "p",
+    "html": "In mijn rol als bestuurder speelt inspiratie en anderen inspireren een hele belangrijke rol. Het is geen thema dat heel meetbaar is. Ik geloof wel dat het essentieel is voor het functioneren van de organisatie als geheel. In de kern heeft het alles met mensgerichtheid te maken."
+   },
+   {
+    "t": "p",
+    "html": "Inspiratie is een groot en diep thema. Voor organisatieontwikkeling is het wat mij betreft essentieel. Het hoe - hoe zorg je voor inspiratie - is ingewikkeld. Het vraagt bewust open te staan voor iets waarvan je niet precies weet wat het is. Dat voelt zweverig en eng.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Op welke manier laat jij je als leider inspireren? Hoe borg jij dat je geregeld geïnspireerd wordt?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Ik ben continue op zoek naar voorbeelden. Van gedrag, dat verassend is. En hoe dat zou kunnen werken als ik daar zelf iets mee doe. Daarbij zijn er een aantal figuren, die ik regelmatig volg. Tegelijk heb ik de laatste jaren ontdekt dat het verder gaat dan alleen de voorbeelden. Dan wordt inspiratie een kunstje."
+   },
+   {
+    "t": "q",
+    "html": "&quot;Zelf een inspirator zijn, dat vraagt vertragen. Even stilstaan. Je heel bewust worden dat wat je ziet bij anderen niet te kopiëren is. &quot;"
+   },
+   {
+    "t": "p",
+    "html": "Zelf een inspirator zijn, dat vraagt vertragen. Even stilstaan. Je heel bewust worden dat wat je ziet bij anderen niet te kopiëren is. Maar je af te vragen: ‘waar raakt het mijn waarden en hoe kan ik daar in handelen met dit nieuwe inzcht?’ Dat tot je laten komen. Voordat je het uitdeelt moet je het verinnerlijken. Nogmaals inspiratie gaat voor mij echt over met wie jezelf bent en daar oké mee zijn. Wat mij ook inspireert is het effect zien van je gedrag. Dat inspireert om weer verder te zien.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Inspiratie begint volgens ons met bezinning. Op welke manier sta jij stil? </strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Vooral van tijd tot tijd wat dieper bezinnen. Dus daar meer ruimte voor nemen. Maar dat kan haast niet naast de dagelijkse momenten van even stil worden. Bijv. aan tafel even de dag doornemen met het gezin. Dat zijn van die momenten die doen er wel degelijk toe doen!&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Hoe zorg jij voor geïnspireerde medewerkers? Hoe manage je inspiratie en kan dat?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Ja en nee. Als je leiders hebt die weinig hebben met inspiratie, dan kan je de inspiratie er wel uit proberen te managen... Targets stelen, product doelstellingen, of in het onderwijs: de verantwoordingslast. Laat leerkrachten tien verslagen schrijven, dan manage je de inspiratie er wel uit. Inspiratie gaat misschien veel meer over leiderschap. Het: ‘start with the why!’. Je afvragen: wat zijn gezonde patronen, volgordes en principes. Het mooie is: die kun je vaak wel organiseren."
+   },
+   {
+    "t": "q",
+    "html": "&quot;Inspiratie heeft ook met omgeving te maken. Een omgeving die je inspireert. Iets ervaren van inspiratie in de omgeving waar je bent.&quot;"
+   },
+   {
+    "t": "p",
+    "html": "Inspiratie heeft ook met omgeving te maken. Een omgeving die je inspireert. Iets ervaren van inspiratie in de omgeving waar je bent. Wat zijn routines en gedragspatronen die daar aan bijdragen? Dat kan simpel zijn: bijvoorbeeld even een kop koffie drinken en vragen hoe het met iemand gaat. Geen diepe inspiratie, maar wel een omgeving die inspireert.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Als Voorwaarts hebben we een traject begeleidt bij één van de scholen waar van je bestuurder bent. Op welke manier speelde bezinning een rol in het traject?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Enorm. In ieder geval bij mezelf. Het was en is een pittig en ingewikkeld proces. Waarop meerdere momenten van verschillende groepen een appél om mij gedaan werd. Er niet direct in springen is de kunst. Zeggen: ik kom morgen terug. Dat is vertragen inbouwen. Even een nachtje over slapen. Even de tijd nemen om te beschouwen en na te denken helpt en dan sta je er toch weer anders is."
+   },
+   {
+    "t": "p",
+    "html": "Vertragen heeft te maken met recht willen doen aan alles wat zich aandient. En daarbij erkenning geven dat alle facetten er mogen zijn. Dat betekent dat je in dit traject niet direct een stappenplan kunt maken. Elke stap is een spannende en na die stap volgt de volgende.&quot;"
+   },
+   {
+    "t": "p",
+    "html": "&quot;Wat ik dus echt meeneem is het luisteren en kijken. Zicht krijgen op de interactiepatronen. En dan gaan vragen: is dit hoe je wilt werken? Als je dit blijft doen, dan krijg je… Wil je dat? Daar komen interactie en inspiratie samen. Bij het bevragen van de patronen. Maar die liggen beide ook beiden weer op een andere laag."
+   },
+   {
+    "t": "q",
+    "html": "&quot;Wat ik dus echt meeneem is het luisteren en kijken. Zicht krijgen op de interactiepatronen. En dan gaan vragen: is dit hoe je wilt werken?&quot;"
+   },
+   {
+    "t": "p",
+    "html": "In het zichtbaar maken van de patronen, laat je iets van je eigen waarden zien. Waardoor er ruimte komt voor inspiratie. Uiteraard, als bestuurder vind ik er iets van en kan er direct een oordeel aanhangen. Echter dan is de vraag of je iets gaat bereiken. Ik wil mijn oordeel uitstellen en vanuit het uitstellen andere perspectieven aanbrengen."
+   },
+   {
+    "t": "p",
+    "html": "Dan ga je dus inspireren door het aan brengen van andere perspectieven. En die kies ik dan wel zelf uit… Welke mooie beelden, ideeën en kansen gaat het dan om. Dus soms ook wel weer een beetje positief manipuleren en dat is dan weer strategie.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Op welke manier is er beweging gekomen in het team? </strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Er was ontzettend veel beweging, alleen was die beweging juist niet zo wenselijk en ongecontroleerd. Door de interventies is de beweging geremd of in ieder geval gekaderd. Zo ontstond er ruimte voor andere bewegingen. Bijvoorbeeld op individueel niveau zijn er andere grote stappen gezet. Tegelijkertijd, we zitten er nog middenin. In dat proces is bewust worden belangrijk geweest. Ruimte maken voor wat nog niet zichtbaar is."
+   },
+   {
+    "t": "p",
+    "html": "Vertragen, verdragen en uithouden. De grote opgave voor mij als bestuurder: kan ik het vertragen ook verdragen? Dat vraagt wat van de bestuurder, de rust bewaren. Tegelijk komt er dan wel druk en wordt er een appél gedaan om eerder concreter en doelgerichter te zijn.&quot;"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Welke rol mag inspiratie/passie spelen in je overall strategie?</strong>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "&quot;Als er geen inspiratie is dan heb je geen duurzame werkende strategie. Dan is deze zielloos. Dus strategie kan niet zonder inspiratie!&quot;"
+   },
+   {
+    "t": "p",
+    "html": "Voorwaarts begeleidde Rijk Advies met een ontwikkeltraject op het gebied van interactie en inspiratie. Meer weten over Rijk van Ommeren? Check www.rijkadvies.nl"
+   },
+   {
+    "t": "p",
+    "html": "Geïnspireerd geraakt? Neem gerust contact op voor een scan, deepdive of adviestraject via 0184-764064 of <a href=\"mailto:gezondgroeien@voorwaarts.org\">gezondgroeien@voorwaarts.org.</a>"
+   }
+  ],
+  "words": 1129,
+  "wix_slug": "interview-met-rijk-van-ommeren-van-rijk-advies"
+ },
+ {
+  "slug": "de-mens-bepaalt-toch",
+  "title": "De mens bepaalt. Toch?",
+  "author": "Marco Heijstek",
+  "summary": "Laatst hadden we binnen Voorwaarts een leuke discussie. Ik deponeerde de stelling, de mens-kant van hele de groeipiramide is de...",
+  "cover": "assets/blog/de-mens-bepaalt-toch-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Laatst hadden we binnen Voorwaarts een leuke discussie. Ik deponeerde de stelling, de mens-kant van hele de groeipiramide is de belangrijkste. De mens bedenkt de strategie en heeft deze uit te voeren. Machines zijn te controleren, mensen moet je managen. Genoeg redenen om mijn stelling te verdedigen. Je raad het al: mijn kompanen waren het er niet mee eens. Zonder strategie kun je niks met je mensen en als je niet weet wat managen is dan, kom je niet ver met je medewerkers. </em>"
+   },
+   {
+    "t": "p",
+    "html": "Toch blijft de mens – de zachte kant – van ondernemen wat mij betreft vaak onderbelicht. Ik snap het wel. Cijfers, omzet en marge zijn veel zichtbaarder. Net als een effectieve structuur en scherp zicht op je processen. Maar toch…  op papier is alles duidelijk en klopt elk proces. In de praktijk blijkt maar al te vaak het tegenovergestelde. Hoe kan dat?"
+   },
+   {
+    "t": "p",
+    "html": "Mijn overtuiging: omdat we met mensen te maken hebben en dat wat er tussen mensen gebeurt. Binnen de groeipiramide-sectie ‘mens’ onderscheiden we niet voor niets drie gebieden: leiderschap, interactie (samenwerken) en inspiratie. Ze vormen de top van de piramide en overlappen strategie en organisatie."
+   },
+   {
+    "t": "p",
+    "html": "<em>Mens-ik dynamiek</em>\nLeiderschap vraagt zelfinzicht. Wat maakt wat je doet logisch? Een leider die zichzelf niet kan leiden, heeft niets te zoeken in een leiderschapspositie. Zijn onvermogen wordt dat los gelaten op zijn medewerkers, met alle gevolgen van dien. Kortom: leiders, ken uzelf! Weet wat je drijft, wat je persoonlijke pijnpunten zijn en waar je uit de bocht vliegt."
+   },
+   {
+    "t": "p",
+    "html": "Als bouwsteen binnen de groeipiramide gaat dit veel over: mens – ik. Wie ben je, waarom doe je wat je doet en hoe handel je dan als leider?"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Als bouwsteen binnen de groeipiramide gaat dit veel over: mens – ik. Wie ben je, waarom doe je wat je doet en hoe handel je dan als leider?&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<em>Mens-mens dynamiek</em>\nInteractie gaat over het ‘tussen’, over patronen, over cultuur. De dynamiek: mens – mens. Alles wat er tussen mensen gebeurt, zonder dat dit direct te vangen is in processen of iets dergelijks. Het vraagt goed kijken, luisteren en voelen. Wat gebeurt hier precies, welke patronen spelen er hier? Wat zegt de één en hoe reageert de ander? Waarom is dat logisch en waarom niet?"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Interactie gaat over het ‘tussen’, over patronen, over cultuur. De dynamiek: mens – mens.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Het ‘tussen’, gaat ook over conflicten en grenzen. Hoe wordt daarmee gedeald, of worden ze juist gemeden? Absoluut geen 1,2,3-stappenplan. Van dat doe je zo en zo, of daar laten we dit managementmodel op los. Los van het feit dat een model vaker een bevestiging is van het onproductieve patroon, vraagt interventie op interactie een bredere aanpak. Die vaak te vinden zijn binnen de bouwstenen strategie en organisatie."
+   },
+   {
+    "t": "p",
+    "html": "<em>Mens – God of ‘het hogere’ dynamiek</em>\n Verlangen naar een zinvol leven, de wens van ieder mens. Inspiratie is daarmee een belangrijke bouwsteen in de groeipiramide. In de kern betekent het: <em>toestand dat je creatief nadenkt en weet hoe je iets goed moet doen. </em>"
+   },
+   {
+    "t": "p",
+    "html": "Voor ons begint inspiratie met stilstaan. Zonder stilte geen vooruitgang. Stilstaan om bewustwording te creëren. Waar staan we als bedrijf, als individu. Klopt het nog wat we doen? Wat weten we niet? Wat valt er nog werkelijk te doen? Welke plek mag God en de ander in mijn leven hebben? Concreet gaat dit over mens – God of het hogere."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Klopt het nog wat we doen? Wat weten we niet? Wat valt er nog werkelijk te doen? Welke plek mag God en de ander in mijn leven hebben? Concreet gaat dit over mens – God of het hogere.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Je kunt ook spreken over: wat maakt jouw bestaan zinvol? Op welke manier maken we werkelijk impact als mens en als onderneming. Niet alleen in een mooie marge, maar in de levens van onze medewerkers, klanten, omgeving en de schepping? Stil staan: kijken, luisteren en voelen. Om geïnspireerd te worden, bewust te zijn en een nieuwe beweging in te zetten. Klinkt wat vaag en zweverig. Misschien is dat het ook wel… inspiratie is ook niet iets wat je zomaar vastpakt. Het gebeurt."
+   },
+   {
+    "t": "p",
+    "html": "Samengevat bestaat de bouwsteen mens over drie dynamieken: mens – ik, mens – mens en mens – God, roeping, het hogere zo je wil. In alle managementboeken en -modellen blijft voor mij de mens – de zachte kant – van ondernemen vaak onderbelicht. Ik snap het niet. Er namelijk zoveel meer winst te behalen!"
+   },
+   {
+    "t": "p",
+    "html": "Geïnspireerd geraakt? Neem gerust contact op voor een scan, deepdive of adviestraject via 0184-764064 of <a href=\"mailto:gezondgroeien@voorwaarts.org\">gezondgroeien@voorwaarts.org.</a> \n<br>"
+   }
+  ],
+  "words": 746,
+  "wix_slug": "de-mens-bepaalt-toch"
+ },
+ {
+  "slug": "how-brands-grow-what-entrepeneurs-don-t",
+  "title": "How brands grow (what entrepeneurs don't know)",
+  "author": "Dick de Krijger",
+  "summary": "Over merkstrategie is misschien wel meer geschreven dan over alle andere bouwstenen binnen de groeipiramide. En dat is niet zo gek ook....",
+  "cover": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-cover.webp",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "<em>Over merkstrategie is misschien wel meer geschreven dan over alle andere bouwstenen binnen de groeipiramide. En dat is niet zo gek ook. Ergens blijft het een lastig beet te pakken onderwerp, omdat het deels over business maar ook grotendeels over de menselijke beleving van merken gaat. Wanneer is een merk nu een waardevolle asset voor je onderneming? In dit artikel geven we je enkele handvaten. Let op! Ze zijn anders dan je tot nog toe hebt gehoord .. </em>\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>De kunst van positioneren</strong>\nMisschien heb je in ons boek &#x27;Groeipiramide&#x27; of in één van de andere artikelen op de Voorwaarts Academy al e.e.a. gelezen over merken en merkstrategie. Of wellicht ben je bekend met de theorie van ´merkpersoonlijkheid´, die veelvuldig wordt toegepast in de merksector."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Wanneer is een merk nu een waardevolle asset voor je onderneming? In dit artikel geven we je enkele handvaten. Let op! Ze zijn anders dan je tot nog toe hebt </em>\n<em>gehoord ..&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "Vergelijk een merk met een persoon: het organisatie-DNA is gelijk met het menselijk hart. Hier huizen de diepste gevoelens en drijfveren, die echter niet direct waarneembaar zijn zonder een bijpassende visuele en verbale identiteit. In merkstrategie noemen we dit een passende positionering: het duidelijk maken van de merkkern door middel van brandstories, design, kleuren, typografie, fotografie, video etc."
+   },
+   {
+    "t": "p",
+    "html": "Ook hier gaat de vergelijking met een persoon op, die door middel van spraak, fysieke aanwezigheid en bijvoorbeeld verhalen zijn verlangens en drijfveren weet te vertalen naar een context met bijvoorbeeld familie, vrienden en collega&#x27;s. \n\nHet idee van veel merkbureaus is dat als de vertaling van kern (hart) naar uitingen (context) goed lukt een sterk merk opgebouwd kan worden. Immers, potentiële klanten kunnen zich dan maximaal verbinden aan het merk op emotioneel niveau, waardoor op het moment van koop de opgebouwde merkvoorkeur de doorslag gaat geven."
+   },
+   {
+    "t": "p",
+    "html": "Los van de vraag hoe goed meetbaar dit &#x27;oude&#x27; model is, blijkt het in de praktijk vaak simpelweg niet passend bij de business-uitdaging of -opportunity die er ligt. Voor Coca-Cola werkt de merkstrategie wellicht, maar voor MKB-ers in de regio of ondernemers in branches waarin de lifetimevalue van één klant beperkt blijft tot één aankoop is het - zoals je begrijpt - een compleet ander verhaal .."
+   },
+   {
+    "t": "p",
+    "html": "<strong>Positioneren 2.0</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Resumé, wij verschillen op drie belangrijke punten van inzicht met de meeste merkbureaus: a) merkstrategie staat nooit op zichzelf , b) er is (veel) meer dan één manier van positioneren beschikbaar en c) merkstrategie moet altijd direct bijdragen aan de business.\n<br>"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Wij verschillen op drie belangrijke punten van inzicht met de meeste merkbureaus: a) merkstrategie staat nooit op zichzelf , b) er is (veel) meer dan één manier van positioneren beschikbaar en c) merkstrategie moet altijd direct bijdragen aan de business.&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "In dit artikel zoomen we in op de laatste twee (positionering en businessvalue van het merk), samen te vatten in: het positioneringsproces. Het kiezen van de passende vertaling van kern naar uitingen door middel van een visuele en verbale identiteit kan namelijk op een heel aantal manieren gebeuren. \n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Start vanuit de pijn</strong>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-1.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<em>Welk businessprobleem ga je oplossen met je merkstrategie?</em>\n<br>"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "<strong>Niet uniek</strong>\nHebben we eigenlijk niet echt een uniek profiel als onderneming? Geen uniek product?\n<br>",
+     "<strong>Niet relevant</strong>\nZijn we &#x27;van nature&#x27; hoog relevant door positie dan wel product? Nieuwswaarde?\n<br>",
+     "<strong>Niet zichtbaar</strong>\nKijken opdrachtgevers ons over het hoofd omdat we op een totaal ander level zitten?\n<br>",
+     "<strong>Niet geloofwaardig</strong>\nOndervinden we hinder van het feit dat mensen niet geloven welke drijfveren we hebben?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Valt het je ook op dat dit allemaal keiharde business-uitdagingen zijn? Voel je aan dat de waarde van een merk samenhangt met de oplossingswaarde die het merk kan bieden? En dat dan lang niet altijd (bijna nooit?) alleen maar merkvoorkeur is?"
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Valt het je ook op dat dit allemaal keiharde business-uitdagingen zijn? Voel je aan dat de waarde van een merk samenhangt met de oplossingswaarde die het merk kan bieden? En dat dan lang niet altijd (bijna nooit?) alleen maar merkvoorkeur is?&quot;</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>4 basis strategiën voor merkpositionering</strong>"
+   },
+   {
+    "t": "p",
+    "html": "We zoomen kort in op vier varianten, die allemaal een andere &#x27;pijn&#x27; behandelen. Waarom is het belangrijk om daar zicht op te hebben? Zonder scherpe analyse van wat de merkstrategie daadwerkelijk voor de business moet gaan betekenen ben je eigenlijk niet meer bezig met een sterk merk neerzetten, maar &#x27;alleen maar&#x27; met communicatie en design."
+   },
+   {
+    "t": "q",
+    "html": "<em>&quot;Zonder scherpe analyse van wat de merkstrategie daadwerkelijk voor de business moet gaan betekenen ben je eigenlijk niet meer bezig met een sterk merk neerzetten, maar &#x27;alleen maar&#x27; met communicatie en design.&quot;</em>"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<em>4 basis strategiën voor merkpositionering</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Positioneringsstrategie 1: creatief concept</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Bij conceptbranding ga je er vanuit dat je juist <em>niet </em>rechtstreeks vanuit de diepste merkkern positioneert, omdat die kern niet zo uniek is als je misschien zou willen."
+   },
+   {
+    "t": "p",
+    "html": "Dat is niets om je voor te schamen, maar wees er realistisch in. Anders zit je zo opgescheept met een positionering die totaal niet past, en pijn gaat doen in je marketing en cultuur.\n\nMet een OMU (onderscheidende merkuiting) ben je vrij om creatieve concepten te verkennen die misschien wel op het lijf geschreven zijn voor jouw club, en je onvermogen om persé uniek te zijn buiten spel zetten."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-3.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<em>Voorbeeld conceptbranding: FLOX</em>\n<br>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Positioneringsstrategie 2: hyperniche</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Ben je als merk of organisatie niet in staat om een leidende rol in heel de branche te pakken, maar ligt er wel een kans in een niche? Overweeg dan om een hyperfocus aan te brengen in die niche, en daar de allerbeste te worden - inclusief een consistente branding die daar op aan sluit."
+   },
+   {
+    "t": "p",
+    "html": "Gebruik nichemarketing als je relevantie op de tocht staat, en breng scherpte aan met een hyperniche branding. Voor veel consumenten geldt nog steeds dat ´kopen bij de specialist´ een doorslaggevend verkoopargument kan zijn."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-4.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<em>Voorbeeld nichebranding: Tuinhout.nl</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Positioneringsstrategie 3: spiegelen</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Wordt jouw business over het hoofd gezien door klanten omdat je op een heel ander level bezig bent? Denk er dan over na om &#x27;spiegelen&#x27; als merkstrategie in te zetten."
+   },
+   {
+    "t": "p",
+    "html": "Spiegelen is volledig gericht op klantidentificatie, en kan slim worden ingezet bij bijv. nieuwe marketentries of productlanceringen. (Hoe je je merkportfolio daarbij goed bij elkaar houdt behandelen we in een latere post.)\n\nWil je een super high-end doelgroep bereiken en zit je nog met een &#x27;alles-voor-iedereen&#x27; positinering? Dan weet je nu wat te doen."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-5.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<em>Voorbeeld spiegelen als merkstrategie: iQonic</em>"
+   },
+   {
+    "t": "p",
+    "html": "<strong>Positioneringsstrategie 4: identiteitsmarketing</strong>"
+   },
+   {
+    "t": "p",
+    "html": "Wanneer werkt direct uit het hart positioneren dan wel? Dat is in het geval dat juist geloofwaardigheid het businessprobleem is! \n\nDus ben je een missiegedreven organisatie zoals een non-profit, social enterprise of &#x27;gewoon&#x27; een toko met karakter, schroom dan niet om heel goed duidelijk te maken dat het je niet (alleen) om de economische upsides van de business gaat, maar juist om de maatschappelijke of sociale benefits! Maak het vervolgens natuurlijk wel waar in alles wat je doet."
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/how-brands-grow-what-entrepeneurs-don-t-6.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 788
+   },
+   {
+    "t": "p",
+    "html": "<em>Voorbeeld identiteitsmarketing als merkstrategie: Deelcafé De Buurman</em>"
+   },
+   {
+    "t": "p",
+    "html": "Heb jij een merkstrategie die verder komt dan communicatie of design, en echt een businessuitdaging oplost?"
+   },
+   {
+    "t": "p",
+    "html": "Download hieronder de mini-gids &#x27;<strong>4 basis strategiën voor merkpositionering</strong>&#x27; en bespreek de inhoud vast eens met je MT of directie. Hoe zijn jullie gepositioneerd? Werk aan de winkel of dik in orde?\n\nGeïnspireerd geraakt? Neem gerust contact op voor een scan, deepdive of adviestraject via 0184-764064 of <a href=\"mailto:gezondgroeien@voorwaarts.org\">gezondgroeien@voorwaarts.org.</a> \n<br>"
+   }
+  ],
+  "words": 1192,
+  "wix_slug": "how-brands-grow-what-entrepeneurs-don-t-know"
+ },
+ {
+  "slug": "nieuw-boek-groeipiramide",
+  "title": "Nieuw boek! Groeipiramide©",
+  "author": "Dick de Krijger",
+  "summary": "Vandaag een bijzondere dag voor voorwaarts.org, de lancering van ons tweede boek! In © hebben we onze visie op...",
+  "cover": "assets/blog/nieuw-boek-groeipiramide-cover.jpg",
+  "blocks": [
+   {
+    "t": "p",
+    "html": "Vandaag een bijzondere dag voor <a href=\"https://www.linkedin.com/company/voorwaarts-org/\">voorwaarts.org</a>, de lancering van ons tweede boek!"
+   },
+   {
+    "t": "video",
+    "src": "assets/blog/nieuw-boek-groeipiramide-v1.mp4",
+    "poster": "assets/blog/nieuw-boek-groeipiramide-v1.jpg"
+   },
+   {
+    "t": "p",
+    "html": "In 𝐆𝐫𝐨𝐞𝐢𝐩𝐢𝐫𝐚𝐦𝐢𝐝𝐞© hebben we onze visie op gezonde bedrijfsgroei nog verder verdiept en onze methodiek verfijnd."
+   },
+   {
+    "t": "p",
+    "html": "- Sterk principegedreven, vanuit het hart"
+   },
+   {
+    "t": "p",
+    "html": "- Oog voor strategie, mens én organisatie"
+   },
+   {
+    "t": "p",
+    "html": "- Duurzame bedrijfsgroei met meervoudig resultaat"
+   },
+   {
+    "t": "p",
+    "html": "Dank aan alle betrokken ondernemers voor de 10 diepte-interviews!"
+   },
+   {
+    "t": "p",
+    "html": "<a href=\"https://www.linkedin.com/in/ACoAAAMi89UBbXBw-MVe76tAP3IW6NeRdhQ8jns\">Pieter-Jan Bos</a> (<a href=\"https://www.linkedin.com/company/nubuiten/\">NuBuiten B.V. - &quot;Buitengewoon Genieten&quot;​</a>), <a href=\"https://www.linkedin.com/in/ACoAABJGB-IBM79c47wjdMlpdey2ug9AmEGHsRc\">Anton Teeuw</a> (<a href=\"https://www.linkedin.com/company/planq/\">PLANQ</a>), <a href=\"https://www.linkedin.com/in/ACoAAAI6AxgBhzqLqiKDDGEwMldiRpQVaVl6iO8\">Corné Verboom</a> (<a href=\"https://www.linkedin.com/company/flox-veenendaal/\">Flox werkt</a>), <a href=\"https://www.linkedin.com/in/ACoAAB5fxJ4BjnlqVsTjf_3FWYJIfF8gg9YMxf8\">Gerit Wemmers</a> (<a href=\"https://www.linkedin.com/company/beschutt/\">Beschutt</a>), <a href=\"https://www.linkedin.com/in/ACoAAALgMDwBXmQugZGL8D5ghwq2bVSruvHZN2M\">Tjeerd Putters</a> (<a href=\"https://www.linkedin.com/company/florys-groep/\">Florys Groep</a>), <a href=\"https://www.linkedin.com/in/ACoAABxmMOsB2760gyWRyj_zttUvbNZavYGUFdU\">Hans Euser</a> (@ICPnederland), Ewout van Oosten (<a href=\"https://www.linkedin.com/company/operatie-mobilisatie/\">Operatie Mobilisatie</a>), <a href=\"https://www.linkedin.com/in/ACoAACDT4zYB9Ynis-ZOsBUEPhdzxPYZcEzCUZc\">Adriaan van der Jagt</a> (<a href=\"https://www.linkedin.com/company/van-der-jagt-groep/\">Van der Jagt Groep</a>), <a href=\"https://www.linkedin.com/in/ACoAAAztpiMBcyAxQBTDdAnqCDuSkUIrPjDXKi0\">Niels Blokland</a> (<a href=\"https://www.linkedin.com/company/equipe-adviseurs/\">Equipe Adviseurs</a>) &amp; <a href=\"https://www.linkedin.com/in/ACoAAAHoLGcBccRsXs3TcFYlClviz1d6XkSWFYA\">Rijk van Ommeren</a> (<a href=\"https://www.linkedin.com/company/pcbo-rijnsburg/\">PCBO Rijnsburg</a>)."
+   },
+   {
+    "t": "p",
+    "html": "Het nieuwe boek lezen? Bestel er eentje via <a href=\"mailto:gezondgroeien@voorwaarts.org\">gezondgroeien@voorwaarts.org</a> (kostprijs 59 euro) en we sturen er eentje naar je op!"
+   },
+   {
+    "t": "img",
+    "src": "assets/blog/nieuw-boek-groeipiramide-2.webp",
+    "alt": "",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "t": "p",
+    "html": "Benieuwd hoe onze methodiek jouw onderneming verder kan helpen? Voel je ook welkom voor een gesprek of trap gelijk af met scan!"
+   },
+   {
+    "t": "p",
+    "html": "Enthousiaste groet,"
+   },
+   {
+    "t": "p",
+    "html": "Teus Visser, Marco Heijstek &amp; Dick de Krijger\n\n<em>ps: binnenkort vind je via de Voorwaarts Academy ook steeds materialen, tools en interviews uit het nieuwe boek.</em>"
+   }
+  ],
+  "words": 173,
+  "wix_slug": "nieuw-boek-groeipiramide"
+ }
+]

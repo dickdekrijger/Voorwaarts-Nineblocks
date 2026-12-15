@@ -7,10 +7,14 @@ Twee sites in dezelfde nieuwe stijl:
 ## Voorwaarts: nog in te vullen vóór livegang
 - [ ] **Ruben Eisinga**: foto, functietitel en korte bio (nu initialen en een algemene tekst). Klopt "neemt het stokje over"?
 - [ ] **Teus en Dick**: staan als medeoprichters; checken of dat zo vermeld moet worden.
-- [ ] **Blog en referentielogo's**: de bestaande blog (Wix) en klantlogo's zijn niet overgezet; nu sectoren uit de pitchdeck.
+- [x] **Blog**: alle 20 berichten van voorwaarts.org/blog overgenomen (tekst, afbeeldingen, video's), zonder publicatiedata.
+- [ ] **Blog nalopen**: oude contactverwijzingen in berichten (o.a. dick@ en marco@voorwaarts.org, events met een datum in de tekst)
+      staan er letterlijk in zoals op de oude site. Beslissen of Ruben ze wil bijwerken.
+- [ ] **Referentielogo's**: klantlogo's zijn niet overgezet; nu sectoren uit de pitchdeck.
 - [ ] **Boek en poster**: de knoppen openen een mail naar info@voorwaarts.org (was een mail naar Dick).
 - [ ] **Contactformulier**: opent het mailprogramma; koppelen aan formulierdienst of CRM.
-- [ ] **Overzetten van Wix**: oude URL's (`/strategie`, `/mens`, ...) doorverwijzen naar de nieuwe `.html`-pagina's.
+- [ ] **Overzetten van Wix**: oude URL's doorverwijzen naar de nieuwe pagina's: `/strategie` → `strategie.html` enz.,
+      en `/post/<oude-slug>` → `blog-<slug>.html` (koppeling staat per bericht als `wix_slug` in `tools/data/blog_nl.json`).
 
 # NineBlock Consulting™ — website (US)
 

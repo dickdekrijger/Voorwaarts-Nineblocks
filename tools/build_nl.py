@@ -6,8 +6,11 @@ Zelfde stijl, iconen en tools als de NineBlocks-site (tools/build.py); merknaam 
 methodiek blijven Voorwaarts: Groeipiramide©, Groeiproces©, Groeiprincipes©.
 Gedeelde bestanden (style.css, site.js, tools.js, foto's) worden uit public/assets gekopieerd.
 """
+import html
 import json
+import math
 import pathlib
+import re
 import shutil
 
 from build import FAVICON, ICONS, icon, ibox, mini_tri, pyramid_svg, unescape_all
@@ -203,10 +206,69 @@ def photo(name, alt, cls="wide", lens="", caption=""):
             f'loading="lazy" decoding="async" width="1600" height="1067">{cap}</figure>')
 
 
+# ---------------------------------------------------------------- blog
+# Overgenomen van voorwaarts.org/blog (zonder publicatiedata). Bron en media: tools/data/blog_nl.json,
+# voorwaarts/assets/blog/. Volgorde = volgorde van de oude blog (nieuwste eerst).
+POSTS = json.loads((ROOT / "tools" / "data" / "blog_nl.json").read_text(encoding="utf-8"))
+WIX_TO_LOCAL = {p["wix_slug"]: f'blog-{p["slug"]}.html' for p in POSTS}
+OLD_PAGES = {"": "index.html", "groeipiramide": "groeipiramide.html", "strategie": "strategie.html", "mens": "mens.html",
+             "organisatie": "organisatie.html", "methodiek": "methodiek.html", "groeiproces": "groeiproces.html",
+             "groeiprincipes": "groeiprincipes.html", "events": "events.html", "over-ons": "over-ons.html",
+             "referenties": "over-ons.html", "werkgebied": "index.html", "blog": "blog.html"}
+
+
+def local_links(h):
+    """Links naar de oude site omzetten naar de nieuwe pagina's; hashtag-links worden gewone tekst."""
+    h = re.sub(r'<a href="https?://(?:www\.)?voorwaarts\.org/blog/hashtags/[^"]*">(.*?)</a>', r"\1", h)
+    def sub(m):
+        path = m.group(2).strip("/").split("?")[0].split("#")[0]
+        if path.startswith("post/"):
+            return f'href="{WIX_TO_LOCAL.get(path[5:], "blog.html")}"'
+        return f'href="{OLD_PAGES.get(path, m.group(0)[6:-1])}"'
+    return re.sub(r'href="(https?://(?:www\.)?voorwaarts\.org)?(/[^"]*)"', lambda m: sub(m) if (m.group(1) or m.group(2).startswith("/")) else m.group(0), h)
+
+
+def av(name):
+    ini = {"Dick de Krijger": "DdK", "Teus Visser": "TV", "Marco Heijstek": "MH"}.get(name) or "".join(w[0] for w in name.split()[:2]).upper()
+    return f'<span class="av" aria-hidden="true">{ini}</span>'
+
+
+def read_min(p):
+    return max(1, round(p["words"] / 200))
+
+
+def meta_line(p):
+    return f'<div class="bmeta">{av(p["author"])}<span>{p["author"]}</span><span class="dot">&middot;</span><span>{read_min(p)} min lezen</span></div>'
+
+
+def post_card(p, i=0):
+    return (f'<a class="bpost rv d{i % 3 + 1}" href="blog-{p["slug"]}.html"><div class="thumb"><img src="{p["cover"]}" alt="" loading="lazy" decoding="async"></div>'
+            f'<div class="bbody">{meta_line(p)}<h3>{html.escape(p["title"])}</h3><p>{html.escape(p["summary"])}</p><span class="bfoot">Lees verder &rarr;</span></div></a>')
+
+
+def render_blocks(blocks):
+    out = []
+    for b in blocks:
+        t = b["t"]
+        if t == "h":
+            out.append(f'<h2>{b["html"]}</h2>')
+        elif t == "p":
+            out.append(f'<p>{local_links(b["html"])}</p>')
+        elif t == "q":
+            out.append(f'<blockquote>{b["html"]}</blockquote>')
+        elif t in ("ul", "ol"):
+            out.append(f'<{t}>' + "".join(f"<li>{local_links(i)}</li>" for i in b["items"]) + f'</{t}>')
+        elif t == "img":
+            out.append(f'<figure><img src="{b["src"]}" alt="{html.escape(b.get("alt", ""))}" width="{b["w"]}" height="{b["h"]}" loading="lazy" decoding="async"></figure>')
+        elif t == "video":
+            out.append(f'<figure><video controls preload="metadata" playsinline poster="{b["poster"]}" src="{b["src"]}"></video></figure>')
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- layout
 NAV = [("groeipiramide.html", "Groeipiramide"), ("strategie.html", "Strategie"), ("mens.html", "Mens"),
        ("organisatie.html", "Organisatie"), ("methodiek.html", "Methodiek"), ("tools.html", "Tools"),
-       ("events.html", "Events"), ("over-ons.html", "Over ons")]
+       ("events.html", "Events"), ("blog.html", "Blog"), ("over-ons.html", "Over ons")]
 
 BRAND = """<span>voorwaarts<small>strategie &amp; organisatie</small></span>"""
 
@@ -255,7 +317,7 @@ def page(fname, title, desc, body, extra_head=""):
       </div>
       <div><h5>Werkgebied</h5><ul><li><a href="strategie.html">Strategie</a></li><li><a href="mens.html">Mens</a></li><li><a href="organisatie.html">Organisatie</a></li><li><a href="tools.html">Online tools</a></li></ul></div>
       <div><h5>Methodiek</h5><ul><li><a href="groeipiramide.html">Groeipiramide{C}</a></li><li><a href="groeiproces.html">Groeiproces{C}</a></li><li><a href="groeiprincipes.html">Groeiprincipes{C}</a></li><li><a href="https://www.groeipiramide.nl">Groeipiramide.nl (voor adviseurs)</a></li></ul></div>
-      <div><h5>Voorwaarts</h5><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li><li><a href="{BOOK_MAIL}">Vraag ons boek aan</a></li></ul></div>
+      <div><h5>Voorwaarts</h5><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="events.html">Events</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="{BOOK_MAIL}">Vraag ons boek aan</a></li></ul></div>
     </div>
     <div class="legal">
       <span>&copy; 2026 Voorwaarts. Groeipiramide{C}, Groeiproces{C} en Groeiprincipes{C} zijn methodieken van Voorwaarts.</span>
@@ -396,7 +458,14 @@ def home():
   {tools_teaser()}
 </div></section>
 
-<section><div class="wrap grid2">
+<section><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Uit de blog</span><h2>Deepdives, cases <em class="s">en interviews.</em></h2></div>
+  <p class="lead">Lees hoe we met de Groeipiramide{C} werken: over methodiek, ervaringen van ondernemers en wat we onderweg leren.</p></div>
+  <div class="blog-grid">{"".join(post_card(p, i) for i, p in enumerate(POSTS[:3]))}</div>
+  <div class="row-btns"><a class="btn ghost" href="blog.html">Alle blogs <span class="arr">&rarr;</span></a></div>
+</div></section>
+
+<section class="paper"><div class="wrap grid2">
   <div class="rv"><span class="eyebrow">Nieuw leiderschap</span><h2 style="margin-top:18px">Ruben Eisinga neemt het stokje over.</h2>
     <p class="lead" style="margin-top:24px">Voorwaarts gaat verder onder leiding van Ruben Eisinga. Met dezelfde methodiek, dezelfde droom van gezonde groei voor mens en organisatie, en een frisse blik op wat ondernemers vandaag nodig hebben.</p>
     <div class="row-btns"><a class="btn ghost" href="over-ons.html">Maak kennis <span class="arr">&rarr;</span></a></div></div>
@@ -777,6 +846,45 @@ def tools():
                 "Gratis tools op basis van de Groeipiramide©: groeiscan, projectkaart en trajectconfigurator.", body)
 
 
+def blog():
+    f = POSTS[0]
+    body = f"""
+<section class="phero lattice"><div class="wrap"><div class="bar"></div><span class="eyebrow">Blog</span>
+  <h1 style="margin-top:22px">Deepdives op methodiek, <em class="s">cases en events.</em></h1>
+  <p class="lead">Lees hier deepdives op methodiek, ervaringen van ondernemers en informatie over events. Allemaal vanuit de Groeipiramide{C}.</p>
+</div></section>
+<section><div class="wrap">
+  <a class="blog-feat rv" href="blog-{f['slug']}.html"><figure class="photo"><img src="{f['cover']}" alt="" decoding="async"></figure>
+    <div>{meta_line(f)}<h2>{html.escape(f['title'])}</h2><p class="lead">{html.escape(f['summary'])}</p><div class="row-btns"><span class="btn solid">Lees verder <span class="arr">&rarr;</span></span></div></div></a>
+  <div class="blog-grid">{"".join(post_card(p, i) for i, p in enumerate(POSTS[1:]))}</div>
+</div></section>
+{cta()}
+"""
+    return page("blog.html", "Blog | Voorwaarts", "Deepdives op methodiek, cases, interviews en events van Voorwaarts.", body)
+
+
+def post_page(i, p):
+    more = [q for q in POSTS if q is not p][:3] if i == 0 else (POSTS[i + 1:] + POSTS[:i])[:3]
+    body = f"""
+<article>
+<header class="art-hero"><div class="wrap"><a href="blog.html" class="eyebrow" style="text-decoration:none">Blog</a>
+  <h1>{html.escape(p['title'])}</h1>{meta_line(p)}</div></header>
+<div class="art-cover"><img src="{p['cover']}" alt="" decoding="async"></div>
+<div class="prose">
+{render_blocks(p['blocks'])}
+</div>
+<div class="art-end">{meta_line(p)}<a class="btn ghost" href="blog.html">&larr; Alle blogs</a></div>
+</article>
+<section class="paper" style="margin-top:80px"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Verder lezen</span><h2>Meer uit de blog.</h2></div><span></span></div>
+  <div class="blog-grid">{"".join(post_card(q, k) for k, q in enumerate(more))}</div>
+</div></section>
+{cta()}
+"""
+    desc = p["summary"][:155].rsplit(" ", 1)[0] + "…" if len(p["summary"]) > 155 else p["summary"]
+    return page(f"blog-{p['slug']}.html", f"{html.unescape(p['title'])} | Voorwaarts", html.escape(desc), body)
+
+
 SHARED_IMG = ["summit", "alps", "strategy", "organization", "people", "boardroom", "planning", "writing", "team", "together", "apex"]
 
 
@@ -791,8 +899,10 @@ def main():
         "index.html": home(), "groeipiramide.html": groeipiramide(), "strategie.html": strategie(),
         "organisatie.html": organisatie(), "mens.html": mens(), "methodiek.html": methodiek(),
         "groeiproces.html": groeiproces(), "groeiprincipes.html": groeiprincipes(), "tools.html": tools(),
-        "events.html": events(), "over-ons.html": over_ons(), "contact.html": contact(),
+        "events.html": events(), "over-ons.html": over_ons(), "contact.html": contact(), "blog.html": blog(),
     }
+    for i, p in enumerate(POSTS):
+        pages[f"blog-{p['slug']}.html"] = post_page(i, p)
     for name, html in pages.items():
         (OUT / name).write_text(html, encoding="utf-8")
     print(f"{len(pages)} pagina's geschreven naar {OUT}")

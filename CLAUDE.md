@@ -46,6 +46,8 @@ Deze repo bevat twee sites in dezelfde stijl, met gedeelde CSS, JS, iconen en to
   Samenwerken linksonder, Leiderschap rechtsonder), Strategie linksonder (Merkstrategie, Business strategie, Innovatie),
   Organisatie rechtsonder (Managen, Processen, Middelen), naam werkgebied in de middendriehoek, principes in het hart.
   Voorwaarts toont op home en Groeipiramide-pagina de originele plaat zelf (`voorwaarts/assets/img/groeipiramide.jpg`).
+- **Blog (Voorwaarts):** berichten in `tools/data/blog_nl.json` (blokken: h, p, q, ul/ol, img, video), media in
+  `voorwaarts/assets/blog/`. Pagina's: `blog.html` en `blog-<slug>.html`. **Geen publicatiedata tonen.**
 - Iconen zijn eigen inline SVG-lijniconen (`ICONS` in `tools/build.py`); merkelementen: drie lens-driehoekjes voor labels, driehoekspatroon in hero's, driehoek-watermerk in donkere vlakken.
 
 ## Bouwen en testen
