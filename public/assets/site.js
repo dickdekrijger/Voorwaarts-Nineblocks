@@ -4,9 +4,9 @@
   if(b)b.addEventListener('click',function(){var o=menu.classList.toggle('open');b.setAttribute('aria-expanded',o)});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-  document.querySelectorAll('.pyr').forEach(function(svg){
-    var tip=svg.parentNode.querySelector('.pyr-tip');if(!tip)return;var def=tip.innerHTML;
-    svg.querySelectorAll('.t').forEach(function(t){
+  document.querySelectorAll('.pyr,.canva-pyr').forEach(function(svg){
+    var tip=svg.closest('.pyr-wrap');tip=tip&&tip.querySelector('.pyr-tip');if(!tip)return;var def=tip.innerHTML;
+    svg.querySelectorAll('.t,.hot').forEach(function(t){
       function show(){tip.innerHTML='<b>'+t.dataset.name+'</b><span>'+t.dataset.lens+' · '+t.dataset.desc+'</span>'}
       t.addEventListener('mouseenter',show);t.addEventListener('focus',show);
       t.addEventListener('mouseleave',function(){tip.innerHTML=def});t.addEventListener('blur',function(){tip.innerHTML=def});

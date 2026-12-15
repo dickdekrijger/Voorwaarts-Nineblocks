@@ -184,71 +184,82 @@ def ticker():
         for b in BLOCKS[lens]:
             items.append(f'<span class="{LENSES[lens]["cls"]}"><i></i>{b[0]}</span>')
     row = "".join(items)
-    return f'<div class="ticker" aria-label="The nine building blocks"><div class="ticker-track">{row}{row}</div></div>'
+    return (f'<div class="ticker" aria-label="The nine building blocks"><div class="ticker-track">'
+            f'<div class="tk">{row}</div><div class="tk dup" aria-hidden="true">{row}</div></div></div>')
 
 
 # ---------------------------------------------------------------- piramide (SVG)
 def pyramid_svg(size_id="p", labels=True, highlight=None, blocks=None, lenses=None,
-                core=("CORE", "PRINCIPLES"), aria="The NineBlocks model: nine building blocks in three lenses, with principles at the core"):
+                core=("CORE", "PRINCIPLES"), aria="The NineBlocks model: nine building blocks in three lenses, with principles at the core",
+                icon_of=None):
+    """Piramide in de opbouw van de originele Groeipiramide-plaat (Canva):
+    drie werkgebieden als losse driehoeken (mens boven, strategie linksonder, organisatie rechtsonder),
+    elk met drie bouwstenen en de naam van het werkgebied in de omgekeerde middendriehoek,
+    met de principes in het hart."""
     blocks = blocks or BLOCKS
     lenses = lenses or LENSES
-    """Driehoek van 9 deeldriehoeken; elke lens krijgt een 'hoek' van drie."""
-    u = 150.0
-    h = u * math.sqrt(3) / 2
-    cx = 1.5 * u + 30
-    top = 40
-    tris = {}
-    for r in range(3):
-        for k in range(r + 1):
-            x = cx + (k - r / 2) * u
-            y = top + r * h
-            tris[("u", r, k)] = [(x, y), (x + u / 2, y + h), (x - u / 2, y + h)]
-        for k in range(r):
-            x = cx + (k - (r - 1) / 2) * u
-            y = top + r * h
-            tris[("d", r, k)] = [(x - u / 2, y), (x + u / 2, y), (x, y + h)]
-    assign = {
-        "people": [("u", 0, 0), ("d", 1, 0), ("u", 1, 0)],
-        "strategy": [("u", 2, 0), ("d", 2, 0), ("u", 2, 1)],
-        "org": [("u", 2, 2), ("d", 2, 1), ("u", 1, 1)],
-    }
-    parts = []
-    W, H = 2 * cx, top + 3 * h + 50
-    parts.append(f'<svg class="pyr" viewBox="0 0 {W:.0f} {H:.0f}" role="img" '
-                 f'aria-label="{aria}">')
-    for lens, keys in assign.items():
-        for i, key in enumerate(keys):
-            name, desc, *_ = blocks[lens][i]
-            pts = tris[key]
-            alt = ["", " alt", " alt2"][i]
-            on = " on" if highlight == lens else ""
-            pstr = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    icon_of = icon_of or {}
+    # positie per bouwsteen binnen zijn werkgebied, zoals op de plaat: (boven, linksonder, rechtsonder) = index in BLOCKS
+    POS = {"people": (2, 1, 0), "strategy": (1, 0, 2), "org": (0, 1, 2)}
+    s, gap = 300.0, 18.0                 # zijde van een werkgebied-driehoek, ruimte ertussen
+    H = s * math.sqrt(3) / 2
+    W = 2 * s + gap + 40
+    cx, top = W / 2, 20.0
+    apex = {"people": (cx, top),
+            "strategy": (cx - s / 2 - gap / 2, top + H + gap * 0.87),
+            "org": (cx + s / 2 + gap / 2, top + H + gap * 0.87)}
+    Ht = top + 2 * H + gap + 20
+    pad = 5.0                            # witruimte tussen de kleine driehoeken
+
+    def shrink(pts, d=pad):
+        gx = sum(p[0] for p in pts) / 3
+        gy = sum(p[1] for p in pts) / 3
+        out = []
+        for x, y in pts:
+            dx, dy = x - gx, y - gy
+            L = math.hypot(dx, dy)
+            k = (L - d * 2) / L
+            out.append((gx + dx * k, gy + dy * k))
+        return out
+
+    def pstr(pts):
+        return " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+
+    hl = " hl" if highlight else ""
+    parts = [f'<svg class="pyr{hl}" viewBox="0 0 {W:.0f} {Ht:.0f}" role="img" aria-label="{aria}">']
+    for lens, (ax, ay) in apex.items():
+        L = lenses[lens]
+        on = " on" if highlight == lens else ""
+        m = (ax, ay)
+        a = (ax - s / 4, ay + H / 2)
+        b = (ax + s / 4, ay + H / 2)
+        bl, br, bm = (ax - s / 2, ay + H), (ax + s / 2, ay + H), (ax, ay + H)
+        subs = {"top": [m, b, a], "bl": [a, bm, bl], "br": [b, br, bm]}
+        mid = [a, b, bm]
+        # omgekeerde middendriehoek met de naam van het werkgebied
+        parts.append(f'<polygon class="c {L["cls"]}{on}" points="{pstr(shrink(mid, pad))}"/>')
+        parts.append(f'<text class="lens-t" x="{ax:.1f}" y="{ay + H / 2 + 30:.1f}">{L["name"]}</text>')
+        for slot, idx in zip(("top", "bl", "br"), POS[lens]):
+            name, desc = blocks[lens][idx][0], blocks[lens][idx][1]
+            pts = shrink(subs[slot])
             parts.append(
-                f'<polygon class="t {LENSES[lens]["cls"]}{alt}{on}" points="{pstr}" tabindex="0" '
-                f'data-name="{name}" data-lens="{lenses[lens]["name"]}" data-desc="{desc}" '
-                f'data-href="{lenses[lens]["href"]}"><title>{name}</title></polygon>')
+                f'<polygon class="t {L["cls"]}{on}" points="{pstr(pts)}" tabindex="0" '
+                f'data-name="{name}" data-lens="{L["name"]}" data-desc="{desc}" '
+                f'data-href="{L["href"]}"><title>{name}</title></polygon>')
             if labels:
-                gx = sum(p[0] for p in pts) / 3
-                gy = sum(p[1] for p in pts) / 3
-                if key[0] == "d":
-                    gy -= 4
-                else:
-                    gy += 8
-                words = name.split(" ")
-                if len(words) == 1:
-                    parts.append(f'<text x="{gx:.1f}" y="{gy + 4:.1f}">{name}</text>')
-                else:
-                    parts.append(f'<text x="{gx:.1f}" y="{gy - 3:.1f}">{words[0]}</text>'
-                                 f'<text x="{gx:.1f}" y="{gy + 12:.1f}">{" ".join(words[1:])}</text>')
-    # kern: principes
-    ccx, ccy = cx, top + 2 * h
+                tx = sum(p[0] for p in pts) / 3
+                by = max(p[1] for p in pts)
+                ico = icon_of.get(name, name)
+                if ico in ICONS:
+                    sz = 26
+                    iy = by - 62
+                    parts.append(f'<g class="pi" transform="translate({tx - sz / 2:.1f},{iy:.1f}) scale({sz / 24:.3f})">{ICONS[ico]}</g>')
+                parts.append(f'<text x="{tx:.1f}" y="{by - 12:.1f}">{name}</text>')
+    # hart: principes
+    ccx, ccy = cx, top + H + gap + H / 3 + 4
     parts.append(f'<circle class="core" cx="{ccx:.1f}" cy="{ccy:.1f}" r="40"/>')
     parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy - 2:.1f}">{core[0]}</text>')
     parts.append(f'<text class="core-t" x="{ccx:.1f}" y="{ccy + 11:.1f}">{core[1]}</text>')
-    if labels:
-        parts.append(f'<text class="lbl" x="{cx:.1f}" y="{top - 16:.1f}">{lenses["people"]["name"]}</text>')
-        parts.append(f'<text class="lbl" x="{cx - 1.5 * u + 40:.1f}" y="{top + 3 * h + 32:.1f}">{lenses["strategy"]["name"]}</text>')
-        parts.append(f'<text class="lbl" x="{cx + 1.5 * u - 40:.1f}" y="{top + 3 * h + 32:.1f}">{lenses["org"]["name"]}</text>')
     parts.append("</svg>")
     return "".join(parts)
 

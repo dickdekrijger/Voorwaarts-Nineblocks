@@ -275,11 +275,12 @@ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4
 
 /* nine-block ticker */
 .ticker{border-block:1px solid var(--line);background:var(--paper);overflow:hidden;padding:20px 0}
-.ticker-track{display:flex;gap:46px;width:max-content;animation:tick 48s linear infinite}
+.ticker-track{display:flex;width:max-content;animation:tick 48s linear infinite}
+.tk{display:flex;gap:46px;padding-right:46px}
 .ticker span{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
 .ticker i{width:12px;height:11px;clip-path:polygon(50% 0,100% 100%,0 100%);background:var(--c)}
 @keyframes tick{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;width:auto;justify-content:center}.tk{flex-wrap:wrap;justify-content:center;gap:10px 28px;padding:0 20px}.ticker span{font-size:18px}.tk.dup{display:none}}
 
 /* photos */
 .photo{position:relative;border-radius:var(--r);overflow:hidden;background:#d9d2c5;margin:0}
@@ -479,3 +480,24 @@ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4
 .menu a,.brand small{white-space:nowrap}
 @media(min-width:1121px) and (max-width:1300px){.menu{gap:22px}.menu a{font-size:14.5px}}
 .hero h1.compact{font-size:clamp(44px,6vw,86px)}
+
+/* piramide in de opbouw van de originele plaat */
+.pyr .t{stroke:none}
+.pyr .c{stroke:none;filter:brightness(.78) saturate(1.1)}
+.pyr .c.people{fill:var(--people)}.pyr .c.strategy{fill:var(--strategy)}.pyr .c.org{fill:var(--org)}
+.pyr:hover .c{opacity:.5}
+.pyr .lens-t{font-size:15px;font-weight:800;letter-spacing:-.02em}
+.pyr text{font-size:12px}
+.pyr .pi{fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;opacity:.95}
+.pyr .core{fill:#B5C730;stroke:#fff;stroke-width:3}
+.pyr .core-t{fill:#10251F}
+.glass .pyr .t{stroke:none}
+/* originele Canva-plaat met klikbare werkgebieden */
+.canva-pyr{position:relative;border-radius:22px;overflow:hidden;background:#464844;line-height:0}
+.canva-pyr img{width:100%;height:auto}
+.canva-pyr svg{position:absolute;inset:0;width:100%;height:100%}
+.canva-pyr .hot{fill:transparent;cursor:pointer;transition:fill .2s}
+.canva-pyr .hot:hover,.canva-pyr .hot:focus{fill:rgba(255,255,255,.16);outline:none}
+.glass.has-canva{padding:14px 14px 10px}
+.pyr.hl .t:not(.on),.pyr.hl .c:not(.on){opacity:.32}
+.pyr.hl .pi{opacity:.95}

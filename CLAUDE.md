@@ -42,6 +42,10 @@ Deze repo bevat twee sites in dezelfde stijl, met gedeelde CSS, JS, iconen en to
 - `tools/build.py` — alle teksten en de paginasjablonen. **Pas teksten hier aan**, niet in `public/*.html`.
 - `public/` — gegenereerde statische site (HTML, `assets/style.css`, `assets/site.js`, foto's in `assets/img/`). Wordt gecommit.
 - Online tools: `tools.html` + `public/assets/tools.js`; data (vragen, groeipijnen, trajectvormen) in `tools/build.py`.
+- **Piramide:** altijd in de opbouw van de originele plaat (Canva, pitchdeck 2025 p. 15): Mens boven (Inspiratie boven,
+  Samenwerken linksonder, Leiderschap rechtsonder), Strategie linksonder (Merkstrategie, Business strategie, Innovatie),
+  Organisatie rechtsonder (Managen, Processen, Middelen), naam werkgebied in de middendriehoek, principes in het hart.
+  Voorwaarts toont op home en Groeipiramide-pagina de originele plaat zelf (`voorwaarts/assets/img/groeipiramide.jpg`).
 - Iconen zijn eigen inline SVG-lijniconen (`ICONS` in `tools/build.py`); merkelementen: drie lens-driehoekjes voor labels, driehoekspatroon in hero's, driehoek-watermerk in donkere vlakken.
 
 ## Bouwen en testen

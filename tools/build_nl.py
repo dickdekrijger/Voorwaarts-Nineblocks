@@ -168,8 +168,28 @@ T_NL_JS = """{
 
 def pyr(**kw):
     blocks = {k: [(b[0], b[1]) for b in v] for k, v in BLOCKS.items()}
-    return pyramid_svg(blocks=blocks, lenses=LENSES, core=("GEZONDE", "PRINCIPES"),
+    return pyramid_svg(blocks=blocks, lenses=LENSES, core=("GEZONDE", "PRINCIPES"), icon_of=ICON_OF,
                        aria="De Groeipiramide: negen bouwstenen in drie werkgebieden, met gezonde principes in het hart", **kw)
+
+
+# Originele modelplaat uit Canva (pitchdeck Voorwaarts 2025, pagina 15), met klikbare werkgebieden.
+# Coördinaten in het assenstelsel van de uitsnede (viewBox 644.7 x 609.7; uitsnede x 1392-3326, y 128-1957 van de 3840x2160-export).
+CANVA_HOT = {
+    "people": "318.7,150.3 416.7,316.3 222.7,316.3",
+    "strategy": "224.7,318.3 322.7,482.3 128.7,482.3",
+    "org": "414.7,318.3 510.7,482.3 316.7,482.3",
+}
+
+
+def canva_pyr():
+    hot = "".join(
+        f'<polygon class="hot" points="{pts}" tabindex="0" data-name="{LENSES[k]["name"]}" data-lens="Werkgebied" '
+        f'data-desc="{" &middot; ".join(b[0] for b in BLOCKS[k])}" data-href="{LENSES[k]["href"]}"><title>{LENSES[k]["name"]}</title></polygon>'
+        for k, pts in CANVA_HOT.items())
+    return (f'<div class="canva-pyr"><img src="assets/img/groeipiramide.jpg" width="1400" height="1324" '
+            f'alt="De Groeipiramide van Voorwaarts: negen bouwstenen in de werkgebieden mens, strategie en organisatie, '
+            f'met gezonde principes en karakter in het hart en de resultaten gezond opvallen, gezonde cultuur en gezond presteren." decoding="async">'
+            f'<svg viewBox="0 0 644.7 609.7" aria-hidden="false">{hot}</svg></div>')
 
 
 def bibox(name):
@@ -307,7 +327,8 @@ def blocks_section(lens):
 
 def ticker():
     items = "".join(f'<span class="{LENSES[l]["cls"]}"><i></i>{b[0]}</span>' for l in ["people", "strategy", "org"] for b in BLOCKS[l])
-    return f'<div class="ticker" aria-label="De negen bouwstenen"><div class="ticker-track">{items}{items}</div></div>'
+    return (f'<div class="ticker" aria-label="De negen bouwstenen"><div class="ticker-track">'
+            f'<div class="tk">{items}</div><div class="tk dup" aria-hidden="true">{items}</div></div></div>')
 
 
 def tools_teaser():
@@ -330,8 +351,8 @@ def home():
     <div class="row-btns rv d3"><a class="btn solid" href="contact.html">Plan een bedrijfsscan <span class="arr">&rarr;</span></a><a class="btn ghost" href="tools.html#scan">Doe de gratis groeiscan</a></div>
     <div class="hero-chips rv d3"><a href="tools.html#scan">{icon("search")}Groeiscan</a><a href="tools.html#map">{icon("map")}Projectkaart</a><a href="tools.html#configure">{icon("layers")}Trajectconfigurator</a><a href="{BOOK_MAIL}">{icon("award")}Vraag ons boek aan</a></div>
   </div>
-  <div class="pyr-wrap glass rv d2"><div class="float">{pyr()}</div>
-    <div class="pyr-tip"><b>Negen bouwstenen</b><span>Wijs of tik een bouwsteen aan om te zien waar hij over gaat.</span></div></div>
+  <div class="pyr-wrap glass has-canva rv d2">{canva_pyr()}
+    <div class="pyr-tip"><b>De Groeipiramide&copy;</b><span>Klik op een werkgebied om verder te lezen.</span></div></div>
 </div></section>
 {ticker()}
 <section class="paper"><div class="wrap">
@@ -393,7 +414,7 @@ def groeipiramide():
   <div><div class="bar"></div><span class="eyebrow">Methodiek</span><h1 style="margin-top:22px">Groeipiramide<sup style="font-size:.3em">&copy;</sup></h1>
   <p class="lead">Gereedschap voor ondernemers en managers die werk willen maken van gezonde bedrijfsgroei. Principes in het hart, negen bouwstenen in drie werkgebieden en drie resultaten aan de buitenkant.</p>
   <div class="row-btns"><a class="btn solid" href="{BOOK_MAIL}">Vraag het boek aan <span class="arr">&rarr;</span></a><a class="btn ghost" href="tools.html#scan">Doe de groeiscan</a></div></div>
-  <div class="pyr-wrap">{pyr()}<div class="pyr-tip"><b>Klik op een bouwsteen</b><span>en ga naar zijn werkgebied.</span></div></div>
+  <div class="pyr-wrap">{canva_pyr()}<div class="pyr-tip"><b>Klik op een werkgebied</b><span>en lees verder over de drie bouwstenen.</span></div></div>
 </div></section>
 
 <section><div class="wrap">

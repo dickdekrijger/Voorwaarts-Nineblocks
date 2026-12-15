@@ -58,6 +58,7 @@ Ze staan lokaal in `public/assets/img/` (1600 px breed). Bron per bestand:
 | together.jpg | photo-1529156069898-49953e39b3ac |
 | skyline.jpg | photo-1477959858617-67f85cf4f1df |
 | apex.jpg | photo-1496307653780-42ee777d4833 |
+| voorwaarts/…/groeipiramide.jpg | Canva: Pitchdeck Voorwaarts 2025 (DAGzrgUkEes), pagina 15 — originele modelplaat |
 | voorwaarts/…/veld.jpg | photo-1500382017468-9049fed747ef |
 | voorwaarts/…/weg.jpg | photo-1470071459604-3b5ec3a7fe05 |
 
